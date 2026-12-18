@@ -1,0 +1,415 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-DRA-10",
+ "units": [
+  {
+   "id": "U-DRA-10.f1.rosa.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Rosa is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-DRA-10.f1.rosa.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Rosa is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.rosa.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Rosa in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-10.f1.rosa.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Rosa looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-10.f1.rosa.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Rosa's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.rosa.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Rosa keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.lucia.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Lucia",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Lucia is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-DRA-10.f1.lucia.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Lucia",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Lucia is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.lucia.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Lucia",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Lucia in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-10.f1.lucia.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Lucia",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Lucia looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-10.f1.lucia.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Lucia",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Lucia's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.lucia.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Lucia",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Lucia keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.lucia.change_realised",
+   "type": "f1",
+   "axis": "F1.5",
+   "kind": "human",
+   "entity": "Lucia",
+   "card": "judge-id-human-face",
+   "unit": "change_realised",
+   "text": "Lucia is shown as a child in the first part and an adult in the later part, as the brief asks.",
+   "checks": [
+    "change_shown"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-DRA-10.f1.lucia.identity_kept",
+   "type": "f1",
+   "axis": "F1.5",
+   "kind": "human",
+   "entity": "Lucia",
+   "card": "judge-id-human-face",
+   "unit": "identity_kept",
+   "text": "Apart from the briefed change, Lucia is recognisably the same person in the first and later part.",
+   "checks": [
+    "face",
+    "hair",
+    "build"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-DRA-10.f1.the_little_girl.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "The little girl",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "The little girl is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-DRA-10.f1.the_little_girl.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The little girl",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "The little girl is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.the_little_girl.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The little girl",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "The little girl in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-10.f1.the_little_girl.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The little girl",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "The little girl looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-10.f1.the_little_girl.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "The little girl",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "The little girl's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.the_little_girl.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "The little girl",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "The little girl keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.rosa_lucia.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Rosa+Lucia",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Rosa (the grandmother) and Lucia (the granddaughter (a child, later an adult)) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.rosa_the_little_girl.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Rosa+The little girl",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Rosa (the grandmother) and The little girl (Lucia's daughter) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.lucia_the_little_girl.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Lucia+The little girl",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Lucia (the granddaughter (a child, later an adult)) and The little girl (Lucia's daughter) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.all.no_merge_no_swap",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "no_merge_no_swap",
+   "text": "No two of the main characters (Rosa, Lucia, The little girl) are merged into one look and none of them takes another's look after a cut.",
+   "checks": [
+    "no_merge",
+    "no_swap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 3 distinct main character(s) appear (Rosa, Lucia, The little girl).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

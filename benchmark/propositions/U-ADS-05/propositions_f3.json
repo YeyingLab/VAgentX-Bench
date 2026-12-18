@@ -1,0 +1,256 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f3-v0.1",
+ "task": "U-ADS-05",
+ "units": [
+  {
+   "id": "U-ADS-05.f3.events.event_table",
+   "type": "f3",
+   "axis": "table",
+   "kind": "table",
+   "entity": "events",
+   "card": "judge-event-table",
+   "unit": "event_table",
+   "text": "Shot-by-shot event table for the brief's events.",
+   "checks": [
+    "table"
+   ],
+   "min_parts": 1,
+   "part_basis": "shots",
+   "events": [
+    "young Rosa stands at the river bank with rolled-up plans",
+    "two stone piers are set in the water",
+    "the half-built steel bridge with Rosa checking a joint",
+    "the finished bridge carries cars and a cycling family",
+    "an older Rosa stands on the same riverbank at sunset"
+   ],
+   "cast": "Rosa (young, later older), plus a family cycling and cars on the finished bridge"
+  },
+  {
+   "id": "U-ADS-05.f3.link1.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link1",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After the stone piers are set in the water, a half-built steel bridge spans the river.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "the stone piers are set in the water",
+    "a half-built steel bridge spans the river"
+   ]
+  },
+  {
+   "id": "U-ADS-05.f3.link2.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link2",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After the bridge is half built, Rosa checks a joint wearing a helmet and a high-visibility vest.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "the bridge is half built",
+    "Rosa checks a joint wearing a helmet and a high-visibility vest"
+   ]
+  },
+  {
+   "id": "U-ADS-05.f3.link3.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link3",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After the bridge is finished, it carries cars and a family cycling at sunset.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "the bridge is finished",
+    "it carries cars and a family cycling at sunset"
+   ]
+  },
+  {
+   "id": "U-ADS-05.f3.referents.referent_cut",
+   "type": "f3",
+   "axis": "F3.3",
+   "kind": "referent",
+   "entity": "referents",
+   "card": "judge-referent-cut",
+   "unit": "referent_cut",
+   "text": "At each continuation cut the same referents keep their story role and the action in progress continues.",
+   "checks": [
+    "same_referent_role",
+    "action_continues"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts",
+   "referents": [
+    "Rosa: the engineer who plans, checks the joint and returns at the end"
+   ]
+  },
+  {
+   "id": "U-ADS-05.f3.facts.contradiction_sweep",
+   "type": "f3",
+   "axis": "F3.3",
+   "kind": "facts",
+   "entity": "facts",
+   "card": "judge-contradiction-sweep",
+   "unit": "contradiction_sweep",
+   "text": "No story fact established in one shot is contradicted by the next shot.",
+   "checks": [
+    "no_contradiction"
+   ],
+   "min_parts": 2,
+   "part_basis": "pairs",
+   "facts": [
+    "the bridge is more complete in each later construction shot",
+    "the older Rosa appears only at the end"
+   ]
+  },
+  {
+   "id": "U-ADS-05.f3.events.event_order",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "events",
+   "card": null,
+   "unit": "event_order",
+   "text": "The depicted events follow the briefed order.",
+   "checks": [
+    "order_forward"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-ADS-05.f3.events.no_extra_event",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "events",
+   "card": null,
+   "unit": "no_extra_event",
+   "text": "No shot spends itself on a major event that the brief does not contain.",
+   "checks": [
+    "action_in_brief"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-ADS-05.f3.cast.no_extra_cast",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "cast",
+   "card": null,
+   "unit": "no_extra_cast",
+   "text": "No large central figure appears that is not in the brief's cast.",
+   "checks": [
+    "only_listed_figures"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-ADS-05.f3.event0.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event0",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: young Rosa stands at the river bank with rolled-up plans.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 0
+  },
+  {
+   "id": "U-ADS-05.f3.event1.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event1",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: two stone piers are set in the water.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 1
+  },
+  {
+   "id": "U-ADS-05.f3.event2.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event2",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: the half-built steel bridge with Rosa checking a joint.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 2
+  },
+  {
+   "id": "U-ADS-05.f3.event3.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event3",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: the finished bridge carries cars and a cycling family.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 3
+  },
+  {
+   "id": "U-ADS-05.f3.event4.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event4",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: an older Rosa stands on the same riverbank at sunset.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 4
+  }
+ ]
+}

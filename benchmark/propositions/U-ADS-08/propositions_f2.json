@@ -1,0 +1,366 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ADS-08",
+ "units": [
+  {
+   "id": "U-ADS-08.f2.the_office_desk.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the office desk",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the office desk (an office desk at 6 pm).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_office_desk.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the office desk",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the office desk shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_river_path.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the river path",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the river path (a river path at dusk).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_river_path.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the river path",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the river path shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_finish_line.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the finish line",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the finish line (the finish line of a local race).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_finish_line.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the finish line",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the finish line shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_office_desk_the_river_pa.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the office desk+the river path",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the office desk and the river path look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_office_desk_the_finish_l.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the office desk+the finish line",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the office desk and the finish line look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_river_path_the_finish_li.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the river path+the finish line",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the river path and the finish line look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the office desk -> the river path -> the finish line.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-ADS-08.f2.the_phone.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the phone",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the phone (Tomas's phone with the reminder) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_phone.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the phone",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the phone stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_phone.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the phone",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the phone is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_cold_coffee.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cold coffee",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the cold coffee (the cold coffee on the desk) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_cold_coffee.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cold coffee",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the cold coffee stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_cold_coffee.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cold coffee",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the cold coffee is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-08.f2.the_trees_along_the_river_pa.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the trees along the river path",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the trees along the river path (irreversible): green leaves -> orange leaves later.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "irreversible",
+   "stages": [
+    "green leaves",
+    "orange leaves later"
+   ]
+  },
+  {
+   "id": "U-ADS-08.f2.tomas_s_clothes.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Tomas's clothes",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Tomas's clothes (change): office clothes -> running clothes.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "office clothes",
+    "running clothes"
+   ]
+  },
+  {
+   "id": "U-ADS-08.f2.the_river_path.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the river path",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: dusk light.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "dusk light"
+   ]
+  },
+  {
+   "id": "U-ADS-08.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of Tomas's clothes, the trees along the river path continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ADS-08.f2.the_river_path.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the river path",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the river path the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

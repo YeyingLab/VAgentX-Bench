@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-20",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-20.f7.capture_knight",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "capture_knight",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Bruno's piece lifts the knight off its square and the knight leaves the board.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-20.f7.king_tips",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "king_tips",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Anton tips over his king and it falls on its side on the board.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-20.f7.sun_sets",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "sun_sets",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The sun sinks lower and the shadows lengthen across the park.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

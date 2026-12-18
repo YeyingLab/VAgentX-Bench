@@ -1,0 +1,291 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f3-v0.1",
+ "task": "U-ANI-04",
+ "units": [
+  {
+   "id": "U-ANI-04.f3.events.event_table",
+   "type": "f3",
+   "axis": "table",
+   "kind": "table",
+   "entity": "events",
+   "card": "judge-event-table",
+   "unit": "event_table",
+   "text": "Shot-by-shot event table for the brief's events.",
+   "checks": [
+    "table"
+   ],
+   "min_parts": 1,
+   "part_basis": "shots",
+   "events": [
+    "Lian finds a small red dragon named Ember hiding in her grandmother's herb garden with a torn wing",
+    "Lian bandages the wing with a strip of her scarf",
+    "the next morning Ember's wing is healed and it flaps with joy",
+    "Lian climbs onto Ember's back and they soar above the rice terraces and the clouds",
+    "they fly through a cloud tunnel with Lian laughing",
+    "they reach a mountain peak with a ring of old stone arches and Ember lands and curls beside Lian",
+    "at sunset they watch the sky turn pink and gold from the peak"
+   ],
+   "cast": "Lian (a girl) and Ember (a small red dragon)"
+  },
+  {
+   "id": "U-ANI-04.f3.link1.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link1",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After Lian finds Ember with a torn wing, she bandages the wing with a strip of her scarf.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "Lian finds Ember with a torn wing",
+    "she bandages the wing with a strip of her scarf"
+   ]
+  },
+  {
+   "id": "U-ANI-04.f3.link2.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link2",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After the next morning comes, Ember's wing is healed and it flaps with joy.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "the next morning comes",
+    "Ember's wing is healed and it flaps with joy"
+   ]
+  },
+  {
+   "id": "U-ANI-04.f3.link3.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link3",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After Lian climbs onto Ember's back, they soar above the rice terraces and clouds and fly through a cloud tunnel.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "Lian climbs onto Ember's back",
+    "they soar above the rice terraces and clouds and fly through a cloud tunnel"
+   ]
+  },
+  {
+   "id": "U-ANI-04.f3.referents.referent_cut",
+   "type": "f3",
+   "axis": "F3.3",
+   "kind": "referent",
+   "entity": "referents",
+   "card": "judge-referent-cut",
+   "unit": "referent_cut",
+   "text": "At each continuation cut the same referents keep their story role and the action in progress continues.",
+   "checks": [
+    "same_referent_role",
+    "action_continues"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts",
+   "referents": [
+    "Lian: bandages Ember, rides, laughs, watches the sunset",
+    "Ember: injured, healed, flies, lands"
+   ]
+  },
+  {
+   "id": "U-ANI-04.f3.facts.contradiction_sweep",
+   "type": "f3",
+   "axis": "F3.3",
+   "kind": "facts",
+   "entity": "facts",
+   "card": "judge-contradiction-sweep",
+   "unit": "contradiction_sweep",
+   "text": "No story fact established in one shot is contradicted by the next shot.",
+   "checks": [
+    "no_contradiction"
+   ],
+   "min_parts": 2,
+   "part_basis": "pairs",
+   "facts": [
+    "Ember's wing is torn at first and healed the next morning",
+    "the sky turns pink and gold at sunset on the peak"
+   ]
+  },
+  {
+   "id": "U-ANI-04.f3.events.event_order",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "events",
+   "card": null,
+   "unit": "event_order",
+   "text": "The depicted events follow the briefed order.",
+   "checks": [
+    "order_forward"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-ANI-04.f3.events.no_extra_event",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "events",
+   "card": null,
+   "unit": "no_extra_event",
+   "text": "No shot spends itself on a major event that the brief does not contain.",
+   "checks": [
+    "action_in_brief"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-ANI-04.f3.cast.no_extra_cast",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "cast",
+   "card": null,
+   "unit": "no_extra_cast",
+   "text": "No large central figure appears that is not in the brief's cast.",
+   "checks": [
+    "only_listed_figures"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-ANI-04.f3.event0.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event0",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Lian finds a small red dragon named Ember hiding in her grandmother's herb garden with a torn wing.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 0
+  },
+  {
+   "id": "U-ANI-04.f3.event1.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event1",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Lian bandages the wing with a strip of her scarf.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 1
+  },
+  {
+   "id": "U-ANI-04.f3.event2.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event2",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: the next morning Ember's wing is healed and it flaps with joy.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 2
+  },
+  {
+   "id": "U-ANI-04.f3.event3.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event3",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Lian climbs onto Ember's back and they soar above the rice terraces and the clouds.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 3
+  },
+  {
+   "id": "U-ANI-04.f3.event4.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event4",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: they fly through a cloud tunnel with Lian laughing.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 4
+  },
+  {
+   "id": "U-ANI-04.f3.event5.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event5",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: they reach a mountain peak with a ring of old stone arches and Ember lands and curls beside Lian.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 5
+  },
+  {
+   "id": "U-ANI-04.f3.event6.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event6",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: at sunset they watch the sky turn pink and gold from the peak.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 6
+  }
+ ]
+}

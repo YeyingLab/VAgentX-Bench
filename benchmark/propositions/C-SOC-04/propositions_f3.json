@@ -1,0 +1,256 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f3-c0 MECHANICALLY DERIVED, not frozen, awaits user spot-check",
+ "task": "C-SOC-04",
+ "units": [
+  {
+   "id": "C-SOC-04.f3.events.event_table",
+   "type": "f3",
+   "axis": "table",
+   "kind": "table",
+   "entity": "events",
+   "card": "judge-event-table",
+   "unit": "event_table",
+   "text": "Shot-by-shot event table for the brief's events.",
+   "checks": [
+    "table"
+   ],
+   "min_parts": 1,
+   "part_basis": "shots",
+   "events": [
+    "a third-person follow shot of a runner",
+    "a riverside path at dawn",
+    "a bridge arch",
+    "a city street with a few cars",
+    "a corner and a bakery"
+   ],
+   "cast": "The runner, the few cars"
+  },
+  {
+   "id": "C-SOC-04.f3.link1.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link1",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After the runner jogs along the riverside path at dawn, she passes under a bridge arch.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "the runner jogs along the riverside path at dawn",
+    "she passes under a bridge arch"
+   ]
+  },
+  {
+   "id": "C-SOC-04.f3.link2.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link2",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After the bridge arch, she crosses onto a city street with a few cars.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "the bridge arch",
+    "she crosses onto a city street with a few cars"
+   ]
+  },
+  {
+   "id": "C-SOC-04.f3.link3.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link3",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After the city street, she turns a corner and runs past a bakery.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "the city street",
+    "she turns a corner and runs past a bakery"
+   ]
+  },
+  {
+   "id": "C-SOC-04.f3.referents.referent_cut",
+   "type": "f3",
+   "axis": "F3.3",
+   "kind": "referent",
+   "entity": "referents",
+   "card": "judge-referent-cut",
+   "unit": "referent_cut",
+   "text": "At each continuation cut the same referents keep their story role and the action in progress continues.",
+   "checks": [
+    "same_referent_role",
+    "action_continues"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts",
+   "referents": [
+    "The runner: keeps the same story role",
+    "the few cars: keeps the same story role"
+   ]
+  },
+  {
+   "id": "C-SOC-04.f3.facts.contradiction_sweep",
+   "type": "f3",
+   "axis": "F3.3",
+   "kind": "facts",
+   "entity": "facts",
+   "card": "judge-contradiction-sweep",
+   "unit": "contradiction_sweep",
+   "text": "No story fact established in one shot is contradicted by the next shot.",
+   "checks": [
+    "no_contradiction"
+   ],
+   "min_parts": 2,
+   "part_basis": "pairs",
+   "facts": [
+    "she turns a corner and runs past a bakery"
+   ]
+  },
+  {
+   "id": "C-SOC-04.f3.events.event_order",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "events",
+   "card": null,
+   "unit": "event_order",
+   "text": "The depicted events follow the briefed order.",
+   "checks": [
+    "order_forward"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "C-SOC-04.f3.events.no_extra_event",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "events",
+   "card": null,
+   "unit": "no_extra_event",
+   "text": "No shot spends itself on a major event that the brief does not contain.",
+   "checks": [
+    "action_in_brief"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "C-SOC-04.f3.cast.no_extra_cast",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "cast",
+   "card": null,
+   "unit": "no_extra_cast",
+   "text": "No large central figure appears that is not in the brief's cast.",
+   "checks": [
+    "only_listed_figures"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "C-SOC-04.f3.event0.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event0",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: a third-person follow shot of a runner.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 0
+  },
+  {
+   "id": "C-SOC-04.f3.event1.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event1",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: a riverside path at dawn.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 1
+  },
+  {
+   "id": "C-SOC-04.f3.event2.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event2",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: a bridge arch.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 2
+  },
+  {
+   "id": "C-SOC-04.f3.event3.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event3",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: a city street with a few cars.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 3
+  },
+  {
+   "id": "C-SOC-04.f3.event4.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event4",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: a corner and a bakery.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 4
+  }
+ ]
+}

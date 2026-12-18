@@ -1,0 +1,15 @@
+{
+ "task": "U-ANI-13",
+ "n_shots_plan": 7,
+ "n_shots_defective_film": 6,
+ "defects": [
+  {
+   "type": "colour_shift",
+   "shot_index_1based": 5
+  },
+  {
+   "type": "missing_shot",
+   "shot_index_1based": 3
+  }
+ ]
+}

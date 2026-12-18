@@ -1,0 +1,324 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-CUL-03",
+ "units": [
+  {
+   "id": "U-CUL-03.f2.the_kitchen.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the kitchen",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the kitchen (the family kitchen with a floured board, a big pot and a table).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_kitchen.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the kitchen",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the kitchen shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_dumplings.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the dumplings",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the dumplings (the dumplings) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_dumplings.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the dumplings",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the dumplings stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_dumplings.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the dumplings",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the dumplings is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_big_pot.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the big pot",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the big pot (the big pot of boiling water) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_big_pot.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the big pot",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the big pot stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_big_pot.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the big pot",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the big pot is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_coin.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the coin",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the coin (the coin hidden in Bao's dumpling) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_coin.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the coin",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the coin stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_coin.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the coin",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the coin is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_dough.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the dough",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the dough (the dough on the floured board) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_dough.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the dough",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the dough stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_dough.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the dough",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the dough is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.the_dumplings.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the dumplings",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the dumplings (change): dough rolled out -> filled and pleated -> cooked in the pot -> eaten at the table.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "dough rolled out",
+    "filled and pleated",
+    "cooked in the pot",
+    "eaten at the table"
+   ]
+  },
+  {
+   "id": "U-CUL-03.f2.the_kitchen.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the kitchen",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the kitchen (change): clear air -> filled with steam.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "clear air",
+    "filled with steam"
+   ]
+  },
+  {
+   "id": "U-CUL-03.f2.the_kitchen.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the kitchen",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the kitchen the kitchen keeps the same layout in every shot in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-03.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the dumplings, the kitchen continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CUL-03.f2.the_kitchen.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the kitchen",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the kitchen the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

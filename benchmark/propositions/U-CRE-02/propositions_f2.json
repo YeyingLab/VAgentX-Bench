@@ -1,0 +1,270 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-CRE-02",
+ "units": [
+  {
+   "id": "U-CRE-02.f2.the_desert_like_landscape_wi.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the desert-like landscape with the clock tower",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the desert-like landscape with the clock tower (a still desert-like landscape with a tall stone clock tower under a pale orange sky).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-02.f2.the_desert_like_landscape_wi.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the desert-like landscape with the clock tower",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the desert-like landscape with the clock tower shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-02.f2.the_golden_river.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the golden river",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the golden river (the golden river winding across the sand to the horizon).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-02.f2.the_golden_river.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the golden river",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the golden river shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-02.f2.the_desert_like_landscape_wi.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the desert-like landscape with the clock tower+the golden river",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the desert-like landscape with the clock tower and the golden river look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-02.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the desert-like landscape with the clock tower -> the golden river.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-CRE-02.f2.the_hourglass_shaped_boats.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the hourglass-shaped boats",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the hourglass-shaped boats (little hourglass-shaped boats drifting on the river) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-02.f2.the_hourglass_shaped_boats.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the hourglass-shaped boats",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the hourglass-shaped boats stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-02.f2.the_hourglass_shaped_boats.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the hourglass-shaped boats",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the hourglass-shaped boats is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-02.f2.the_clock_face.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the clock face",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the clock face (irreversible): an intact clock face with the hands at about noon -> the clock face drooping and melting like wax -> the clock face gone from the empty tower.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "irreversible",
+   "stages": [
+    "an intact clock face with the hands at about noon",
+    "the clock face drooping and melting like wax",
+    "the clock face gone from the empty tower"
+   ]
+  },
+  {
+   "id": "U-CRE-02.f2.the_golden_liquid.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the golden liquid",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the golden liquid (change): liquid running down the tower -> liquid spreading across the sand -> a river winding to the horizon reflecting the sky.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "liquid running down the tower",
+    "liquid spreading across the sand",
+    "a river winding to the horizon reflecting the sky"
+   ]
+  },
+  {
+   "id": "U-CRE-02.f2.the_film.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the film",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: a pale orange sky.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a pale orange sky"
+   ]
+  },
+  {
+   "id": "U-CRE-02.f2.the_landscape.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the landscape",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the landscape it is a still, desert-like landscape with the tower standing alone in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-02.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the clock face, the golden liquid continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CRE-02.f2.the_desert_like_landscape_wi.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the desert-like landscape with the clock tower",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the desert-like landscape with the clock tower the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

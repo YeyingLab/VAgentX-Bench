@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-CIN-02",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-CIN-02.f7.ship_descend",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "ship_descend",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The black ship descends slowly from the clouds and then hangs still above the dunes, without falling or drifting sideways.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-CIN-02.f7.shadow_long",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "shadow_long",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Imara's shadow stretches long on the sand and moves with her as she walks, consistent with a low sun.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

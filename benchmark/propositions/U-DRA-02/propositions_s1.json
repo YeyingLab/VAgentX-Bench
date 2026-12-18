@@ -1,0 +1,290 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-DRA-02",
+ "units": [
+  {
+   "id": "U-DRA-02.s1.the_librarian.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "The librarian",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "The librarian (a woman in her fifties, round glasses, a grey cardigan and a ring of keys) is visible in each planned shot: shot 4, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "U-DRA-02.s1.xiaoman.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Xiaoman",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Xiaoman (a woman in her early twenties, shoulder-length black hair, a beige knit sweater and a canvas bag) is visible in each planned shot: shot 1, shot 2, shot 3, shot 4, shot 5, shot 6, shot 7, shot 8, shot 9, shot 10.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "U-DRA-02.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 1; shot 2: 1; shot 3: 1; shot 4: 2; shot 5: 1; shot 6: 2; shot 7: 1; shot 8: 1; shot 9: 1; shot 10: 1. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1
+   }
+  },
+  {
+   "id": "U-DRA-02.s1.library_ground_floor.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Library ground floor",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 4, shot 9, shot 10 the film shows this place: Library ground floor: the ground floor of the old library with shelves and a checkout desk.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    4,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "U-DRA-02.s1.xiaoman_s_home.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Xiaoman's home",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 2, shot 3 the film shows this place: Xiaoman's home: a home with a desk and a lamp.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "U-DRA-02.s1.second_floor.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Second floor",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 5, shot 6, shot 7, shot 8 the film shows this place: Second floor: the second-floor corridor and a small reading room at its far end.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-DRA-02.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the yellowed book of poems; the folded library card; the green desk lamp; the librarian's key ring.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the yellowed book of poems",
+    "the folded library card",
+    "the green desk lamp",
+    "the librarian's key ring"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-02.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Library ground floor: the ground floor of the old library with shelves and a checkout desk",
+   "onstage": [
+    "Xiaoman"
+   ],
+   "action": "Xiaoman pulls a yellowed book of poems from a shelf and checks it out at the desk.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Xiaoman's home: a home with a desk and a lamp",
+   "onstage": [
+    "Xiaoman"
+   ],
+   "action": "Under her desk lamp she opens the book and a folded library card falls out.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Xiaoman's home: a home with a desk and a lamp",
+   "onstage": [
+    "Xiaoman"
+   ],
+   "action": "Close-up of the old card in her hands, its handwriting faded; she holds it up to the lamp.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Library ground floor: the ground floor of the old library with shelves and a checkout desk",
+   "onstage": [
+    "Xiaoman",
+    "The librarian"
+   ],
+   "action": "The next day Xiaoman shows the card to the librarian, who studies it and points upstairs.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Second floor: the second-floor corridor and a small reading room at its far end",
+   "onstage": [
+    "Xiaoman"
+   ],
+   "action": "Xiaoman turns the card over, studies its back, and walks to a locked door at the end of the corridor.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Second floor: the second-floor corridor and a small reading room at its far end",
+   "onstage": [
+    "Xiaoman",
+    "The librarian"
+   ],
+   "action": "The librarian unlocks the door; inside there is a desk and an unlit green lamp.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 7,
+   "setting": "Second floor: the second-floor corridor and a small reading room at its far end",
+   "onstage": [
+    "Xiaoman"
+   ],
+   "action": "Xiaoman places the card on the desk; the green lamp lights up.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 8,
+   "setting": "Second floor: the second-floor corridor and a small reading room at its far end",
+   "onstage": [
+    "Xiaoman"
+   ],
+   "action": "Xiaoman steps back out through the open doorway; the green glow stays on behind her.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 9,
+   "setting": "Library ground floor: the ground floor of the old library with shelves and a checkout desk",
+   "onstage": [
+    "Xiaoman"
+   ],
+   "action": "Xiaoman returns the poetry book to its original shelf.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 10,
+   "setting": "Library ground floor: the ground floor of the old library with shelves and a checkout desk",
+   "onstage": [
+    "Xiaoman"
+   ],
+   "action": "She turns and walks away from the shelf.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

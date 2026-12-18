@@ -1,0 +1,410 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-CIN-01",
+ "units": [
+  {
+   "id": "U-CIN-01.f2.the_alley.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the alley",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the alley (a narrow rainy alley with a flickering streetlamp and a stack of crates).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_alley.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the alley",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the alley shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_car.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the car",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the car (the car Cole steps out of).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_car.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the car",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the car shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_alley_the_car.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the alley+the car",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the alley and the car look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the car -> the alley.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-CIN-01.f2.the_envelope.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the envelope",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the envelope (the small envelope) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_envelope.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the envelope",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the envelope stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_envelope.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the envelope",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the envelope is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_crates.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the crates",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the crates (the stack of crates) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_crates.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the crates",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the crates stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_crates.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the crates",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the crates is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_streetlamp.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the streetlamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the streetlamp (the flickering streetlamp) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_streetlamp.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the streetlamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the streetlamp stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_streetlamp.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the streetlamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the streetlamp is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.cole_s_revolver.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Cole's revolver",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "Cole's revolver (Cole's revolver) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.cole_s_revolver.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Cole's revolver",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "Cole's revolver stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.cole_s_revolver.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Cole's revolver",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of Cole's revolver is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.the_envelope.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the envelope",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the envelope (change): in Vera's hand -> in Cole's hand -> lying in a puddle.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "in Vera's hand",
+    "in Cole's hand",
+    "lying in a puddle"
+   ]
+  },
+  {
+   "id": "U-CIN-01.f2.the_alley.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the alley",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the alley (change): lit by the streetlamp -> dark after the gunshot.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "lit by the streetlamp",
+    "dark after the gunshot"
+   ]
+  },
+  {
+   "id": "U-CIN-01.f2.the_film.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the film",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: rainy night in black and white.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "rainy night in black and white"
+   ]
+  },
+  {
+   "id": "U-CIN-01.f2.the_alley.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the alley",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the alley the narrow alley with the streetlamp and crates keeps the same layout in every shot in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-01.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the alley, the envelope continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CIN-01.f2.the_alley.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the alley",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the alley the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

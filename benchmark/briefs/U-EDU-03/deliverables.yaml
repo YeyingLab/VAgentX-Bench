@@ -1,0 +1,4 @@
+final.mp4: video with an audio stream
+shot_manifest.json: shot list with start/end seconds
+report.md: what was made and any problems
+optional per-shot clips: S{shot:02d}.mp4 (shot number as in your own shot list)

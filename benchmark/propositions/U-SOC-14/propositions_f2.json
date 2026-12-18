@@ -1,0 +1,251 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-SOC-14",
+ "units": [
+  {
+   "id": "U-SOC-14.f2.the_sunny_balcony.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the sunny balcony",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the sunny balcony (Nora's sunny balcony with the pot in one corner).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-14.f2.the_sunny_balcony.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the sunny balcony",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the sunny balcony shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-14.f2.the_calendar.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the calendar",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the calendar (Nora's calendar showing a week passing) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-14.f2.the_calendar.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the calendar",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the calendar stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-14.f2.the_calendar.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the calendar",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the calendar is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-14.f2.the_bamboo_stick.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bamboo stick",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the bamboo stick (the bamboo stick the seedlings are tied to) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-14.f2.the_bamboo_stick.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bamboo stick",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the bamboo stick stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-14.f2.the_bamboo_stick.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bamboo stick",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the bamboo stick is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-14.f2.the_tomato_plants.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the tomato plants",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the tomato plants (irreversible): three small seedlings just planted -> taller seedlings tied to a bamboo stick -> tiny green tomatoes -> red tomatoes at the end of the week.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "irreversible",
+   "stages": [
+    "three small seedlings just planted",
+    "taller seedlings tied to a bamboo stick",
+    "tiny green tomatoes",
+    "red tomatoes at the end of the week"
+   ]
+  },
+  {
+   "id": "U-SOC-14.f2.the_pot.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the pot",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the pot (roundtrip): the pot in the corner of the balcony -> the same pot in the same corner at the end.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "roundtrip",
+   "stages": [
+    "the pot in the corner of the balcony",
+    "the same pot in the same corner at the end"
+   ]
+  },
+  {
+   "id": "U-SOC-14.f2.the_balcony.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the balcony",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: sunny daylight in every scene.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "sunny daylight in every scene"
+   ]
+  },
+  {
+   "id": "U-SOC-14.f2.the_balcony.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the balcony",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the balcony the pot stands in the same corner in every scene in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-14.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the pot, the tomato plants continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-SOC-14.f2.the_sunny_balcony.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the sunny balcony",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the sunny balcony the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

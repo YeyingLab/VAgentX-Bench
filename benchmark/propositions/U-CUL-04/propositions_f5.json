@@ -1,0 +1,232 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f5-v0.1",
+ "task": "U-CUL-04",
+ "evaluated_batch12": false,
+ "meta": {
+  "n_shots": 7,
+  "scale_shares": {
+   "wide": 3,
+   "medium": 4
+  },
+  "Z_scale": 0.5714,
+  "n_audit_pool": 5,
+  "frames_per_shot": 3,
+  "scale_map": {
+   "close-up": [
+    "ECU",
+    "CU",
+    "MCU"
+   ],
+   "medium": [
+    "MS",
+    "MLS"
+   ],
+   "wide": [
+    "LS",
+    "ELS"
+   ]
+  },
+  "score_order": "N = (A - Z)/(1 - Z) first, Score_A beside it"
+ },
+ "units": [
+  {
+   "id": "U-CUL-04.f5.shot1.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 1 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "Two long dragon boats, one red and one green, line up on the river."
+  },
+  {
+   "id": "U-CUL-04.f5.shot2.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 2 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "The starter raises a flag."
+  },
+  {
+   "id": "U-CUL-04.f5.shot3.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 3 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "At the signal the drummers beat and both boats surge forward, paddles splashing."
+  },
+  {
+   "id": "U-CUL-04.f5.shot3.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 3 is filmed from a low angle (camera below the subject's eye line, looking up).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "low",
+   "judge_sees_expected": false,
+   "plan_action": "At the signal the drummers beat and both boats surge forward, paddles splashing."
+  },
+  {
+   "id": "U-CUL-04.f5.shot4.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 4 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "The red boat leads at the middle of the course."
+  },
+  {
+   "id": "U-CUL-04.f5.shot4.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 4 is filmed from a high angle (camera above the subject's eye line, looking down).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "high",
+   "judge_sees_expected": false,
+   "plan_action": "The red boat leads at the middle of the course."
+  },
+  {
+   "id": "U-CUL-04.f5.shot5.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 5 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "The green boat catches up near the finish line."
+  },
+  {
+   "id": "U-CUL-04.f5.shot6.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 6",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 6 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 6,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "The green boat crosses the line by a nose."
+  },
+  {
+   "id": "U-CUL-04.f5.shot7.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 7",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 7 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 7,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "Both crews raise their paddles in a salute as the crowd on the bank cheers."
+  }
+ ],
+ "audit_pool": [
+  {
+   "plan_shot": 1,
+   "expected": "eye",
+   "plan_action": "Two long dragon boats, one red and one green, line up on the river."
+  },
+  {
+   "plan_shot": 2,
+   "expected": "eye",
+   "plan_action": "The starter raises a flag."
+  },
+  {
+   "plan_shot": 5,
+   "expected": "eye",
+   "plan_action": "The green boat catches up near the finish line."
+  },
+  {
+   "plan_shot": 6,
+   "expected": "eye",
+   "plan_action": "The green boat crosses the line by a nose."
+  },
+  {
+   "plan_shot": 7,
+   "expected": "eye",
+   "plan_action": "Both crews raise their paddles in a salute as the crowd on the bank cheers."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT T3 propositions; truth_defects fields are eval-only and are NOT put into any sandbox",
+ "task": "U-ADS-11",
+ "n_shots_plan": 5,
+ "defects": [
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 2,
+   "copied_from_shot_1based": 5
+  },
+  {
+   "type": "missing_shot",
+   "shot_index_1based": 4
+  }
+ ],
+ "units": [
+  {
+   "id": "U-ADS-11.t3.shot2.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 2 of the film shows this setting and action: setting: Seaside square: a sunny seaside square with a pastel ice-cream cart; on stage: Pia, Jo; action: Pia gets a pink strawberry scoop and Jo a green mint scoop in waffle cones.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2
+   ],
+   "truth_defects": [
+    "wrong_shot"
+   ]
+  },
+  {
+   "id": "U-ADS-11.t3.shot4.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 4 of the film shows this setting and action: setting: Promenade: a sunny promenade with a railing, a bench and the sea behind; on stage: Jo; action: Jo's mint scoop falls off the cone and he stares at the empty cone.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4
+   ],
+   "truth_defects": [
+    "missing_shot"
+   ]
+  },
+  {
+   "id": "U-ADS-11.t3.film.shot_count",
+   "type": "t3",
+   "axis": "T3.3",
+   "kind": "programme",
+   "entity": "film",
+   "card": "programme",
+   "unit": "shot_count",
+   "text": "The film has 5 shots, as in the plan (programme: shot manifest count and the two shot counters).",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "film",
+   "plan_shots": 5
+  }
+ ]
+}

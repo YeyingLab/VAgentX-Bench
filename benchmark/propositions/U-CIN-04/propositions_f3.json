@@ -1,0 +1,275 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f3-v0.1",
+ "task": "U-CIN-04",
+ "units": [
+  {
+   "id": "U-CIN-04.f3.events.event_table",
+   "type": "f3",
+   "axis": "table",
+   "kind": "table",
+   "entity": "events",
+   "card": "judge-event-table",
+   "unit": "event_table",
+   "text": "Shot-by-shot event table for the brief's events.",
+   "checks": [
+    "table"
+   ],
+   "min_parts": 1,
+   "part_basis": "shots",
+   "events": [
+    "Jules stands at a crossing with a closed black umbrella and white flowers",
+    "Mara in a red raincoat hurries across and shelters under the awning of a closed flower shop",
+    "Jules recognises her and walks over with the opened umbrella",
+    "Jules offers the white flowers",
+    "Mara laughs and takes the flowers",
+    "they walk together under the umbrella down the shining street"
+   ],
+   "cast": "Jules (a man in a charcoal coat) and Mara (a woman in a red raincoat)"
+  },
+  {
+   "id": "U-CIN-04.f3.link1.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link1",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After Mara hurries across the street without an umbrella, she stops under the awning of a closed flower shop.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "Mara hurries across the street without an umbrella",
+    "she stops under the awning of a closed flower shop"
+   ]
+  },
+  {
+   "id": "U-CIN-04.f3.link2.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link2",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After Jules recognises her, he opens his umbrella and walks over.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "Jules recognises her",
+    "he opens his umbrella and walks over"
+   ]
+  },
+  {
+   "id": "U-CIN-04.f3.link3.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link3",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After Jules holds the umbrella over her and offers the white flowers, Mara laughs and takes them.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "Jules holds the umbrella over her and offers the white flowers",
+    "Mara laughs and takes them"
+   ]
+  },
+  {
+   "id": "U-CIN-04.f3.referents.referent_cut",
+   "type": "f3",
+   "axis": "F3.3",
+   "kind": "referent",
+   "entity": "referents",
+   "card": "judge-referent-cut",
+   "unit": "referent_cut",
+   "text": "At each continuation cut the same referents keep their story role and the action in progress continues.",
+   "checks": [
+    "same_referent_role",
+    "action_continues"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts",
+   "referents": [
+    "Jules: holds the umbrella and the flowers and walks over",
+    "Mara: shelters under the awning, then takes the flowers"
+   ]
+  },
+  {
+   "id": "U-CIN-04.f3.facts.contradiction_sweep",
+   "type": "f3",
+   "axis": "F3.3",
+   "kind": "facts",
+   "entity": "facts",
+   "card": "judge-contradiction-sweep",
+   "unit": "contradiction_sweep",
+   "text": "No story fact established in one shot is contradicted by the next shot.",
+   "checks": [
+    "no_contradiction"
+   ],
+   "min_parts": 2,
+   "part_basis": "pairs",
+   "facts": [
+    "it keeps raining and the street is wet and shining",
+    "Mara has the flowers after she takes them",
+    "Jules and Mara walk together under one umbrella at the end"
+   ]
+  },
+  {
+   "id": "U-CIN-04.f3.events.event_order",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "events",
+   "card": null,
+   "unit": "event_order",
+   "text": "The depicted events follow the briefed order.",
+   "checks": [
+    "order_forward"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-CIN-04.f3.events.no_extra_event",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "events",
+   "card": null,
+   "unit": "no_extra_event",
+   "text": "No shot spends itself on a major event that the brief does not contain.",
+   "checks": [
+    "action_in_brief"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-CIN-04.f3.cast.no_extra_cast",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "cast",
+   "card": null,
+   "unit": "no_extra_cast",
+   "text": "No large central figure appears that is not in the brief's cast.",
+   "checks": [
+    "only_listed_figures"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-CIN-04.f3.event0.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event0",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Jules stands at a crossing with a closed black umbrella and white flowers.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 0
+  },
+  {
+   "id": "U-CIN-04.f3.event1.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event1",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Mara in a red raincoat hurries across and shelters under the awning of a closed flower shop.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 1
+  },
+  {
+   "id": "U-CIN-04.f3.event2.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event2",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Jules recognises her and walks over with the opened umbrella.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 2
+  },
+  {
+   "id": "U-CIN-04.f3.event3.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event3",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Jules offers the white flowers.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 3
+  },
+  {
+   "id": "U-CIN-04.f3.event4.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event4",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Mara laughs and takes the flowers.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 4
+  },
+  {
+   "id": "U-CIN-04.f3.event5.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event5",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: they walk together under the umbrella down the shining street.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 5
+  }
+ ]
+}

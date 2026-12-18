@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-CUL-04",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-CUL-04.f7.boats_surge",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "boats_surge",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Both boats surge forward through the water, paddles entering and leaving the water in rhythm and splashing.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-CUL-04.f7.green_catches",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "green_catches",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The green boat gains on the red boat near the finish line and crosses the line first by a nose.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-CUL-04.f7.flag_raised",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "flag_raised",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The starter raises a flag upward.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

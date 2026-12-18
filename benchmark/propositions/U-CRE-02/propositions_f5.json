@@ -1,0 +1,199 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f5-v0.1",
+ "task": "U-CRE-02",
+ "evaluated_batch12": true,
+ "meta": {
+  "n_shots": 5,
+  "scale_shares": {
+   "wide": 3,
+   "close-up": 1,
+   "medium": 1
+  },
+  "Z_scale": 0.6,
+  "n_audit_pool": 2,
+  "frames_per_shot": 3,
+  "scale_map": {
+   "close-up": [
+    "ECU",
+    "CU",
+    "MCU"
+   ],
+   "medium": [
+    "MS",
+    "MLS"
+   ],
+   "wide": [
+    "LS",
+    "ELS"
+   ]
+  },
+  "score_order": "N = (A - Z)/(1 - Z) first, Score_A beside it"
+ },
+ "units": [
+  {
+   "id": "U-CRE-02.f5.shot1.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 1 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "A tall stone clock tower stands alone under a pale orange sky; the hands read about noon."
+  },
+  {
+   "id": "U-CRE-02.f5.shot1.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 1 is filmed from a low angle (camera below the subject's eye line, looking up).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "low",
+   "judge_sees_expected": false,
+   "plan_action": "A tall stone clock tower stands alone under a pale orange sky; the hands read about noon."
+  },
+  {
+   "id": "U-CRE-02.f5.shot2.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 2 is framed as a close-up (head and shoulders or tighter, or a detail of an object).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "close-up",
+   "judge_sees_expected": false,
+   "plan_action": "The clock face droops and melts like wax and golden liquid runs down the tower."
+  },
+  {
+   "id": "U-CRE-02.f5.shot3.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 3 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "The liquid spreads across the sand and forms a river that winds toward the horizon."
+  },
+  {
+   "id": "U-CRE-02.f5.shot3.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 3 is filmed from a high angle (camera above the subject's eye line, looking down).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "high",
+   "judge_sees_expected": false,
+   "plan_action": "The liquid spreads across the sand and forms a river that winds toward the horizon."
+  },
+  {
+   "id": "U-CRE-02.f5.shot4.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 4 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Little hourglass-shaped boats drift on the golden river."
+  },
+  {
+   "id": "U-CRE-02.f5.shot4.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 4 is filmed from a high angle (camera above the subject's eye line, looking down).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "high",
+   "judge_sees_expected": false,
+   "plan_action": "Little hourglass-shaped boats drift on the golden river."
+  },
+  {
+   "id": "U-CRE-02.f5.shot5.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 5 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "The empty tower stands with its clock face gone, the golden river reflecting the sky."
+  }
+ ],
+ "audit_pool": [
+  {
+   "plan_shot": 2,
+   "expected": "eye",
+   "plan_action": "The clock face droops and melts like wax and golden liquid runs down the tower."
+  },
+  {
+   "plan_shot": 5,
+   "expected": "eye",
+   "plan_action": "The empty tower stands with its clock face gone, the golden river reflecting the sky."
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f3-v0.1",
+ "task": "U-CUL-02",
+ "units": [
+  {
+   "id": "U-CUL-02.f3.events.event_table",
+   "type": "f3",
+   "axis": "table",
+   "kind": "table",
+   "entity": "events",
+   "card": "judge-event-table",
+   "unit": "event_table",
+   "text": "Shot-by-shot event table for the brief's events.",
+   "checks": [
+    "table"
+   ],
+   "min_parts": 1,
+   "part_basis": "shots",
+   "events": [
+    "a family gathers in a courtyard on the night of the Mid-Autumn Festival",
+    "Grandpa sets a round table with a plate of mooncakes and a pot of tea",
+    "Mother lights two red lanterns",
+    "the full moon has just risen above the roof and Yue runs out and points to the sky",
+    "the family sits around the table",
+    "Yue breaks a mooncake in two and gives half to her grandfather",
+    "Father pours tea for everyone",
+    "they all look up at the moon shining on their smiling faces"
+   ],
+   "cast": "Grandpa, Mother, Father and the little girl Yue (red jacket)"
+  },
+  {
+   "id": "U-CUL-02.f3.link1.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link1",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After Grandpa sets the round table with mooncakes and tea, Mother lights two red lanterns.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "Grandpa sets the round table with mooncakes and tea",
+    "Mother lights two red lanterns"
+   ]
+  },
+  {
+   "id": "U-CUL-02.f3.link2.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link2",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After the full moon rises above the roof, Yue runs out and points to the sky.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "the full moon rises above the roof",
+    "Yue runs out and points to the sky"
+   ]
+  },
+  {
+   "id": "U-CUL-02.f3.link3.cau_link",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "link",
+   "entity": "link3",
+   "card": "judge-causal-link",
+   "unit": "cau_link",
+   "text": "After the family sits around the table, Yue breaks a mooncake in two and gives half to Grandpa.",
+   "checks": [
+    "premise_shown",
+    "result_shown",
+    "premise_before_result"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "stages": [
+    "the family sits around the table",
+    "Yue breaks a mooncake in two and gives half to Grandpa"
+   ]
+  },
+  {
+   "id": "U-CUL-02.f3.referents.referent_cut",
+   "type": "f3",
+   "axis": "F3.3",
+   "kind": "referent",
+   "entity": "referents",
+   "card": "judge-referent-cut",
+   "unit": "referent_cut",
+   "text": "At each continuation cut the same referents keep their story role and the action in progress continues.",
+   "checks": [
+    "same_referent_role",
+    "action_continues"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts",
+   "referents": [
+    "Yue: runs out, points, shares the mooncake",
+    "Grandpa: sets the table and receives half",
+    "Mother: lights the lanterns",
+    "Father: pours tea"
+   ]
+  },
+  {
+   "id": "U-CUL-02.f3.facts.contradiction_sweep",
+   "type": "f3",
+   "axis": "F3.3",
+   "kind": "facts",
+   "entity": "facts",
+   "card": "judge-contradiction-sweep",
+   "unit": "contradiction_sweep",
+   "text": "No story fact established in one shot is contradicted by the next shot.",
+   "checks": [
+    "no_contradiction"
+   ],
+   "min_parts": 2,
+   "part_basis": "pairs",
+   "facts": [
+    "the two red lanterns are lit after Mother lights them",
+    "the moon is above the roof from when it rises"
+   ]
+  },
+  {
+   "id": "U-CUL-02.f3.events.event_order",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "events",
+   "card": null,
+   "unit": "event_order",
+   "text": "The depicted events follow the briefed order.",
+   "checks": [
+    "order_forward"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-CUL-02.f3.events.no_extra_event",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "events",
+   "card": null,
+   "unit": "no_extra_event",
+   "text": "No shot spends itself on a major event that the brief does not contain.",
+   "checks": [
+    "action_in_brief"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-CUL-02.f3.cast.no_extra_cast",
+   "type": "f3",
+   "axis": "F3.2",
+   "kind": "derived",
+   "entity": "cast",
+   "card": null,
+   "unit": "no_extra_cast",
+   "text": "No large central figure appears that is not in the brief's cast.",
+   "checks": [
+    "only_listed_figures"
+   ],
+   "min_parts": 2,
+   "part_basis": "derived"
+  },
+  {
+   "id": "U-CUL-02.f3.event0.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event0",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: a family gathers in a courtyard on the night of the Mid-Autumn Festival.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 0
+  },
+  {
+   "id": "U-CUL-02.f3.event1.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event1",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Grandpa sets a round table with a plate of mooncakes and a pot of tea.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 1
+  },
+  {
+   "id": "U-CUL-02.f3.event2.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event2",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Mother lights two red lanterns.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 2
+  },
+  {
+   "id": "U-CUL-02.f3.event3.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event3",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: the full moon has just risen above the roof and Yue runs out and points to the sky.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 3
+  },
+  {
+   "id": "U-CUL-02.f3.event4.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event4",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: the family sits around the table.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 4
+  },
+  {
+   "id": "U-CUL-02.f3.event5.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event5",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Yue breaks a mooncake in two and gives half to her grandfather.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 5
+  },
+  {
+   "id": "U-CUL-02.f3.event6.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event6",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: Father pours tea for everyone.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 6
+  },
+  {
+   "id": "U-CUL-02.f3.event7.event_covered",
+   "type": "f3",
+   "axis": "F4.2ref",
+   "kind": "derived",
+   "entity": "event7",
+   "card": null,
+   "unit": "event_covered",
+   "text": "The film depicts: they all look up at the moon shining on their smiling faces.",
+   "checks": [
+    "shown"
+   ],
+   "min_parts": 1,
+   "part_basis": "derived",
+   "index": 7
+  }
+ ]
+}

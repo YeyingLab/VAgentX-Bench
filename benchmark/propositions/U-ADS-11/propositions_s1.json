@@ -1,0 +1,216 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-ADS-11",
+ "units": [
+  {
+   "id": "U-ADS-11.s1.jo.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Jo",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Jo (a boy of about eight, messy hair, a striped blue t-shirt and shorts) is visible in each planned shot: shot 1, shot 2, shot 3, shot 4, shot 5.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "U-ADS-11.s1.pia.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Pia",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Pia (a girl of about eight, short curly hair, a red polka-dot sundress) is visible in each planned shot: shot 1, shot 2, shot 3, shot 5.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "U-ADS-11.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 2; shot 2: 2; shot 3: 2; shot 4: 1; shot 5: 2. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 1,
+    "5": 2
+   }
+  },
+  {
+   "id": "U-ADS-11.s1.seaside_square.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Seaside square",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2 the film shows this place: Seaside square: a sunny seaside square with a pastel ice-cream cart.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "U-ADS-11.s1.promenade.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Promenade",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 3, shot 4, shot 5 the film shows this place: Promenade: a sunny promenade with a railing, a bench and the sea behind.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "U-ADS-11.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: a pastel ice-cream cart; a pink strawberry scoop in a waffle cone; a green mint scoop; the bench by the sea.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "a pastel ice-cream cart",
+    "a pink strawberry scoop in a waffle cone",
+    "a green mint scoop",
+    "the bench by the sea"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ADS-11.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Seaside square: a sunny seaside square with a pastel ice-cream cart",
+   "onstage": [
+    "Pia",
+    "Jo"
+   ],
+   "action": "Pia and Jo run up to a pastel ice-cream cart.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Seaside square: a sunny seaside square with a pastel ice-cream cart",
+   "onstage": [
+    "Pia",
+    "Jo"
+   ],
+   "action": "Pia gets a pink strawberry scoop and Jo a green mint scoop in waffle cones.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Promenade: a sunny promenade with a railing, a bench and the sea behind",
+   "onstage": [
+    "Pia",
+    "Jo"
+   ],
+   "action": "They walk along the promenade as the scoops start to melt and drip.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Promenade: a sunny promenade with a railing, a bench and the sea behind",
+   "onstage": [
+    "Jo"
+   ],
+   "action": "Jo's mint scoop falls off the cone and he stares at the empty cone.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Promenade: a sunny promenade with a railing, a bench and the sea behind",
+   "onstage": [
+    "Pia",
+    "Jo"
+   ],
+   "action": "They sit on a bench by the sea and Pia holds out her pink scoop for Jo to bite.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

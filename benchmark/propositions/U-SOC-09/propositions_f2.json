@@ -1,0 +1,405 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-SOC-09",
+ "units": [
+  {
+   "id": "U-SOC-09.f2.the_hallway.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the hallway",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the hallway (the hallway with a shelf and coat pockets).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_hallway.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the hallway",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the hallway shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_living_room.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the living room",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the living room (the living room with a sofa and cushions).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_living_room.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the living room",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the living room shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_front_door.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the front door",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the front door (the door Sam locks as he leaves).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_front_door.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the front door",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the front door shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_hallway_the_living_room.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the hallway+the living room",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the hallway and the living room look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_hallway_the_front_door.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the hallway+the front door",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the hallway and the front door look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_living_room_the_front_do.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the living room+the front door",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the living room and the front door look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the hallway -> the living room -> the hallway -> the front door.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-SOC-09.f2.the_hallway.place_return",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the hallway",
+   "card": "judge-loc-revisit",
+   "unit": "place_return",
+   "text": "After the living room, the film returns to the hallway and it looks like the same place as before.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-SOC-09.f2.the_red_backpack.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the red backpack",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the red backpack (Sam's red backpack) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_red_backpack.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the red backpack",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the red backpack stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_red_backpack.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the red backpack",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the red backpack is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_keys.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the keys",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the keys (the keys) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_keys.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the keys",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the keys stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_keys.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the keys",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the keys is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_sofa_cushions.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the sofa cushions",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the sofa cushions (the sofa cushions Sam searches under) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_sofa_cushions.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the sofa cushions",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the sofa cushions stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_sofa_cushions.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the sofa cushions",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the sofa cushions is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-09.f2.the_keys.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the keys",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the keys (change): lost, not in Sam's hands -> dangling from the backpack zipper -> in Sam's hand.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "lost, not in Sam's hands",
+    "dangling from the backpack zipper",
+    "in Sam's hand"
+   ]
+  },
+  {
+   "id": "U-SOC-09.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the keys continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-SOC-09.f2.the_hallway.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the hallway",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the hallway the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-SOC-09.f2.the_living_room.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the living room",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the living room the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

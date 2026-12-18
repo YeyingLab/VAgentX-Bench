@@ -1,0 +1,49 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT, mechanical parse of the PUBLIC structured brief shot plan (C-set); [] = continuous take / no plan",
+ "task": "C-ADS-01",
+ "units": [],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Cafe exterior: a small street cafe at dawn with warm window light",
+   "onstage": [],
+   "action": "At dawn a small street cafe lights up and opens.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Cafe counter: a wooden cafe counter with a grinder and an espresso machine",
+   "onstage": [
+    "Elsa"
+   ],
+   "action": "Elsa grinds coffee beans.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Cafe counter: a wooden cafe counter with a grinder and an espresso machine",
+   "onstage": [
+    "Elsa"
+   ],
+   "action": "Elsa pours milk into a cup and makes latte art.",
+   "perspective": "Close-up shot, high angle"
+  },
+  {
+   "shot": 4,
+   "setting": "Cafe counter: a wooden cafe counter with a grinder and an espresso machine",
+   "onstage": [
+    "Elsa"
+   ],
+   "action": "Elsa slides the cup across the counter.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "End card: a plain dark warm-brown background",
+   "onstage": [],
+   "action": "A dark end card shows the brand name and a tagline.",
+   "perspective": "Wide shot, eye level"
+  }
+ ]
+}

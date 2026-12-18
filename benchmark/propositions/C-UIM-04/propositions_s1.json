@@ -1,0 +1,36 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT, mechanical parse of the PUBLIC structured brief shot plan (C-set); [] = continuous take / no plan",
+ "task": "C-UIM-04",
+ "units": [],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Infographic screen: a clean light infographic screen with rounded cards",
+   "onstage": [],
+   "action": "A title card appears.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Infographic screen: a clean light infographic screen with rounded cards",
+   "onstage": [],
+   "action": "A card labelled Users counts up from zero to its final number.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Infographic screen: a clean light infographic screen with rounded cards",
+   "onstage": [],
+   "action": "A card labelled Satisfied counts up from zero to its percentage.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Infographic screen: a clean light infographic screen with rounded cards",
+   "onstage": [],
+   "action": "All three cards are shown with their final values.",
+   "perspective": "Wide shot, eye level"
+  }
+ ]
+}

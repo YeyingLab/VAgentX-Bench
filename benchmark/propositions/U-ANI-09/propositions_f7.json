@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-09",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-09.f7.float_zero_g",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "float_zero_g",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Objects in the station (the broth, the bowl, the spice jars) float without falling to a floor.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-ANI-09.f7.broth_swirl",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "broth_swirl",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The red spice dropped into the green broth spreads into a spiral swirl in the floating liquid.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-09.f7.bubble_pop",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "bubble_pop",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The floating bubble disappears when Sol pops it; it does not reform.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

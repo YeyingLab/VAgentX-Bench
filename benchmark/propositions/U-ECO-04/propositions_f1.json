@@ -1,0 +1,238 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-ECO-04",
+ "units": [
+  {
+   "id": "U-ECO-04.f1.ravi.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Ravi is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ECO-04.f1.ravi.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Ravi is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-04.f1.ravi.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Ravi in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ECO-04.f1.ravi.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Ravi looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ECO-04.f1.ravi.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_brief",
+   "text": "Ravi matches the brief description (a young man in a jacket) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-04.f1.ravi.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Ravi's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-04.f1.ravi.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Ravi keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-04.f1.white_pebble_shaped_char.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "hero_object",
+   "entity": "white pebble-shaped charging case",
+   "card": "judge-id-hero-object",
+   "unit": "presence",
+   "text": "the white pebble-shaped charging case is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ECO-04.f1.white_pebble_shaped_char.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "hero_object",
+   "entity": "white pebble-shaped charging case",
+   "card": "judge-id-hero-object",
+   "unit": "identity_cross_shot",
+   "text": "the white pebble-shaped charging case keeps the same shape, colour, parts and material in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "part_count",
+    "material"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-04.f1.white_pebble_shaped_char.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "hero_object",
+   "entity": "white pebble-shaped charging case",
+   "card": "judge-id-hero-object",
+   "unit": "within_shot",
+   "text": "the white pebble-shaped charging case keeps the same look from the start to the end of every shot in which it appears.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-04.f1.two_white_earbuds.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "hero_object",
+   "entity": "two white earbuds",
+   "card": "judge-id-hero-object",
+   "unit": "presence",
+   "text": "the two white earbuds is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ECO-04.f1.two_white_earbuds.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "hero_object",
+   "entity": "two white earbuds",
+   "card": "judge-id-hero-object",
+   "unit": "identity_cross_shot",
+   "text": "the two white earbuds keeps the same shape, colour, parts and material in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "part_count",
+    "material"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-04.f1.two_white_earbuds.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "hero_object",
+   "entity": "two white earbuds",
+   "card": "judge-id-hero-object",
+   "unit": "within_shot",
+   "text": "the two white earbuds keeps the same look from the start to the end of every shot in which it appears.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-04.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 1 distinct main character(s) appear (Ravi).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

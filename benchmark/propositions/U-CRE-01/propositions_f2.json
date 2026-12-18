@@ -1,0 +1,278 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-CRE-01",
+ "units": [
+  {
+   "id": "U-CRE-01.f2.the_clearing.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the clearing",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the clearing (a quiet clearing with bare soil and grass).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.the_clearing.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the clearing",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the clearing shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.the_seed.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the seed",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the seed (the tiny seed) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.the_seed.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the seed",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the seed stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.the_seed.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the seed",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the seed is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.the_chair.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the chair",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the chair (the wooden chair) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.the_chair.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the chair",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the chair stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.the_chair.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the chair",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the chair is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.the_boards.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the boards",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the boards (the boards sawn from the trunk) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.the_boards.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the boards",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the boards stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.the_boards.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the boards",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the boards is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.the_seed.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the seed",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the seed (change): a seed on bare soil -> a young tree with leaves -> a tall tree losing its leaves -> boards -> a wooden chair with a green sprout on its leg.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a seed on bare soil",
+    "a young tree with leaves",
+    "a tall tree losing its leaves",
+    "boards",
+    "a wooden chair with a green sprout on its leg"
+   ]
+  },
+  {
+   "id": "U-CRE-01.f2.the_film.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the film",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: a quiet clearing -> autumn leaves falling.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a quiet clearing",
+    "autumn leaves falling"
+   ]
+  },
+  {
+   "id": "U-CRE-01.f2.the_clearing.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the clearing",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the clearing the chair stands on the grass where the tree stood in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CRE-01.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the seed continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CRE-01.f2.the_clearing.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the clearing",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the clearing the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

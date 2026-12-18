@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ECO-12",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ECO-12.f7.pillow_dips",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "pillow_dips",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The pillow dips around Hugo's head under his weight and keeps its shape, then rises when he moves.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ECO-12.f7.bag_drops",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "bag_drops",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Hugo drops the bag and it falls down to the floor.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ECO-12.f7.morning_light",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "morning_light",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Sunlight enters through the window in the morning and the room brightens gradually.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

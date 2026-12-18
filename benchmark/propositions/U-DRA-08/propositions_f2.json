@@ -1,0 +1,472 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-DRA-08",
+ "units": [
+  {
+   "id": "U-DRA-08.f2.the_interview_waiting_room.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the interview waiting room",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the interview waiting room (an interview waiting room).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_interview_waiting_room.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the interview waiting room",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the interview waiting room shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_laundry.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the laundry",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the laundry (a laundry counter with a clerk).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_laundry.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the laundry",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the laundry shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.dina_s_flat.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Dina's flat",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows Dina's flat (Dina's flat).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.dina_s_flat.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "Dina's flat",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in Dina's flat shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_street_in_the_cold.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the street in the cold",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the street in the cold (the cold street in the evening).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_street_in_the_cold.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the street in the cold",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the street in the cold shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_interview_waiting_room_t.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the interview waiting room+the laundry",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the interview waiting room and the laundry look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_interview_waiting_room_d.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the interview waiting room+Dina's flat",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the interview waiting room and Dina's flat look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_interview_waiting_room_t.distinct_2",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the interview waiting room+the street in the cold",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the interview waiting room and the street in the cold look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_laundry_dina_s_flat.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the laundry+Dina's flat",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the laundry and Dina's flat look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_laundry_the_street_in_th.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the laundry+the street in the cold",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the laundry and the street in the cold look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.dina_s_flat_the_street_in_th.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Dina's flat+the street in the cold",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "Dina's flat and the street in the cold look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the interview waiting room -> the laundry -> Dina's flat -> the laundry -> the street in the cold.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-DRA-08.f2.the_laundry.place_return",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the laundry",
+   "card": "judge-loc-revisit",
+   "unit": "place_return",
+   "text": "After Dina's flat, the film returns to the laundry and it looks like the same place as before.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-08.f2.the_napkin.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the napkin",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the napkin (the napkin Maya wipes the sleeve with) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_napkin.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the napkin",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the napkin stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_napkin.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the napkin",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the napkin is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_coffee_cup.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the coffee cup",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the coffee cup (the coffee Maya spills) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_coffee_cup.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the coffee cup",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the coffee cup stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_coffee_cup.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the coffee cup",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the coffee cup is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-08.f2.the_long_red_coat.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the long red coat",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the long red coat (change): the clean red coat Maya borrows -> the red coat with a coffee stain on the sleeve -> the cleaned red coat picked up from the laundry.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the clean red coat Maya borrows",
+    "the red coat with a coffee stain on the sleeve",
+    "the cleaned red coat picked up from the laundry"
+   ]
+  },
+  {
+   "id": "U-DRA-08.f2.the_coffee_stain.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the coffee stain",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the coffee stain (change): no stain -> a stain on the sleeve that remains after wiping -> no stain after the laundry.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "no stain",
+    "a stain on the sleeve that remains after wiping",
+    "no stain after the laundry"
+   ]
+  },
+  {
+   "id": "U-DRA-08.f2.the_film.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the film",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: a freezing evening -> the cold the next day when they walk home.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a freezing evening",
+    "the cold the next day when they walk home"
+   ]
+  },
+  {
+   "id": "U-DRA-08.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the coffee stain, the long red coat continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-08.f2.dina_s_flat.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "Dina's flat",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside Dina's flat the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

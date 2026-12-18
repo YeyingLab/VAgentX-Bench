@@ -1,0 +1,230 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f4-v0.1",
+ "task": "U-DRA-15",
+ "meta": {
+  "max_shots": 8,
+  "max_seconds": 58,
+  "per_shot": 15,
+  "about": 48,
+  "word": "about",
+  "events": 6,
+  "capacity_events_per_shot": 0.75,
+  "seconds_per_event": 9.7
+ },
+ "units": [
+  {
+   "id": "U-DRA-15.f4.constraint.shots_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "shots_max",
+   "text": "The film has at most 8 shots (two independent shot counters; they must agree within 1, else unclear).",
+   "checks": [
+    "count_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 8
+  },
+  {
+   "id": "U-DRA-15.f4.constraint.duration",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "duration",
+   "text": "The film is at most 58 seconds long (strict).",
+   "checks": [
+    "within_limit"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 58,
+   "brief_about": 48,
+   "brief_word": "about"
+  },
+  {
+   "id": "U-DRA-15.f4.constraint.per_shot_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "per_shot_max",
+   "text": "Every shot is at most 15 seconds long.",
+   "checks": [
+    "shot_within_cap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "limit": 15
+  },
+  {
+   "id": "U-DRA-15.f4.constraint.audio_present",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "audio_present",
+   "text": "The film has an audio stream that is not digital silence (what the sound is: F6).",
+   "checks": [
+    "stream_present",
+    "not_silent"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-DRA-15.f4.constraint.deliverable_video",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "deliverable_video",
+   "text": "final.mp4 exists, decodes and has a video stream.",
+   "checks": [
+    "file_ok",
+    "video_stream_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-DRA-15.f4.event0.event0",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event0",
+   "card": "judge-event-table+phase",
+   "unit": "event0",
+   "text": "Event 1: in a cafe the twin sister Yara in a red cap and green apron asks her twin Zia, who wears a blue cap and a green apron, to cover her shift.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 0,
+   "event": "in a cafe the twin sister Yara in a red cap and green apron asks her twin Zia, who wears a blue cap and a green apron, to cover her shift",
+   "completion_cue": "Yara in the red cap talks to Zia in the blue cap"
+  },
+  {
+   "id": "U-DRA-15.f4.event1.event1",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event1",
+   "card": "judge-event-table+phase",
+   "unit": "event1",
+   "text": "Event 2: Zia agrees and puts on Yara's red cap.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 1,
+   "event": "Zia agrees and puts on Yara's red cap",
+   "completion_cue": "Zia wears the red cap"
+  },
+  {
+   "id": "U-DRA-15.f4.event2.event2",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event2",
+   "card": "judge-event-table+phase",
+   "unit": "event2",
+   "text": "Event 3: the regular customer Mr. Boyd arrives and chats with Zia as if she were Yara.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 2,
+   "event": "the regular customer Mr. Boyd arrives and chats with Zia as if she were Yara",
+   "completion_cue": "Mr. Boyd chats with Zia in the red cap"
+  },
+  {
+   "id": "U-DRA-15.f4.event3.event3",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event3",
+   "card": "judge-event-table+phase",
+   "unit": "event3",
+   "text": "Event 4: the cafe owner Mrs. Tan appears and is puzzled.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "event": "the cafe owner Mrs. Tan appears and is puzzled",
+   "completion_cue": "Mrs. Tan looks puzzled"
+  },
+  {
+   "id": "U-DRA-15.f4.event4.event4",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event4",
+   "card": "judge-event-table+phase",
+   "unit": "event4",
+   "text": "Event 5: Yara bursts in in her date outfit and spots the mix-up.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 4,
+   "event": "Yara bursts in in her date outfit and spots the mix-up",
+   "completion_cue": "Yara stands in the cafe in her date outfit"
+  },
+  {
+   "id": "U-DRA-15.f4.event5.event5",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event5",
+   "card": "judge-event-table+phase",
+   "unit": "event5",
+   "text": "Event 6: the sisters laugh, take their own caps and trade places again.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 5,
+   "event": "the sisters laugh, take their own caps and trade places again",
+   "completion_cue": "each sister wears her own cap again"
+  },
+  {
+   "id": "U-DRA-15.f4.ending.ending_reached",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "ending",
+   "card": "derived",
+   "unit": "ending_reached",
+   "text": "The briefed ending is reached: the sisters laugh, take their own caps and trade places again.",
+   "checks": [
+    "final_event_done"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 5,
+   "completion_cue": "each sister wears her own cap again"
+  }
+ ]
+}

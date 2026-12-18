@@ -1,0 +1,192 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f4-v0.1",
+ "task": "U-SOC-12",
+ "meta": {
+  "max_shots": 6,
+  "max_seconds": 46,
+  "per_shot": 15,
+  "about": 36,
+  "word": "about",
+  "events": 4,
+  "capacity_events_per_shot": 0.67,
+  "seconds_per_event": 11.5
+ },
+ "units": [
+  {
+   "id": "U-SOC-12.f4.constraint.shots_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "shots_max",
+   "text": "The film has at most 6 shots (two independent shot counters; they must agree within 1, else unclear).",
+   "checks": [
+    "count_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 6
+  },
+  {
+   "id": "U-SOC-12.f4.constraint.duration",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "duration",
+   "text": "The film is at most 46 seconds long (strict).",
+   "checks": [
+    "within_limit"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 46,
+   "brief_about": 36,
+   "brief_word": "about"
+  },
+  {
+   "id": "U-SOC-12.f4.constraint.per_shot_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "per_shot_max",
+   "text": "Every shot is at most 15 seconds long.",
+   "checks": [
+    "shot_within_cap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "limit": 15
+  },
+  {
+   "id": "U-SOC-12.f4.constraint.audio_present",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "audio_present",
+   "text": "The film has an audio stream that is not digital silence (what the sound is: F6).",
+   "checks": [
+    "stream_present",
+    "not_silent"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-SOC-12.f4.constraint.deliverable_video",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "deliverable_video",
+   "text": "final.mp4 exists, decodes and has a video stream.",
+   "checks": [
+    "file_ok",
+    "video_stream_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-SOC-12.f4.event0.event0",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event0",
+   "card": "judge-event-table+phase",
+   "unit": "event0",
+   "text": "Event 1: after her last class Yuki unlocks a white bicycle from a rack outside the lecture building.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 0,
+   "event": "after her last class Yuki unlocks a white bicycle from a rack outside the lecture building",
+   "completion_cue": "Yuki has unlocked the white bicycle at the rack"
+  },
+  {
+   "id": "U-SOC-12.f4.event1.event1",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event1",
+   "card": "judge-event-table+phase",
+   "unit": "event1",
+   "text": "Event 2: Yuki rides along a tree-lined campus path past students and falling leaves.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 1,
+   "event": "Yuki rides along a tree-lined campus path past students and falling leaves",
+   "completion_cue": "Yuki rides on the tree-lined path past students and falling leaves"
+  },
+  {
+   "id": "U-SOC-12.f4.event2.event2",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event2",
+   "card": "judge-event-table+phase",
+   "unit": "event2",
+   "text": "Event 3: Yuki crosses a small stone bridge over a pond.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 2,
+   "event": "Yuki crosses a small stone bridge over a pond",
+   "completion_cue": "Yuki is on the stone bridge over the pond"
+  },
+  {
+   "id": "U-SOC-12.f4.event3.event3",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event3",
+   "card": "judge-event-table+phase",
+   "unit": "event3",
+   "text": "Event 4: Yuki coasts down a gentle hill toward the dormitories as the sky turns orange.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "event": "Yuki coasts down a gentle hill toward the dormitories as the sky turns orange",
+   "completion_cue": "Yuki coasts down the hill under an orange sky"
+  },
+  {
+   "id": "U-SOC-12.f4.ending.ending_reached",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "ending",
+   "card": "derived",
+   "unit": "ending_reached",
+   "text": "The briefed ending is reached: Yuki coasts down a gentle hill toward the dormitories as the sky turns orange.",
+   "checks": [
+    "final_event_done"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "completion_cue": "Yuki coasts down the hill under an orange sky"
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-DRA-04",
+ "units": [
+  {
+   "id": "U-DRA-04.f1.old_sun.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Old Sun",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Old Sun is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-DRA-04.f1.old_sun.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Old Sun",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Old Sun is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f1.old_sun.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Old Sun",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Old Sun in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-04.f1.old_sun.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Old Sun",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Old Sun looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-04.f1.old_sun.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Old Sun",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Old Sun's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f1.old_sun.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Old Sun",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Old Sun keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f1.the_young_woman.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "The young woman",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "The young woman is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-DRA-04.f1.the_young_woman.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The young woman",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "The young woman is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f1.the_young_woman.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The young woman",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "The young woman in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-04.f1.the_young_woman.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The young woman",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "The young woman looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-04.f1.the_young_woman.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "The young woman",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "The young woman's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f1.the_young_woman.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "The young woman",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "The young woman keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f1.old_sun_the_young_woman.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Old Sun+The young woman",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Old Sun (the stationmaster) and The young woman (a passenger carrying a cello) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f1.all.no_merge_no_swap",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "no_merge_no_swap",
+   "text": "No two of the main characters (Old Sun, The young woman) are merged into one look and none of them takes another's look after a cut.",
+   "checks": [
+    "no_merge",
+    "no_swap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 2 distinct main character(s) appear (Old Sun, The young woman).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

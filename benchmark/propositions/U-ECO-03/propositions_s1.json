@@ -1,0 +1,141 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-ECO-03",
+ "units": [
+  {
+   "id": "U-ECO-03.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 0; shot 2: 0; shot 3: 0; shot 4: 0; shot 5: 0. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   }
+  },
+  {
+   "id": "U-ECO-03.s1.studio.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Studio",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 3, shot 4, shot 5 the film shows this place: Studio: a clean light grey studio floor with a soft spotlight.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "U-ECO-03.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the blue mesh upper; the white midsole with an air-pocket window; the yellow grooved outsole; black laces.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the blue mesh upper",
+    "the white midsole with an air-pocket window",
+    "the yellow grooved outsole",
+    "black laces"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ECO-03.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Studio: a clean light grey studio floor with a soft spotlight",
+   "onstage": [],
+   "action": "The shoes stand on the grey studio floor, seen from the front.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Studio: a clean light grey studio floor with a soft spotlight",
+   "onstage": [],
+   "action": "The camera moves to the side to show the blue mesh upper and the black laces.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Studio: a clean light grey studio floor with a soft spotlight",
+   "onstage": [],
+   "action": "Close-up of the heel and the air-pocket window in the white midsole.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Studio: a clean light grey studio floor with a soft spotlight",
+   "onstage": [],
+   "action": "One shoe is turned over to show the grooved yellow outsole.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Studio: a clean light grey studio floor with a soft spotlight",
+   "onstage": [],
+   "action": "Both shoes stand side by side under a soft spotlight.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

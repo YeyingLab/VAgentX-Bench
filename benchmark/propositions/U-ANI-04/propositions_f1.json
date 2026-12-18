@@ -1,0 +1,250 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-ANI-04",
+ "units": [
+  {
+   "id": "U-ANI-04.f1.lian.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "stylized",
+   "entity": "Lian",
+   "card": "judge-id-stylized",
+   "unit": "presence",
+   "text": "Lian is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ANI-04.f1.lian.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Lian",
+   "card": "judge-id-stylized",
+   "unit": "identity_cross_shot",
+   "text": "Lian is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-04.f1.lian.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Lian",
+   "card": "judge-id-stylized",
+   "unit": "identity_return",
+   "text": "Lian in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-04.f1.lian.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Lian",
+   "card": "judge-id-stylized",
+   "unit": "identity_cut",
+   "text": "Lian looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-04.f1.lian.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Lian",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_anchor",
+   "text": "Lian's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-04.f1.lian.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "stylized",
+   "entity": "Lian",
+   "card": "judge-id-stylized",
+   "unit": "within_shot",
+   "text": "Lian keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-04.f1.ember.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "creature_robot",
+   "entity": "Ember",
+   "card": "judge-id-creature-robot",
+   "unit": "presence",
+   "text": "Ember is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ANI-04.f1.ember.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "creature_robot",
+   "entity": "Ember",
+   "card": "judge-id-creature-robot",
+   "unit": "identity_cross_shot",
+   "text": "Ember is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "markings",
+    "colour",
+    "parts",
+    "size_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-04.f1.ember.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "creature_robot",
+   "entity": "Ember",
+   "card": "judge-id-creature-robot",
+   "unit": "identity_return",
+   "text": "Ember in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "markings",
+    "colour",
+    "parts",
+    "size_class"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-04.f1.ember.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "creature_robot",
+   "entity": "Ember",
+   "card": "judge-id-creature-robot",
+   "unit": "identity_cut",
+   "text": "Ember looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-04.f1.ember.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "creature_robot",
+   "entity": "Ember",
+   "card": "judge-id-creature-robot",
+   "unit": "outfit_vs_brief",
+   "text": "Ember matches the brief description (a small red dragon) whenever visible.",
+   "checks": [
+    "markings",
+    "colour",
+    "parts"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-04.f1.ember.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "creature_robot",
+   "entity": "Ember",
+   "card": "judge-id-creature-robot",
+   "unit": "within_shot",
+   "text": "Ember keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-04.f1.lian_ember.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Lian+Ember",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Lian (a girl) and Ember (a small red dragon) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-04.f1.all.no_merge_no_swap",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "no_merge_no_swap",
+   "text": "No two of the main characters (Lian, Ember) are merged into one look and none of them takes another's look after a cut.",
+   "checks": [
+    "no_merge",
+    "no_swap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-04.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 2 distinct main character(s) appear (Lian, Ember).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

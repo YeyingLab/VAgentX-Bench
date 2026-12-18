@@ -1,0 +1,257 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ECO-12",
+ "units": [
+  {
+   "id": "U-ECO-12.f2.the_dim_bedroom.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the dim bedroom",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the dim bedroom (a dim bedroom with a made bed with grey linen sheets, a bedside lamp and a window).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-12.f2.the_dim_bedroom.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the dim bedroom",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the dim bedroom shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-12.f2.hugo_s_bag.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Hugo's bag",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "Hugo's bag (the bag Hugo drops) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-12.f2.hugo_s_bag.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Hugo's bag",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "Hugo's bag stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-12.f2.hugo_s_bag.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Hugo's bag",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of Hugo's bag is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-12.f2.the_window.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the window",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the window (the window with a soft glow at night and sunlight in the morning) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-12.f2.the_window.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the window",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the window stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-12.f2.the_window.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the window",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the window is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-12.f2.the_white_pillow.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the white pillow",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the white pillow (change): plump and untouched on the made bed -> dipped around Hugo's head holding its shape -> plump again in the morning.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "plump and untouched on the made bed",
+    "dipped around Hugo's head holding its shape",
+    "plump again in the morning"
+   ]
+  },
+  {
+   "id": "U-ECO-12.f2.the_bedside_lamp.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the bedside lamp",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the bedside lamp (change): the lamp on -> the lamp turned off.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the lamp on",
+    "the lamp turned off"
+   ]
+  },
+  {
+   "id": "U-ECO-12.f2.the_bed_sheets.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the bed sheets",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the bed sheets (change): made grey linen sheets -> rumpled sheets in the morning.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "made grey linen sheets",
+    "rumpled sheets in the morning"
+   ]
+  },
+  {
+   "id": "U-ECO-12.f2.the_bedroom.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the bedroom",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: dim evening light on arrival -> dark with a soft glow from the window after the lamp is off -> morning sunlight entering.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "dim evening light on arrival",
+    "dark with a soft glow from the window after the lamp is off",
+    "morning sunlight entering"
+   ]
+  },
+  {
+   "id": "U-ECO-12.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the bed sheets, the bedside lamp, the white pillow continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ECO-12.f2.the_dim_bedroom.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the dim bedroom",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the dim bedroom the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-SOC-15",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-SOC-15.f7.balloons_up",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "balloons_up",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The inflated balloons tied to the chair float upward on their strings; they do not fall to the floor.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-SOC-15.f7.candles_out",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "candles_out",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The candle flames bend and go out when Joel blows on them.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-04",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-04.f7.snow_falls",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "snow_falls",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Snow falls steadily downward and covers the platform and the footprints gradually.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-04.f7.footprints",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "footprints",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Old Sun's footprints stay in the snow behind him and are slowly covered by fresh snow.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-04.f7.kettle_whistle",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "kettle_whistle",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Steam comes out of the kettle spout and the kettle whistles when it boils on the stove.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-04.f7.tea_cup",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "tea_cup",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The hot tea in the cup steams.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

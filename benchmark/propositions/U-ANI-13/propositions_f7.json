@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-13",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-13.f7.panel_close",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "panel_close",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The chest panel swings shut and ends closed, matching the clang.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

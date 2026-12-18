@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-CUL-06",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-CUL-06.f7.lantern_float",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "lantern_float",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Each lit paper lantern floats on the surface of the water, stays upright with its candle burning and drifts downstream.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-CUL-06.f7.lanterns_drift_together",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "lanterns_drift_together",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The three lanterns drift along the river in the same direction as the current and join other lanterns.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

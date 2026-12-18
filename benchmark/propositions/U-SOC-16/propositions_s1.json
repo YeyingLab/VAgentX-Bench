@@ -1,0 +1,189 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-SOC-16",
+ "units": [
+  {
+   "id": "U-SOC-16.s1.theo.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Theo",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Theo (a young man, messy hair, a black t-shirt and cargo shorts) is visible in each planned shot: shot 1, shot 2, shot 3, shot 4, shot 5.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "U-SOC-16.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 1; shot 2: 1; shot 3: 1; shot 4: 1; shot 5: 1. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1
+   }
+  },
+  {
+   "id": "U-SOC-16.s1.laundromat.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Laundromat",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 3, shot 4 the film shows this place: Laundromat: a laundromat with rows of washing machines and a bench.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "U-SOC-16.s1.street_outside.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Street outside",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 5 the film shows this place: Street outside: the pavement outside the laundromat door.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    5
+   ]
+  },
+  {
+   "id": "U-SOC-16.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: a pair of striped socks; a washing machine with a round door; the laundry basket.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3"
+   ],
+   "check_texts": [
+    "a pair of striped socks",
+    "a washing machine with a round door",
+    "the laundry basket"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-SOC-16.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Laundromat: a laundromat with rows of washing machines and a bench",
+   "onstage": [
+    "Theo"
+   ],
+   "action": "Theo loads clothes into a washing machine and holds up a pair of striped socks.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Laundromat: a laundromat with rows of washing machines and a bench",
+   "onstage": [
+    "Theo"
+   ],
+   "action": "He starts the machine and sits on the bench to read as the drum spins.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Laundromat: a laundromat with rows of washing machines and a bench",
+   "onstage": [
+    "Theo"
+   ],
+   "action": "The cycle ends and he opens the door and finds only one striped sock.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Laundromat: a laundromat with rows of washing machines and a bench",
+   "onstage": [
+    "Theo"
+   ],
+   "action": "He searches inside the drum, in the other machines and on the floor.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Street outside: the pavement outside the laundromat door",
+   "onstage": [
+    "Theo"
+   ],
+   "action": "Outside, Theo finds the missing sock stuck to his own t-shirt, laughs and walks off holding the pair.",
+   "perspective": "Wide shot, eye level"
+  }
+ ]
+}

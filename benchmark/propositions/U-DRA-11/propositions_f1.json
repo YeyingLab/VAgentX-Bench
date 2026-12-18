@@ -1,0 +1,383 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-DRA-11",
+ "units": [
+  {
+   "id": "U-DRA-11.f1.ola.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Ola",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Ola is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-DRA-11.f1.ola.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Ola",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Ola is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.ola.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Ola",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Ola in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-11.f1.ola.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Ola",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Ola looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-11.f1.ola.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Ola",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Ola's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.ola.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Ola",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Ola keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.pim.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Pim",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Pim is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-DRA-11.f1.pim.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Pim",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Pim is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.pim.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Pim",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Pim in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-11.f1.pim.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Pim",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Pim looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-11.f1.pim.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Pim",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Pim's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.pim.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Pim",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Pim keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.ravi.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Ravi is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-DRA-11.f1.ravi.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Ravi is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.ravi.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Ravi in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-11.f1.ravi.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Ravi looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-11.f1.ravi.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Ravi's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.ravi.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Ravi",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Ravi keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.ola_pim.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Ola+Pim",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Ola (a sibling carrying the cake) and Pim (a sibling with the candle box) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.ola_ravi.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Ola+Ravi",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Ola (a sibling carrying the cake) and Ravi (a sibling) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.pim_ravi.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Pim+Ravi",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Pim (a sibling with the candle box) and Ravi (a sibling) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.all.no_merge_no_swap",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "no_merge_no_swap",
+   "text": "No two of the main characters (Ola, Pim, Ravi) are merged into one look and none of them takes another's look after a cut.",
+   "checks": [
+    "no_merge",
+    "no_swap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 3 distinct main character(s) appear (Ola, Pim, Ravi).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

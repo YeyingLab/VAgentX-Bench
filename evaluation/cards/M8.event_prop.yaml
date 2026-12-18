@@ -1,0 +1,62 @@
+# UVAH-CANARY-EVAL-0633456B230C8AEB
+schema: uvah.metric_card/0.1
+id: M8.event_prop
+name: Event completion proposition judge (PEC/ECS-style)
+family: F4
+subdim: F4.1 event completion
+version: 0.1.0
+kind: skill
+source:
+  benchmark: ECS (event completion) of the NCT benchmark; PEC (plan event coverage) is a plan-text metric
+    and is not part of this card
+  paper: group ICLR submission (under review)
+  code: skills/judge-event
+  license: Apache-2.0
+  lineage: 'Rule ''a clear event needs two different frames and a short statement of what changed'' and
+    ''a finished tableau is only partial'' kept from the group''s N2 judge; three-valued mapping: clear->holds,
+    partial/none->unclear unless contradicted.'
+inputs:
+- frames
+- propositions
+- shot_boundaries
+needs: proposition
+truth: none
+applies_to:
+  types:
+  - event
+  modes:
+  - '-'
+rubric:
+  skill_path: skills/judge-event/SKILL.md
+  sha256: 6c02c9ca7175c085e71fc69e643150d5e3d794ae3566da592e57935f09de0629
+verdict_values:
+- holds
+- not_holds
+- unclear
+unit: one event proposition in one video; parts are atomic steps
+aggregation:
+  score: holds / (holds + not_holds)
+  score_floor: holds / n_units (unclear and missing units count as not passing)
+  unclear_policy: never_pass
+  extras:
+  - part_pass_rate
+  - ecs
+  - ecs_valid
+output:
+  score: holds / (holds + not_holds) over propositions of this card; null when n_valid = 0
+  n_valid: number of propositions with verdict holds or not_holds
+  unclear: number of propositions with verdict unclear (also reported as unclear_rate); never counted
+    as pass
+  evidence: frame ids on every part and every finding
+  notes: per-part observed text; harness violations listed separately
+privilege: frames+propositions
+cost_per_item:
+  usd: null
+  sec: null
+  note: measured in smoke runs
+fidelity: R-D
+known_limits:
+- Frames sample the shot sparsely; fast events may be missed (unclear)
+- not_holds is rare by design (needs frames that clearly cover the moment)
+- ECS here is step coverage by the judge, not the original ECS formula
+

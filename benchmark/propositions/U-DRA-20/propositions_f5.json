@@ -1,0 +1,228 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f5-v0.1",
+ "task": "U-DRA-20",
+ "evaluated_batch12": true,
+ "meta": {
+  "n_shots": 8,
+  "scale_shares": {
+   "wide": 1,
+   "medium": 7
+  },
+  "Z_scale": 0.875,
+  "n_audit_pool": 8,
+  "frames_per_shot": 3,
+  "scale_map": {
+   "close-up": [
+    "ECU",
+    "CU",
+    "MCU"
+   ],
+   "medium": [
+    "MS",
+    "MLS"
+   ],
+   "wide": [
+    "LS",
+    "ELS"
+   ]
+  },
+  "score_order": "N = (A - Z)/(1 - Z) first, Score_A beside it"
+ },
+ "units": [
+  {
+   "id": "U-DRA-20.f5.shot1.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 1 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "Anton and Bruno sit on opposite benches near the stone chess table."
+  },
+  {
+   "id": "U-DRA-20.f5.shot2.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 2 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Anton sets up the chessboard and leaves one side untouched."
+  },
+  {
+   "id": "U-DRA-20.f5.shot3.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 3 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "After a pause Bruno walks over and sits across from the board."
+  },
+  {
+   "id": "U-DRA-20.f5.shot4.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 4 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Bruno moves a white pawn."
+  },
+  {
+   "id": "U-DRA-20.f5.shot5.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 5 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "They play; Bruno captures Anton's knight with a flourish."
+  },
+  {
+   "id": "U-DRA-20.f5.shot6.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 6",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 6 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 6,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Anton grumbles, then laughs."
+  },
+  {
+   "id": "U-DRA-20.f5.shot7.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 7",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 7 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 7,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "As the sun sinks, Anton tips over his king in defeat."
+  },
+  {
+   "id": "U-DRA-20.f5.shot8.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 8",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 8 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 8,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "The two shake hands and leave the board set up for tomorrow."
+  }
+ ],
+ "audit_pool": [
+  {
+   "plan_shot": 1,
+   "expected": "eye",
+   "plan_action": "Anton and Bruno sit on opposite benches near the stone chess table."
+  },
+  {
+   "plan_shot": 2,
+   "expected": "eye",
+   "plan_action": "Anton sets up the chessboard and leaves one side untouched."
+  },
+  {
+   "plan_shot": 3,
+   "expected": "eye",
+   "plan_action": "After a pause Bruno walks over and sits across from the board."
+  },
+  {
+   "plan_shot": 4,
+   "expected": "eye",
+   "plan_action": "Bruno moves a white pawn."
+  },
+  {
+   "plan_shot": 5,
+   "expected": "eye",
+   "plan_action": "They play; Bruno captures Anton's knight with a flourish."
+  },
+  {
+   "plan_shot": 6,
+   "expected": "eye",
+   "plan_action": "Anton grumbles, then laughs."
+  },
+  {
+   "plan_shot": 7,
+   "expected": "eye",
+   "plan_action": "As the sun sinks, Anton tips over his king in defeat."
+  },
+  {
+   "plan_shot": 8,
+   "expected": "eye",
+   "plan_action": "The two shake hands and leave the board set up for tomorrow."
+  }
+ ]
+}

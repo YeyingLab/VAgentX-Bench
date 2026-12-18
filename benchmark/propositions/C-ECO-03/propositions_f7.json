@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1 (C-set)",
+ "task": "C-ECO-03",
+ "batch": "CT1",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "C-ECO-03.f7.lid_open",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "lid_open",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Lena opens the lid of the tea box and the lid lifts away from the box.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "C-ECO-03.f7.tin_lift",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "tin_lift",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Lena lifts the round tin up out of the box.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

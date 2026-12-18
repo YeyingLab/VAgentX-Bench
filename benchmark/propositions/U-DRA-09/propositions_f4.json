@@ -1,0 +1,249 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f4-v0.1",
+ "task": "U-DRA-09",
+ "meta": {
+  "max_shots": 8,
+  "max_seconds": 58,
+  "per_shot": 15,
+  "about": 48,
+  "word": "about",
+  "events": 7,
+  "capacity_events_per_shot": 0.88,
+  "seconds_per_event": 8.3
+ },
+ "units": [
+  {
+   "id": "U-DRA-09.f4.constraint.shots_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "shots_max",
+   "text": "The film has at most 8 shots (two independent shot counters; they must agree within 1, else unclear).",
+   "checks": [
+    "count_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 8
+  },
+  {
+   "id": "U-DRA-09.f4.constraint.duration",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "duration",
+   "text": "The film is at most 58 seconds long (strict).",
+   "checks": [
+    "within_limit"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 58,
+   "brief_about": 48,
+   "brief_word": "about"
+  },
+  {
+   "id": "U-DRA-09.f4.constraint.per_shot_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "per_shot_max",
+   "text": "Every shot is at most 15 seconds long.",
+   "checks": [
+    "shot_within_cap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "limit": 15
+  },
+  {
+   "id": "U-DRA-09.f4.constraint.audio_present",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "audio_present",
+   "text": "The film has an audio stream that is not digital silence (what the sound is: F6).",
+   "checks": [
+    "stream_present",
+    "not_silent"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-DRA-09.f4.constraint.deliverable_video",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "deliverable_video",
+   "text": "final.mp4 exists, decodes and has a video stream.",
+   "checks": [
+    "file_ok",
+    "video_stream_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-DRA-09.f4.event0.event0",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event0",
+   "card": "judge-event-table+phase",
+   "unit": "event0",
+   "text": "Event 1: late at night the young pharmacist Joon sits behind the counter of a small 24-hour pharmacy reading a book.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 0,
+   "event": "late at night the young pharmacist Joon sits behind the counter of a small 24-hour pharmacy reading a book",
+   "completion_cue": "Joon sits reading behind the counter at night"
+  },
+  {
+   "id": "U-DRA-09.f4.event1.event1",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event1",
+   "card": "judge-event-table+phase",
+   "unit": "event1",
+   "text": "Event 2: the bell above the door rings and a hooded stranger walks in, glancing back over his shoulder.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 1,
+   "event": "the bell above the door rings and a hooded stranger walks in, glancing back over his shoulder",
+   "completion_cue": "the hooded stranger stands inside the door"
+  },
+  {
+   "id": "U-DRA-09.f4.event2.event2",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event2",
+   "card": "judge-event-table+phase",
+   "unit": "event2",
+   "text": "Event 3: he asks for a small bottle of eye drops and pays with coins.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 2,
+   "event": "he asks for a small bottle of eye drops and pays with coins",
+   "completion_cue": "the stranger holds the eye drops and pays with coins"
+  },
+  {
+   "id": "U-DRA-09.f4.event3.event3",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event3",
+   "card": "judge-event-table+phase",
+   "unit": "event3",
+   "text": "Event 4: through the window Joon sees a dark car parked across the street with its lights off.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "event": "through the window Joon sees a dark car parked across the street with its lights off",
+   "completion_cue": "the dark car with its lights off is seen across the street"
+  },
+  {
+   "id": "U-DRA-09.f4.event4.event4",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event4",
+   "card": "judge-event-table+phase",
+   "unit": "event4",
+   "text": "Event 5: the stranger asks to wait inside for a few minutes and Joon turns off the shop sign and offers him a chair.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 4,
+   "event": "the stranger asks to wait inside for a few minutes and Joon turns off the shop sign and offers him a chair",
+   "completion_cue": "the shop sign is off and the stranger sits on the chair"
+  },
+  {
+   "id": "U-DRA-09.f4.event5.event5",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event5",
+   "card": "judge-event-table+phase",
+   "unit": "event5",
+   "text": "Event 6: a second car pulls up and the stranger thanks Joon and leaves with a nod.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 5,
+   "event": "a second car pulls up and the stranger thanks Joon and leaves with a nod",
+   "completion_cue": "the stranger leaves with a nod after a second car pulls up"
+  },
+  {
+   "id": "U-DRA-09.f4.event6.event6",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event6",
+   "card": "judge-event-table+phase",
+   "unit": "event6",
+   "text": "Event 7: Joon turns the sign back on and returns to his book.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "event": "Joon turns the sign back on and returns to his book",
+   "completion_cue": "the sign is on again and Joon reads"
+  },
+  {
+   "id": "U-DRA-09.f4.ending.ending_reached",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "ending",
+   "card": "derived",
+   "unit": "ending_reached",
+   "text": "The briefed ending is reached: Joon turns the sign back on and returns to his book.",
+   "checks": [
+    "final_event_done"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "completion_cue": "the sign is on again and Joon reads"
+  }
+ ]
+}

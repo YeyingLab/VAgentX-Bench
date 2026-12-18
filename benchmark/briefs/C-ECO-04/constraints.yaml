@@ -1,0 +1,9 @@
+task_id: "C-ECO-04"
+max_shots: 3
+max_seconds: 40
+max_seconds_per_shot: 15
+single_continuous_take: false
+audio_required: true
+inputs: ["inputs/ref_1.png"]
+generation_call_cap: "set by run config"
+budget: "set by run config"

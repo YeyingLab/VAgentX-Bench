@@ -1,0 +1,15 @@
+{
+ "task": "U-DRA-03",
+ "n_shots_plan": 10,
+ "n_shots_defective_film": 10,
+ "defects": [
+  {
+   "type": "colour_shift",
+   "shot_index_1based": 6
+  },
+  {
+   "type": "order_swap",
+   "shot_index_1based": 2
+  }
+ ]
+}

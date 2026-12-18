@@ -1,0 +1,49 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT, mechanical parse of the PUBLIC structured brief shot plan (C-set); [] = continuous take / no plan",
+ "task": "C-ADS-04",
+ "units": [],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Shoe store: a bright shoe store with shelves of sneakers and a counter",
+   "onstage": [
+    "Dana"
+   ],
+   "action": "Dana walks into the shoe store.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Shoe store: a bright shoe store with shelves of sneakers and a counter",
+   "onstage": [
+    "Dana"
+   ],
+   "action": "Dana picks up a white sneaker from a shelf.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Shoe store: a bright shoe store with shelves of sneakers and a counter",
+   "onstage": [],
+   "action": "Close-up of the sneaker's price tag: the old price is crossed out and a new price is shown.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Shoe store: a bright shoe store with shelves of sneakers and a counter",
+   "onstage": [
+    "Dana"
+   ],
+   "action": "Dana smiles at the counter with a shopping bag.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "End card: a plain bright-yellow end card",
+   "onstage": [],
+   "action": "The end card shows the discount.",
+   "perspective": "Wide shot, eye level"
+  }
+ ]
+}

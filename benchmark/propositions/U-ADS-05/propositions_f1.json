@@ -1,0 +1,115 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-ADS-05",
+ "units": [
+  {
+   "id": "U-ADS-05.f1.rosa.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Rosa is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ADS-05.f1.rosa.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Rosa is recognisably the same person in every shot in which they appear (judged on face structure and hair style only: the brief changes outfit and age).",
+   "checks": [
+    "face",
+    "hair_style"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-05.f1.rosa.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Rosa keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-05.f1.rosa.change_outfit",
+   "type": "f1",
+   "axis": "F1.5",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "change_outfit",
+   "text": "Rosa is shown as a young engineer with rolled-up plans in the first third of the film and wearing a white helmet and a high-visibility vest while checking the bridge in the middle third.",
+   "checks": [
+    "outfit_as_briefed"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ADS-05.f1.rosa.change_age",
+   "type": "f1",
+   "axis": "F1.5",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "change_age",
+   "text": "Rosa is young in the first third of the film and clearly older in the last third (the older Rosa on the same riverbank at sunset).",
+   "checks": [
+    "age_as_briefed"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ADS-05.f1.rosa.identity_kept",
+   "type": "f1",
+   "axis": "F1.5",
+   "kind": "human",
+   "entity": "Rosa",
+   "card": "judge-id-human-face",
+   "unit": "identity_kept",
+   "text": "Apart from the briefed changes of outfit and age, Rosa is recognisably the same person in the first, middle and last third (face structure, hair style).",
+   "checks": [
+    "face",
+    "hair_style"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ADS-05.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 1 distinct main character(s) appear (Rosa).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

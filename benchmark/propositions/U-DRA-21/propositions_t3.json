@@ -1,0 +1,78 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT T3 propositions; truth_defects fields are eval-only and are NOT put into any sandbox",
+ "task": "U-DRA-21",
+ "n_shots_plan": 8,
+ "defects": [
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 5,
+   "copied_from_shot_1based": 2
+  },
+  {
+   "type": "colour_shift",
+   "shot_index_1based": 7
+  }
+ ],
+ "units": [
+  {
+   "id": "U-DRA-21.t3.shot5.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 5 of the film shows this setting and action: setting: Dining room: a family dining room with a table, a drawer and a wall; on stage: Ned, Aya, Kit; action: They put the candle in the middle of the table and play cards by its glow.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    5
+   ],
+   "truth_defects": [
+    "wrong_shot"
+   ]
+  },
+  {
+   "id": "U-DRA-21.t3.shot7.tone_shot",
+   "type": "t3",
+   "axis": "T3.2",
+   "kind": "shot",
+   "entity": "shot 7",
+   "card": "judge-t3-repair",
+   "unit": "tone_shot",
+   "text": "Plan shot 7 has the same colour tone and lighting as the other shots in the same place (Dining room); the other shots at this place are: shot 1, shot 2, shot 3, shot 4, shot 5, shot 6, shot 8.",
+   "checks": [
+    "tone_matches_place"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    7
+   ],
+   "truth_defects": [
+    "colour_shift"
+   ]
+  },
+  {
+   "id": "U-DRA-21.t3.film.shot_count",
+   "type": "t3",
+   "axis": "T3.3",
+   "kind": "programme",
+   "entity": "film",
+   "card": "programme",
+   "unit": "shot_count",
+   "text": "The film has 8 shots, as in the plan (programme: shot manifest count and the two shot counters).",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "film",
+   "plan_shots": 8
+  }
+ ]
+}

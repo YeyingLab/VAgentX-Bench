@@ -1,0 +1,488 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ANI-12",
+ "units": [
+  {
+   "id": "U-ANI-12.f2.the_sunny_beach.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the sunny beach",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the sunny beach (a sunny beach).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_sunny_beach.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the sunny beach",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the sunny beach shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_jungle.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the jungle",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the jungle (a jungle with a twisted palm tree and a wobbly rope bridge).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_jungle.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the jungle",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the jungle shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_dark_cave.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the dark cave",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the dark cave (a dark cave with a skull-shaped rock).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_dark_cave.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the dark cave",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the dark cave shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_sunny_beach_the_jungle.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the sunny beach+the jungle",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the sunny beach and the jungle look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_sunny_beach_the_dark_cav.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the sunny beach+the dark cave",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the sunny beach and the dark cave look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_jungle_the_dark_cave.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the jungle+the dark cave",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the jungle and the dark cave look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the sunny beach -> the jungle -> the dark cave.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-ANI-12.f2.the_treasure_map.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the treasure map",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the treasure map (the torn treasure map with a red X) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_treasure_map.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the treasure map",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the treasure map stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_treasure_map.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the treasure map",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the treasure map is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_wobbly_rope_bridge.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wobbly rope bridge",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the wobbly rope bridge (the rope bridge in the jungle) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_wobbly_rope_bridge.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wobbly rope bridge",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the wobbly rope bridge stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_wobbly_rope_bridge.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wobbly rope bridge",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the wobbly rope bridge is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_lantern.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the lantern",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the lantern (Marla's lantern) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_lantern.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the lantern",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the lantern stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_lantern.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the lantern",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the lantern is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_skull_shaped_rock.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the skull-shaped rock",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the skull-shaped rock (the skull-shaped rock in the cave) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_skull_shaped_rock.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the skull-shaped rock",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the skull-shaped rock stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_skull_shaped_rock.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the skull-shaped rock",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the skull-shaped rock is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_small_wooden_chest.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the small wooden chest",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the small wooden chest (the small wooden chest) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_small_wooden_chest.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the small wooden chest",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the small wooden chest stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_small_wooden_chest.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the small wooden chest",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the small wooden chest is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-12.f2.the_small_wooden_chest.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the small wooden chest",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the small wooden chest (change): buried below the rock -> dug up -> opened showing golden shells and a note.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "buried below the rock",
+    "dug up",
+    "opened showing golden shells and a note"
+   ]
+  },
+  {
+   "id": "U-ANI-12.f2.the_sky.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the sky",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: sunny day on the beach -> dark cave interior lit by the lantern -> sunset at the end.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "sunny day on the beach",
+    "dark cave interior lit by the lantern",
+    "sunset at the end"
+   ]
+  },
+  {
+   "id": "U-ANI-12.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the small wooden chest continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-12.f2.the_dark_cave.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the dark cave",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the dark cave the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

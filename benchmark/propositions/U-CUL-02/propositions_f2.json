@@ -1,0 +1,255 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-CUL-02",
+ "units": [
+  {
+   "id": "U-CUL-02.f2.the_courtyard.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the courtyard",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the courtyard (a courtyard with a round table, a roof and red lanterns on the night of the Mid-Autumn Festival).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-02.f2.the_courtyard.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the courtyard",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the courtyard shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-02.f2.the_round_table_with_mooncak.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the round table with mooncakes",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the round table with mooncakes (the round table with a plate of mooncakes and a pot of tea) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-02.f2.the_round_table_with_mooncak.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the round table with mooncakes",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the round table with mooncakes stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-02.f2.the_round_table_with_mooncak.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the round table with mooncakes",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the round table with mooncakes is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-02.f2.the_two_red_lanterns.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the two red lanterns",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the two red lanterns (the two red lanterns Mother lights) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-02.f2.the_two_red_lanterns.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the two red lanterns",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the two red lanterns stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-02.f2.the_two_red_lanterns.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the two red lanterns",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the two red lanterns is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-02.f2.the_red_lanterns.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the red lanterns",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the red lanterns (change): unlit lanterns -> two lit red lanterns.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "unlit lanterns",
+    "two lit red lanterns"
+   ]
+  },
+  {
+   "id": "U-CUL-02.f2.the_mooncake.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the mooncake",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the mooncake (change): a whole mooncake on the plate -> a mooncake broken in two -> half given to Grandpa.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a whole mooncake on the plate",
+    "a mooncake broken in two",
+    "half given to Grandpa"
+   ]
+  },
+  {
+   "id": "U-CUL-02.f2.the_full_moon.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the full moon",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the full moon (change): no moon yet -> the full moon risen above the roof.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "no moon yet",
+    "the full moon risen above the roof"
+   ]
+  },
+  {
+   "id": "U-CUL-02.f2.the_courtyard.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the courtyard",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: night with the full moon shining on the faces at the end.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "night with the full moon shining on the faces at the end"
+   ]
+  },
+  {
+   "id": "U-CUL-02.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the full moon, the mooncake, the red lanterns continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CUL-02.f2.the_courtyard.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the courtyard",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the courtyard the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

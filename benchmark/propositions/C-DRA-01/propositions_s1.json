@@ -1,0 +1,64 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT, mechanical parse of the PUBLIC structured brief shot plan (C-set); [] = continuous take / no plan",
+ "task": "C-DRA-01",
+ "units": [],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Kitchen: a small apartment kitchen at night with a table and a door to the hallway",
+   "onstage": [
+    "Ava",
+    "Leo"
+   ],
+   "action": "Ava and Leo stand on either side of the kitchen table; a packed suitcase stands by the door.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Kitchen: a small apartment kitchen at night with a table and a door to the hallway",
+   "onstage": [
+    "Ava"
+   ],
+   "action": "Ava speaks, upset.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Kitchen: a small apartment kitchen at night with a table and a door to the hallway",
+   "onstage": [
+    "Leo"
+   ],
+   "action": "Leo answers.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Kitchen: a small apartment kitchen at night with a table and a door to the hallway",
+   "onstage": [
+    "Ava"
+   ],
+   "action": "Ava replies sharply.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Kitchen: a small apartment kitchen at night with a table and a door to the hallway",
+   "onstage": [
+    "Leo"
+   ],
+   "action": "Leo protests.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Kitchen: a small apartment kitchen at night with a table and a door to the hallway",
+   "onstage": [
+    "Ava",
+    "Leo"
+   ],
+   "action": "Ava picks up the suitcase and leaves; Leo stays alone at the table.",
+   "perspective": "Wide shot, eye level"
+  }
+ ]
+}

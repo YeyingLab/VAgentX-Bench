@@ -1,0 +1,421 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-DRA-02",
+ "units": [
+  {
+   "id": "U-DRA-02.f2.the_old_library.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the old library",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the old library (the old library with a corner of shelves, a second floor and a desk for the librarian).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.the_old_library.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the old library",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the old library shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.xiaoman_s_home_desk.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Xiaoman's home desk",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows Xiaoman's home desk (Xiaoman's desk at home with a desk lamp).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.xiaoman_s_home_desk.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "Xiaoman's home desk",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in Xiaoman's home desk shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.the_locked_reading_room.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the locked reading room",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the locked reading room (the little reading room at the far end of the second floor with only a desk and a green lamp).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.the_locked_reading_room.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the locked reading room",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the locked reading room shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.the_old_library_xiaoman_s_ho.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the old library+Xiaoman's home desk",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the old library and Xiaoman's home desk look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.the_old_library_the_locked_r.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the old library+the locked reading room",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the old library and the locked reading room look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.xiaoman_s_home_desk_the_lock.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Xiaoman's home desk+the locked reading room",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "Xiaoman's home desk and the locked reading room look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the old library -> Xiaoman's home desk -> the old library -> the locked reading room -> the old library.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-DRA-02.f2.the_old_library.place_return",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the old library",
+   "card": "judge-loc-revisit",
+   "unit": "place_return",
+   "text": "After Xiaoman's home desk, the film returns to the old library and it looks like the same place as before.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-02.f2.the_old_library.place_return_2",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the old library",
+   "card": "judge-loc-revisit",
+   "unit": "place_return",
+   "text": "After the locked reading room, the film returns to the old library and it looks like the same place as before.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-02.f2.the_yellowed_book_of_poems.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the yellowed book of poems",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the yellowed book of poems (the yellowed book of poems) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.the_yellowed_book_of_poems.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the yellowed book of poems",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the yellowed book of poems stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.the_yellowed_book_of_poems.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the yellowed book of poems",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the yellowed book of poems is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.the_desk_lamp.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the desk lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the desk lamp (Xiaoman's desk lamp at home) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.the_desk_lamp.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the desk lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the desk lamp stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.the_desk_lamp.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the desk lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the desk lamp is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-02.f2.the_library_card.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the library card",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the library card (change): the card folded between the pages -> the card held up to the lamp -> the card placed on the desk in the reading room.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the card folded between the pages",
+    "the card held up to the lamp",
+    "the card placed on the desk in the reading room"
+   ]
+  },
+  {
+   "id": "U-DRA-02.f2.the_green_lamp_in_the_readin.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the green lamp in the reading room",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the green lamp in the reading room (irreversible): the lamp off -> the lamp lit after the card is placed -> the lamp still glowing when Xiaoman leaves.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "irreversible",
+   "stages": [
+    "the lamp off",
+    "the lamp lit after the card is placed",
+    "the lamp still glowing when Xiaoman leaves"
+   ]
+  },
+  {
+   "id": "U-DRA-02.f2.the_door_of_the_reading_room.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the door of the reading room",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the door of the reading room (change): the door locked -> the door opened by the librarian.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the door locked",
+    "the door opened by the librarian"
+   ]
+  },
+  {
+   "id": "U-DRA-02.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the door of the reading room, the green lamp in the reading room, the library card continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-02.f2.the_old_library.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the old library",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the old library the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-02.f2.the_locked_reading_room.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the locked reading room",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the locked reading room the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

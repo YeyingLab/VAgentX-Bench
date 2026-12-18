@@ -1,0 +1,502 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-CIN-08",
+ "units": [
+  {
+   "id": "U-CIN-08.f2.the_lighthouse.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the lighthouse",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the lighthouse (a tall white lighthouse with spiral stairs and a lamp room).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_lighthouse.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the lighthouse",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the lighthouse shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_cottage.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the cottage",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the cottage (the cottage at the foot of the rocks with a window).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_cottage.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the cottage",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the cottage shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_rocky_coast.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the rocky coast",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the rocky coast (the rocky coast and the harbour).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_rocky_coast.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the rocky coast",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the rocky coast shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_lighthouse_the_cottage.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the lighthouse+the cottage",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the lighthouse and the cottage look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_lighthouse_the_rocky_coa.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the lighthouse+the rocky coast",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the lighthouse and the rocky coast look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_cottage_the_rocky_coast.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the cottage+the rocky coast",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the cottage and the rocky coast look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the lighthouse -> the cottage -> the lighthouse -> the rocky coast.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-CIN-08.f2.the_lighthouse.place_return",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the lighthouse",
+   "card": "judge-loc-revisit",
+   "unit": "place_return",
+   "text": "After the cottage, the film returns to the lighthouse and it looks like the same place as before.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CIN-08.f2.the_great_lamp.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the great lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the great lamp (the great lamp in the lamp room) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_great_lamp.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the great lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the great lamp stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_great_lamp.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the great lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the great lamp is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_flare.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the flare",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the flare (the flare Brann lights) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_flare.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the flare",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the flare stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_flare.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the flare",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the flare is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_fishing_boat.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the fishing boat",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the fishing boat (the small fishing boat) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_fishing_boat.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the fishing boat",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the fishing boat stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_fishing_boat.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the fishing boat",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the fishing boat is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_cranking_mechanism.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cranking mechanism",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the cranking mechanism (the mechanism Brann cranks) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_cranking_mechanism.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cranking mechanism",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the cranking mechanism stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_cranking_mechanism.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cranking mechanism",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the cranking mechanism is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-08.f2.the_great_lamp.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the great lamp",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the great lamp (change): dead and dark -> turning with a beam sweeping the waves.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "dead and dark",
+    "turning with a beam sweeping the waves"
+   ]
+  },
+  {
+   "id": "U-CIN-08.f2.the_fishing_boat.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the fishing boat",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the fishing boat (change): struggling on the dark horizon -> turned toward the light -> reaching the harbour.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "struggling on the dark horizon",
+    "turned toward the light",
+    "reaching the harbour"
+   ]
+  },
+  {
+   "id": "U-CIN-08.f2.the_weather.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the weather",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the weather (change): storm with black waves and lightning -> calm at dawn.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "storm with black waves and lightning",
+    "calm at dawn"
+   ]
+  },
+  {
+   "id": "U-CIN-08.f2.the_coast.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the coast",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: stormy night -> dawn after the storm.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "stormy night",
+    "dawn after the storm"
+   ]
+  },
+  {
+   "id": "U-CIN-08.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the fishing boat, the great lamp, the weather continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CIN-08.f2.the_lighthouse.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the lighthouse",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the lighthouse the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

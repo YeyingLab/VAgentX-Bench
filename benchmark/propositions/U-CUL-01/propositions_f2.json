@@ -1,0 +1,202 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-CUL-01",
+ "units": [
+  {
+   "id": "U-CUL-01.f2.the_inn_room.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the inn room",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the inn room (a small inn room at night with a bed, a wooden floor and a window).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-01.f2.the_inn_room.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the inn room",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the inn room shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-01.f2.the_bedside_table_with_a_sma.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bedside table with a small candle",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the bedside table with a small candle (the bedside table with a small candle) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-01.f2.the_bedside_table_with_a_sma.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bedside table with a small candle",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the bedside table with a small candle stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-01.f2.the_bedside_table_with_a_sma.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bedside table with a small candle",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the bedside table with a small candle is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-01.f2.the_moonlight_patch_on_the_f.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the moonlight patch on the floor",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the moonlight patch on the floor (change): bright white moonlight on the wooden floor beside the bed -> the traveler looking at the patch on the floor.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "bright white moonlight on the wooden floor beside the bed",
+    "the traveler looking at the patch on the floor"
+   ]
+  },
+  {
+   "id": "U-CUL-01.f2.the_full_moon_in_the_window.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the full moon in the window",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the full moon in the window (change): the full moon visible in the window -> the moon no longer the focus as he lowers his head.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the full moon visible in the window",
+    "the moon no longer the focus as he lowers his head"
+   ]
+  },
+  {
+   "id": "U-CUL-01.f2.the_inn_room.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the inn room",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: night with bright moonlight through the window.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "night with bright moonlight through the window"
+   ]
+  },
+  {
+   "id": "U-CUL-01.f2.the_inn_room.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the inn room",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the inn room it is night in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-01.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the full moon in the window, the moonlight patch on the floor continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CUL-01.f2.the_inn_room.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the inn room",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the inn room the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

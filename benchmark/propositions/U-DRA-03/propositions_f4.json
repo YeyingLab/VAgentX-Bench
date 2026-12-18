@@ -1,0 +1,249 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f4-v0.1",
+ "task": "U-DRA-03",
+ "meta": {
+  "max_shots": 10,
+  "max_seconds": 70,
+  "per_shot": 15,
+  "about": 60,
+  "word": "about",
+  "events": 7,
+  "capacity_events_per_shot": 0.7,
+  "seconds_per_event": 10.0
+ },
+ "units": [
+  {
+   "id": "U-DRA-03.f4.constraint.shots_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "shots_max",
+   "text": "The film has at most 10 shots (two independent shot counters; they must agree within 1, else unclear).",
+   "checks": [
+    "count_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 10
+  },
+  {
+   "id": "U-DRA-03.f4.constraint.duration",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "duration",
+   "text": "The film is at most 70 seconds long (strict).",
+   "checks": [
+    "within_limit"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 70,
+   "brief_about": 60,
+   "brief_word": "about"
+  },
+  {
+   "id": "U-DRA-03.f4.constraint.per_shot_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "per_shot_max",
+   "text": "Every shot is at most 15 seconds long.",
+   "checks": [
+    "shot_within_cap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "limit": 15
+  },
+  {
+   "id": "U-DRA-03.f4.constraint.audio_present",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "audio_present",
+   "text": "The film has an audio stream that is not digital silence (what the sound is: F6).",
+   "checks": [
+    "stream_present",
+    "not_silent"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-DRA-03.f4.constraint.deliverable_video",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "deliverable_video",
+   "text": "final.mp4 exists, decodes and has a video stream.",
+   "checks": [
+    "file_ok",
+    "video_stream_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-DRA-03.f4.event0.event0",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event0",
+   "card": "judge-event-table+phase",
+   "unit": "event0",
+   "text": "Event 1: on an autumn afternoon Grandpa steadies a wooden ladder while Xiaoyu climbs and drops apples into a wicker basket hanging from a branch.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 0,
+   "event": "on an autumn afternoon Grandpa steadies a wooden ladder while Xiaoyu climbs and drops apples into a wicker basket hanging from a branch",
+   "completion_cue": "Xiaoyu stands on the ladder dropping apples into the hanging basket"
+  },
+  {
+   "id": "U-DRA-03.f4.event1.event1",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event1",
+   "card": "judge-event-table+phase",
+   "unit": "event1",
+   "text": "Event 2: an old branch snaps, the basket falls and apples roll across the ground.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 1,
+   "event": "an old branch snaps, the basket falls and apples roll across the ground",
+   "completion_cue": "the basket and apples are on the ground"
+  },
+  {
+   "id": "U-DRA-03.f4.event2.event2",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event2",
+   "card": "judge-event-table+phase",
+   "unit": "event2",
+   "text": "Event 3: Xiaoyu is on the verge of tears and Grandpa chuckles and helps her gather the apples into a bamboo crate.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 2,
+   "event": "Xiaoyu is on the verge of tears and Grandpa chuckles and helps her gather the apples into a bamboo crate",
+   "completion_cue": "the apples are gathered in the bamboo crate"
+  },
+  {
+   "id": "U-DRA-03.f4.event3.event3",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event3",
+   "card": "judge-event-table+phase",
+   "unit": "event3",
+   "text": "Event 4: the sky turns grey with thunder in the distance and they carry the crate and run back to the farmhouse.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "event": "the sky turns grey with thunder in the distance and they carry the crate and run back to the farmhouse",
+   "completion_cue": "Grandpa and Xiaoyu run toward the farmhouse under a grey sky"
+  },
+  {
+   "id": "U-DRA-03.f4.event4.event4",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event4",
+   "card": "judge-event-table+phase",
+   "unit": "event4",
+   "text": "Event 5: in the kitchen Grandpa tips the apples into a washing basin while Xiaoyu watches raindrops on the window.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 4,
+   "event": "in the kitchen Grandpa tips the apples into a washing basin while Xiaoyu watches raindrops on the window",
+   "completion_cue": "apples are in the washing basin and Xiaoyu watches the rain on the window"
+  },
+  {
+   "id": "U-DRA-03.f4.event5.event5",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event5",
+   "card": "judge-event-table+phase",
+   "unit": "event5",
+   "text": "Event 6: after the rain stops Xiaoyu runs back to the orchard to look at the broken branch with water beads on the break.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 5,
+   "event": "after the rain stops Xiaoyu runs back to the orchard to look at the broken branch with water beads on the break",
+   "completion_cue": "Xiaoyu looks at the broken branch with water beads"
+  },
+  {
+   "id": "U-DRA-03.f4.event6.event6",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event6",
+   "card": "judge-event-table+phase",
+   "unit": "event6",
+   "text": "Event 7: back inside, a plate of sliced apples is on the table and the old basket with its broken handle sits by the door.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "event": "back inside, a plate of sliced apples is on the table and the old basket with its broken handle sits by the door",
+   "completion_cue": "sliced apples are on the table and the old basket with a broken handle sits by the door"
+  },
+  {
+   "id": "U-DRA-03.f4.ending.ending_reached",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "ending",
+   "card": "derived",
+   "unit": "ending_reached",
+   "text": "The briefed ending is reached: back inside, a plate of sliced apples is on the table and the old basket with its broken handle sits by the door.",
+   "checks": [
+    "final_event_done"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "completion_cue": "sliced apples are on the table and the old basket with a broken handle sits by the door"
+  }
+ ]
+}

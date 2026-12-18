@@ -1,0 +1,159 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-CRE-02",
+ "units": [
+  {
+   "id": "U-CRE-02.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 0; shot 2: 0; shot 3: 0; shot 4: 0; shot 5: 0. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   }
+  },
+  {
+   "id": "U-CRE-02.s1.tower_plain.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Tower plain",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 5 the film shows this place: Tower plain: a flat desert-like plain with a lone stone clock tower under a pale orange sky.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "id": "U-CRE-02.s1.golden_river.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Golden river",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 3, shot 4 the film shows this place: Golden river: a winding golden river across the sand toward a hazy horizon.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "U-CRE-02.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the stone clock tower; the melting clock face; the golden river; hourglass-shaped boats.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the stone clock tower",
+    "the melting clock face",
+    "the golden river",
+    "hourglass-shaped boats"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CRE-02.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Tower plain: a flat desert-like plain with a lone stone clock tower under a pale orange sky",
+   "onstage": [],
+   "action": "A tall stone clock tower stands alone under a pale orange sky; the hands read about noon.",
+   "perspective": "Wide shot, low angle"
+  },
+  {
+   "shot": 2,
+   "setting": "Tower plain: a flat desert-like plain with a lone stone clock tower under a pale orange sky",
+   "onstage": [],
+   "action": "The clock face droops and melts like wax and golden liquid runs down the tower.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Golden river: a winding golden river across the sand toward a hazy horizon",
+   "onstage": [],
+   "action": "The liquid spreads across the sand and forms a river that winds toward the horizon.",
+   "perspective": "Wide shot, high angle"
+  },
+  {
+   "shot": 4,
+   "setting": "Golden river: a winding golden river across the sand toward a hazy horizon",
+   "onstage": [],
+   "action": "Little hourglass-shaped boats drift on the golden river.",
+   "perspective": "Medium shot, high angle"
+  },
+  {
+   "shot": 5,
+   "setting": "Tower plain: a flat desert-like plain with a lone stone clock tower under a pale orange sky",
+   "onstage": [],
+   "action": "The empty tower stands with its clock face gone, the golden river reflecting the sky.",
+   "perspective": "Wide shot, eye level"
+  }
+ ]
+}

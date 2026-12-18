@@ -1,0 +1,180 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f5-v0.1",
+ "task": "U-SOC-12",
+ "evaluated_batch12": false,
+ "meta": {
+  "n_shots": 6,
+  "scale_shares": {
+   "wide": 3,
+   "medium": 3
+  },
+  "Z_scale": 0.5,
+  "n_audit_pool": 6,
+  "frames_per_shot": 3,
+  "scale_map": {
+   "close-up": [
+    "ECU",
+    "CU",
+    "MCU"
+   ],
+   "medium": [
+    "MS",
+    "MLS"
+   ],
+   "wide": [
+    "LS",
+    "ELS"
+   ]
+  },
+  "score_order": "N = (A - Z)/(1 - Z) first, Score_A beside it"
+ },
+ "units": [
+  {
+   "id": "U-SOC-12.f5.shot1.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 1 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "Yuki unlocks a white bicycle from the rack outside the lecture building."
+  },
+  {
+   "id": "U-SOC-12.f5.shot2.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 2 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "She rides along a tree-lined path past walking students."
+  },
+  {
+   "id": "U-SOC-12.f5.shot3.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 3 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Leaves fall around her as she pedals."
+  },
+  {
+   "id": "U-SOC-12.f5.shot4.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 4 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "She crosses a small stone bridge over a pond."
+  },
+  {
+   "id": "U-SOC-12.f5.shot5.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 5 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "She coasts down a gentle hill toward the red-brick dormitories."
+  },
+  {
+   "id": "U-SOC-12.f5.shot6.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 6",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 6 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 6,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "The sky behind the dormitories turns orange as she rolls to a stop."
+  }
+ ],
+ "audit_pool": [
+  {
+   "plan_shot": 1,
+   "expected": "eye",
+   "plan_action": "Yuki unlocks a white bicycle from the rack outside the lecture building."
+  },
+  {
+   "plan_shot": 2,
+   "expected": "eye",
+   "plan_action": "She rides along a tree-lined path past walking students."
+  },
+  {
+   "plan_shot": 3,
+   "expected": "eye",
+   "plan_action": "Leaves fall around her as she pedals."
+  },
+  {
+   "plan_shot": 4,
+   "expected": "eye",
+   "plan_action": "She crosses a small stone bridge over a pond."
+  },
+  {
+   "plan_shot": 5,
+   "expected": "eye",
+   "plan_action": "She coasts down a gentle hill toward the red-brick dormitories."
+  },
+  {
+   "plan_shot": 6,
+   "expected": "eye",
+   "plan_action": "The sky behind the dormitories turns orange as she rolls to a stop."
+  }
+ ]
+}

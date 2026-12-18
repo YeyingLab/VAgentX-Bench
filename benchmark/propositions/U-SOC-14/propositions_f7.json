@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-SOC-14",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-SOC-14.f7.plant_waters",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "plant_waters",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Water poured from the can falls downward onto the soil of the pot.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-SOC-14.f7.seedlings_grow",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "seedlings_grow",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The seedlings grow gradually taller over the days and the tomatoes turn from green to red; they do not jump between sizes.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

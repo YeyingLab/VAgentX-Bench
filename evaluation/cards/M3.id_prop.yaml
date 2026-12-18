@@ -1,0 +1,59 @@
+# UVAH-CANARY-EVAL-0633456B230C8AEB
+schema: uvah.metric_card/0.1
+id: M3.id_prop
+name: Character identity proposition judge
+family: F1
+subdim: F1.1 character identity
+version: 0.1.0
+kind: skill
+source:
+  benchmark: 'UVAH pilot propositions (id type); lineage: E1/E2 and V2 id judge, five-dimension identity
+    idea'
+  paper: none (internal pilot protocol)
+  code: skills/judge-identity
+  license: Apache-2.0
+  lineage: Three-valued scale and 'unclear when not visible' rule kept from the E1/E2 judge prompt; rubric
+    (two-dimension minimum, anchor comparison) is new.
+inputs:
+- frames
+- propositions
+- shot_boundaries
+needs: proposition
+truth: none
+applies_to:
+  types:
+  - id
+  modes:
+  - hold
+rubric:
+  skill_path: skills/judge-identity/SKILL.md
+  sha256: cd9f43014104146e2d32425124d93ecb3522d14713ee4a28577c84e187745126
+verdict_values:
+- holds
+- not_holds
+- unclear
+unit: one identity proposition in one video; parts are shots
+aggregation:
+  score: holds / (holds + not_holds)
+  score_floor: holds / n_units (unclear and missing units count as not passing)
+  unclear_policy: never_pass
+  extras:
+  - part_pass_rate
+output:
+  score: holds / (holds + not_holds) over propositions of this card; null when n_valid = 0
+  n_valid: number of propositions with verdict holds or not_holds
+  unclear: number of propositions with verdict unclear (also reported as unclear_rate); never counted
+    as pass
+  evidence: frame ids on every part and every finding
+  notes: per-part observed text; harness violations listed separately
+privilege: frames+propositions
+cost_per_item:
+  usd: null
+  sec: null
+  note: measured in smoke runs
+fidelity: R-D
+known_limits:
+- Needs a visible face or body; many shots will be unclear for small or turned-away characters
+- Anchor choice is made by the judge and can bias later parts
+- 'Same-family judge and generator: self-preference is recorded, not corrected'
+

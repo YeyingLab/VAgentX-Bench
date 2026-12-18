@@ -1,0 +1,344 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ADS-10",
+ "units": [
+  {
+   "id": "U-ADS-10.f2.the_evening_street_market.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the evening street market",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the evening street market (a lively evening street market with a food stall, a dancer and neon lights).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_evening_street_market.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the evening street market",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the evening street market shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_rooftop_at_night.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the rooftop at night",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the rooftop at night (a rooftop at night overlooking city lights).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_rooftop_at_night.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the rooftop at night",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the rooftop at night shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_evening_street_market_th.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the evening street market+the rooftop at night",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the evening street market and the rooftop at night look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the evening street market -> the rooftop at night.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-ADS-10.f2.the_black_phone.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the black phone",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the black phone (the slim black smartphone with three round lenses) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_black_phone.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the black phone",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the black phone stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_black_phone.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the black phone",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the black phone is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_food_stall.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the food stall",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the food stall (the steaming food stall) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_food_stall.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the food stall",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the food stall stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_food_stall.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the food stall",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the food stall is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_neon_lit_crowd.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the neon-lit crowd",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the neon-lit crowd (the crowd under neon lights) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_neon_lit_crowd.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the neon-lit crowd",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the neon-lit crowd stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_neon_lit_crowd.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the neon-lit crowd",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the neon-lit crowd is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-10.f2.the_picture_quality_in_the_p.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the picture quality in the phone shots",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the picture quality in the phone shots (change): ordinary -> sharper and more colourful each time the phone is raised.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "ordinary",
+    "sharper and more colourful each time the phone is raised"
+   ]
+  },
+  {
+   "id": "U-ADS-10.f2.the_market.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the market",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: evening light and neon.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "evening light and neon"
+   ]
+  },
+  {
+   "id": "U-ADS-10.f2.the_rooftop.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the rooftop",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: night with city lights.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "night with city lights"
+   ]
+  },
+  {
+   "id": "U-ADS-10.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the picture quality in the phone shots continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ADS-10.f2.the_evening_street_market.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the evening street market",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the evening street market the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

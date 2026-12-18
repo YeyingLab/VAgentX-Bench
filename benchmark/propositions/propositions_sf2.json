@@ -1,0 +1,2062 @@
+{
+ "schema": "uvah.sf2_props/0.1",
+ "frozen": "2026-11-11",
+ "derivation": "mechanical from the brief visual_style tag via the frozen class table; no score or film was read",
+ "units": [
+  {
+   "id": "SF2-U-ADS-01",
+   "task": "U-ADS-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-02",
+   "task": "U-ADS-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-03",
+   "task": "U-ADS-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-04",
+   "task": "U-ADS-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-05",
+   "task": "U-ADS-05",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-06",
+   "task": "U-ADS-06",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-08",
+   "task": "U-ADS-08",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-09",
+   "task": "U-ADS-09",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-10",
+   "task": "U-ADS-10",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-11",
+   "task": "U-ADS-11",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-12",
+   "task": "U-ADS-12",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-13",
+   "task": "U-ADS-13",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ADS-14",
+   "task": "U-ADS-14",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-02",
+   "task": "U-ANI-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-03",
+   "task": "U-ANI-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-04",
+   "task": "U-ANI-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-05",
+   "task": "U-ANI-05",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-06",
+   "task": "U-ANI-06",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-07",
+   "task": "U-ANI-07",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-08",
+   "task": "U-ANI-08",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "neon-stylized",
+   "brief_visual_style_tag": "neon / stylized",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-09",
+   "task": "U-ANI-09",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-10",
+   "task": "U-ANI-10",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-11",
+   "task": "U-ANI-11",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-12",
+   "task": "U-ANI-12",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-13",
+   "task": "U-ANI-13",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-14",
+   "task": "U-ANI-14",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ANI-15",
+   "task": "U-ANI-15",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CIN-01",
+   "task": "U-CIN-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "bw-noir",
+   "brief_visual_style_tag": "black-and-white noir",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CIN-02",
+   "task": "U-CIN-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CIN-04",
+   "task": "U-CIN-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CIN-05",
+   "task": "U-CIN-05",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CIN-06",
+   "task": "U-CIN-06",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CIN-07",
+   "task": "U-CIN-07",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CIN-08",
+   "task": "U-CIN-08",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CRE-01",
+   "task": "U-CRE-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "abstract-surreal",
+   "brief_visual_style_tag": "abstract / surreal",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CRE-02",
+   "task": "U-CRE-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "abstract-surreal",
+   "brief_visual_style_tag": "abstract / surreal",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CRE-03",
+   "task": "U-CRE-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "abstract-surreal",
+   "brief_visual_style_tag": "abstract / surreal",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CUL-01",
+   "task": "U-CUL-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CUL-02",
+   "task": "U-CUL-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CUL-03",
+   "task": "U-CUL-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CUL-04",
+   "task": "U-CUL-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-CUL-06",
+   "task": "U-CUL-06",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-01",
+   "task": "U-DRA-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-02",
+   "task": "U-DRA-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-03",
+   "task": "U-DRA-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-04",
+   "task": "U-DRA-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-06",
+   "task": "U-DRA-06",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-07",
+   "task": "U-DRA-07",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-08",
+   "task": "U-DRA-08",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-09",
+   "task": "U-DRA-09",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-10",
+   "task": "U-DRA-10",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-11",
+   "task": "U-DRA-11",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-12",
+   "task": "U-DRA-12",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-13",
+   "task": "U-DRA-13",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-14",
+   "task": "U-DRA-14",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-15",
+   "task": "U-DRA-15",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-16",
+   "task": "U-DRA-16",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-17",
+   "task": "U-DRA-17",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-18",
+   "task": "U-DRA-18",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-19",
+   "task": "U-DRA-19",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-20",
+   "task": "U-DRA-20",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-DRA-21",
+   "task": "U-DRA-21",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ECO-01",
+   "task": "U-ECO-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ECO-02",
+   "task": "U-ECO-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ECO-03",
+   "task": "U-ECO-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ECO-04",
+   "task": "U-ECO-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ECO-06",
+   "task": "U-ECO-06",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ECO-07",
+   "task": "U-ECO-07",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ECO-08",
+   "task": "U-ECO-08",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ECO-09",
+   "task": "U-ECO-09",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ECO-10",
+   "task": "U-ECO-10",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ECO-11",
+   "task": "U-ECO-11",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-ECO-12",
+   "task": "U-ECO-12",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-EDU-01",
+   "task": "U-EDU-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "3d-animation",
+   "brief_visual_style_tag": "3D animation",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-EDU-03",
+   "task": "U-EDU-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "3d-animation",
+   "brief_visual_style_tag": "3D animation",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-EDU-04",
+   "task": "U-EDU-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "3d-animation",
+   "brief_visual_style_tag": "3D animation",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-01",
+   "task": "U-SOC-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-02",
+   "task": "U-SOC-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-03",
+   "task": "U-SOC-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-04",
+   "task": "U-SOC-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-05",
+   "task": "U-SOC-05",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-06",
+   "task": "U-SOC-06",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-07",
+   "task": "U-SOC-07",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-08",
+   "task": "U-SOC-08",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-09",
+   "task": "U-SOC-09",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-10",
+   "task": "U-SOC-10",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-11",
+   "task": "U-SOC-11",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-12",
+   "task": "U-SOC-12",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-14",
+   "task": "U-SOC-14",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-15",
+   "task": "U-SOC-15",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-16",
+   "task": "U-SOC-16",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-U-SOC-17",
+   "task": "U-SOC-17",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ADS-01",
+   "task": "C-ADS-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ADS-02",
+   "task": "C-ADS-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ADS-03",
+   "task": "C-ADS-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "abstract-surreal",
+   "brief_visual_style_tag": "abstract / surreal",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ADS-04",
+   "task": "C-ADS-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ANI-01",
+   "task": "C-ANI-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ANI-02",
+   "task": "C-ANI-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "anime",
+   "brief_visual_style_tag": "anime",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ARC-01",
+   "task": "C-ARC-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ARC-03",
+   "task": "C-ARC-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ARC-04",
+   "task": "C-ARC-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ARC-05",
+   "task": "C-ARC-05",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-CIN-01",
+   "task": "C-CIN-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-CIN-02",
+   "task": "C-CIN-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-CIN-03",
+   "task": "C-CIN-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-CIN-04",
+   "task": "C-CIN-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-CRE-01",
+   "task": "C-CRE-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "abstract-surreal",
+   "brief_visual_style_tag": "abstract / surreal",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-CRE-03",
+   "task": "C-CRE-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-CRE-04",
+   "task": "C-CRE-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-CUL-01",
+   "task": "C-CUL-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-DIG-01",
+   "task": "C-DIG-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-DIG-02",
+   "task": "C-DIG-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-DIG-04",
+   "task": "C-DIG-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-DIG-05",
+   "task": "C-DIG-05",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-DIG-06",
+   "task": "C-DIG-06",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-DIG-07",
+   "task": "C-DIG-07",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-DIG-09",
+   "task": "C-DIG-09",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-DIG-10",
+   "task": "C-DIG-10",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-DRA-01",
+   "task": "C-DRA-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-DRA-02",
+   "task": "C-DRA-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-DRA-03",
+   "task": "C-DRA-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "cinematic film look",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ECO-01",
+   "task": "C-ECO-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ECO-03",
+   "task": "C-ECO-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ECO-04",
+   "task": "C-ECO-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ECO-05",
+   "task": "C-ECO-05",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-ECO-06",
+   "task": "C-ECO-06",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-EDU-01",
+   "task": "C-EDU-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "3d-animation",
+   "brief_visual_style_tag": "3D animation",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-EDU-02",
+   "task": "C-EDU-02",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-EDU-03",
+   "task": "C-EDU-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "3d-animation",
+   "brief_visual_style_tag": "3D animation",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-EDU-04",
+   "task": "C-EDU-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "3d-animation",
+   "brief_visual_style_tag": "3D animation",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-SOC-01",
+   "task": "C-SOC-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-SOC-03",
+   "task": "C-SOC-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-SOC-04",
+   "task": "C-SOC-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-SOC-05",
+   "task": "C-SOC-05",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "live-action",
+   "brief_visual_style_tag": "photorealistic live-action",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-UIM-01",
+   "task": "C-UIM-01",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "abstract-surreal",
+   "brief_visual_style_tag": "abstract / surreal",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-UIM-03",
+   "task": "C-UIM-03",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "abstract-surreal",
+   "brief_visual_style_tag": "abstract / surreal",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  },
+  {
+   "id": "SF2-C-UIM-04",
+   "task": "C-UIM-04",
+   "axis": "F4.1",
+   "unit": "style_class",
+   "card": "judge-style-class",
+   "part_basis": "shots",
+   "min_parts": 1,
+   "checks": [
+    "class_recognised"
+   ],
+   "brief_class": "abstract-surreal",
+   "brief_visual_style_tag": "abstract / surreal",
+   "text": "Which class of the closed style list is this shot most similar to?"
+  }
+ ]
+}

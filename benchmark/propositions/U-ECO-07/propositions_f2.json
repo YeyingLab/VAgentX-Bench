@@ -1,0 +1,228 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ECO-07",
+ "units": [
+  {
+   "id": "U-ECO-07.f2.the_sunny_city_sidewalk.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the sunny city sidewalk",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the sunny city sidewalk (a sunny city sidewalk with a street, a tram line and blue sky).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-07.f2.the_sunny_city_sidewalk.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the sunny city sidewalk",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the sunny city sidewalk shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-07.f2.the_gold_framed_sunglasses.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the gold-framed sunglasses",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the gold-framed sunglasses (round sunglasses with thin gold frames and mirrored amber lenses) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-07.f2.the_gold_framed_sunglasses.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the gold-framed sunglasses",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the gold-framed sunglasses stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-07.f2.the_gold_framed_sunglasses.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the gold-framed sunglasses",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the gold-framed sunglasses is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-07.f2.the_passing_tram.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the passing tram",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the passing tram (the tram reflected in the lenses) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-07.f2.the_passing_tram.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the passing tram",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the passing tram stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-07.f2.the_passing_tram.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the passing tram",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the passing tram is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-07.f2.the_sunglasses.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the sunglasses",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the sunglasses (change): held in Elias's hand -> on Elias's face -> frame tipped down with two fingers.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "held in Elias's hand",
+    "on Elias's face",
+    "frame tipped down with two fingers"
+   ]
+  },
+  {
+   "id": "U-ECO-07.f2.the_sidewalk.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the sidewalk",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: sunny daylight in every scene.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "sunny daylight in every scene"
+   ]
+  },
+  {
+   "id": "U-ECO-07.f2.the_sunglasses.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the sunglasses",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the sunglasses round gold frames with mirrored amber lenses in every shot in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-07.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the sunglasses continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ECO-07.f2.the_sunny_city_sidewalk.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the sunny city sidewalk",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the sunny city sidewalk the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

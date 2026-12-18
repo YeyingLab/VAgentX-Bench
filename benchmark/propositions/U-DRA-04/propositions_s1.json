@@ -1,0 +1,266 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-DRA-04",
+ "units": [
+  {
+   "id": "U-DRA-04.s1.old_sun.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Old Sun",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Old Sun (a man in his sixties, a thick padded coat, a knit cap and leather gloves) is visible in each planned shot: shot 2, shot 3, shot 4, shot 6, shot 9, shot 10.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2,
+    3,
+    4,
+    6,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "U-DRA-04.s1.the_young_woman.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "The young woman",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "The young woman (in her twenties, a cream-coloured down jacket, a red scarf and a black cello case) is visible in each planned shot: shot 2, shot 4, shot 5, shot 7.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2,
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "U-DRA-04.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 0; shot 2: 2; shot 3: 1; shot 4: 2; shot 5: 1; shot 6: 1; shot 7: 1; shot 8: 0; shot 9: 1; shot 10: 1. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 0,
+    "2": 2,
+    "3": 1,
+    "4": 2,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 0,
+    "9": 1,
+    "10": 1
+   }
+  },
+  {
+   "id": "U-DRA-04.s1.platform.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Platform",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 3, shot 6, shot 7, shot 8 the film shows this place: Platform: a snow-covered platform with a signal lamp and rails.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    3,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-DRA-04.s1.waiting_room.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Waiting room",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 2, shot 4, shot 5, shot 9, shot 10 the film shows this place: Waiting room: the station waiting room with a coal stove and a bench.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2,
+    4,
+    5,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "U-DRA-04.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the coal stove and the iron kettle; the black cello case; the platform signal lamp; footprints on the platform.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the coal stove and the iron kettle",
+    "the black cello case",
+    "the platform signal lamp",
+    "footprints on the platform"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-04.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Platform: a snow-covered platform with a signal lamp and rails",
+   "onstage": [],
+   "action": "A snow-covered platform at night; the signal lamp is unlit.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Waiting room: the station waiting room with a coal stove and a bench",
+   "onstage": [
+    "Old Sun",
+    "The young woman"
+   ],
+   "action": "Old Sun sets an iron kettle on the lit stove; the young woman sits on the bench, her cello case beside her.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Platform: a snow-covered platform with a signal lamp and rails",
+   "onstage": [
+    "Old Sun"
+   ],
+   "action": "Old Sun switches on the signal lamp, leaving footprints in the deep snow.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Waiting room: the station waiting room with a coal stove and a bench",
+   "onstage": [
+    "Old Sun",
+    "The young woman"
+   ],
+   "action": "Old Sun comes back in; the woman opens the cello case.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Waiting room: the station waiting room with a coal stove and a bench",
+   "onstage": [
+    "The young woman"
+   ],
+   "action": "She plays a short piece; the kettle begins to whistle.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Platform: a snow-covered platform with a signal lamp and rails",
+   "onstage": [
+    "Old Sun"
+   ],
+   "action": "Old Sun walks onto the platform; the signal lamp flickers in the snow.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 7,
+   "setting": "Platform: a snow-covered platform with a signal lamp and rails",
+   "onstage": [
+    "The young woman"
+   ],
+   "action": "The woman closes the case and boards the train.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 8,
+   "setting": "Platform: a snow-covered platform with a signal lamp and rails",
+   "onstage": [],
+   "action": "The train pulls away; only the footprints remain, slowly covered by fresh snow.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 9,
+   "setting": "Waiting room: the station waiting room with a coal stove and a bench",
+   "onstage": [
+    "Old Sun"
+   ],
+   "action": "Old Sun returns to the stove.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 10,
+   "setting": "Waiting room: the station waiting room with a coal stove and a bench",
+   "onstage": [
+    "Old Sun"
+   ],
+   "action": "He lifts the kettle off the stove.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ECO-09",
+ "units": [
+  {
+   "id": "U-ECO-09.f2.the_bright_kitchen.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the bright kitchen",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the bright kitchen (a bright kitchen with a sink, a stove and a counter).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_bright_kitchen.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the bright kitchen",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the bright kitchen shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_kettle.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the kettle",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the kettle (the matte-black gooseneck kettle with copper handle and copper spout) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_kettle.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the kettle",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the kettle stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_kettle.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the kettle",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the kettle is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_glass_dripper.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the glass dripper",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the glass dripper (the glass dripper) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_glass_dripper.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the glass dripper",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the glass dripper stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_glass_dripper.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the glass dripper",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the glass dripper is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_glass_carafe.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the glass carafe",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the glass carafe (the glass carafe) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_glass_carafe.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the glass carafe",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the glass carafe stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_glass_carafe.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the glass carafe",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the glass carafe is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_cup_of_coffee.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cup of coffee",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the cup of coffee (the full cup of coffee) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_cup_of_coffee.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cup of coffee",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the cup of coffee stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_cup_of_coffee.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cup of coffee",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the cup of coffee is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.the_kettle.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the kettle",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the kettle (change): empty at the sink -> heating with steam -> pouring -> standing on the counter.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "empty at the sink",
+    "heating with steam",
+    "pouring",
+    "standing on the counter"
+   ]
+  },
+  {
+   "id": "U-ECO-09.f2.the_carafe.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the carafe",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the carafe (change): empty -> filling with dark coffee.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "empty",
+    "filling with dark coffee"
+   ]
+  },
+  {
+   "id": "U-ECO-09.f2.the_kettle.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the kettle",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the kettle the kettle keeps the same matte-black body and copper handle and spout in every shot in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-09.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the carafe, the kettle continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ECO-09.f2.the_bright_kitchen.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the bright kitchen",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the bright kitchen the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

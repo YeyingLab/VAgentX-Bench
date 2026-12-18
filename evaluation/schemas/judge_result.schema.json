@@ -1,0 +1,258 @@
+{
+  "$comment": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "uvah.judge_result/0.1",
+  "title": "What the evaluation agent writes (one file per video). Scores are NOT in here; the harness computes them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "video_id",
+    "findings"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uvah.judge_result/0.1"
+    },
+    "video_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding"
+      }
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 1000
+    }
+  },
+  "$defs": {
+    "frame_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$"
+    },
+    "verdict": {
+      "enum": [
+        "holds",
+        "not_holds",
+        "unclear"
+      ]
+    },
+    "part": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "shots",
+        "verdict",
+        "evidence",
+        "observed"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "shots": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": "May be empty only when verdict is unclear (the event or object was not found in any shot)"
+        },
+        "verdict": {
+          "$ref": "#/$defs/verdict"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/frame_id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "unclear_reason": {
+          "enum": [
+            "not_visible",
+            "occluded_or_small",
+            "ambiguous",
+            "frames_insufficient",
+            "conflicting_evidence",
+            "shot_not_found"
+          ]
+        },
+        "observed": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240,
+          "description": "What is literally visible in the cited frames, in plain English"
+        },
+        "state_label": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "M7 v0.2: index of the stage the object is observed in (readable observation); omit or null otherwise"
+        },
+        "video_evidence": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "call_id",
+              "start_s",
+              "end_s"
+            ],
+            "properties": {
+              "call_id": {
+                "type": "string"
+              },
+              "start_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "end_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "frame_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "description": "Tool-assisted evidence: video_look calls this part relies on. Each needs a logged call_id and a time range inside it, and the part must also cite a frame from that range that the agent read itself; otherwise the harness downgrades the verdict to unclear."
+        }
+      }
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "proposition_id",
+        "card",
+        "verdict",
+        "shots",
+        "evidence",
+        "confidence",
+        "parts"
+      ],
+      "properties": {
+        "proposition_id": {
+          "type": "string"
+        },
+        "card": {
+          "type": "string",
+          "pattern": "^M[0-9]+\\.[a-z0-9_]+$"
+        },
+        "verdict": {
+          "$ref": "#/$defs/verdict"
+        },
+        "shots": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/frame_id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "confidence": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "unclear_reason": {
+          "enum": [
+            "not_visible",
+            "occluded_or_small",
+            "ambiguous",
+            "frames_insufficient",
+            "conflicting_evidence",
+            "shot_not_found"
+          ]
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/part"
+          }
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "n_stages": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "M7 v0.2: number of stages of the proposition (1 for mode hold)"
+        },
+        "video_evidence": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "call_id",
+              "start_s",
+              "end_s"
+            ],
+            "properties": {
+              "call_id": {
+                "type": "string"
+              },
+              "start_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "end_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "frame_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "description": "Tool-assisted evidence: video_look calls this part relies on. Each needs a logged call_id and a time range inside it, and the part must also cite a frame from that range that the agent read itself; otherwise the harness downgrades the verdict to unclear."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "verdict": {
+                "const": "unclear"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "unclear_reason"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

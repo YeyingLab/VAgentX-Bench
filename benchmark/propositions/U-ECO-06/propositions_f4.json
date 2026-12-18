@@ -1,0 +1,228 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f4-v0.1",
+ "task": "U-ECO-06",
+ "meta": {
+  "max_shots": 4,
+  "max_seconds": 24,
+  "per_shot": 15,
+  "about": 24,
+  "word": "at most",
+  "events": 5,
+  "capacity_events_per_shot": 1.25,
+  "seconds_per_event": 4.8
+ },
+ "units": [
+  {
+   "id": "U-ECO-06.f4.constraint.shots_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "shots_max",
+   "text": "The film has at most 4 shots (two independent shot counters; they must agree within 1, else unclear).",
+   "checks": [
+    "count_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 4
+  },
+  {
+   "id": "U-ECO-06.f4.constraint.duration",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "duration",
+   "text": "The film is at most 24 seconds long (strict).",
+   "checks": [
+    "within_limit"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 24,
+   "brief_about": 24,
+   "brief_word": "at most"
+  },
+  {
+   "id": "U-ECO-06.f4.constraint.per_shot_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "per_shot_max",
+   "text": "Every shot is at most 15 seconds long.",
+   "checks": [
+    "shot_within_cap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "limit": 15
+  },
+  {
+   "id": "U-ECO-06.f4.constraint.audio_present",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "audio_present",
+   "text": "The film has an audio stream that is not digital silence (what the sound is: F6).",
+   "checks": [
+    "stream_present",
+    "not_silent"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-ECO-06.f4.constraint.deliverable_video",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "deliverable_video",
+   "text": "final.mp4 exists, decodes and has a video stream.",
+   "checks": [
+    "file_ok",
+    "video_stream_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-ECO-06.f4.clause.style_match",
+   "type": "f4",
+   "axis": "F4.1",
+   "kind": "judge",
+   "entity": "clause",
+   "card": "judge-clause-check",
+   "unit": "style_match",
+   "text": "The film is a product showcase of a desk lamp in an evening room (warm indoor light), not a bright outdoor scene.",
+   "checks": [
+    "clause_present",
+    "consistent_all_shots"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "clause": "The film is a product showcase of a desk lamp in an evening room (warm indoor light), not a bright outdoor scene."
+  },
+  {
+   "id": "U-ECO-06.f4.event0.event0",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event0",
+   "card": "judge-event-table+phase",
+   "unit": "event0",
+   "text": "Event 1: a brass desk lamp with a cream linen shade stands on a pale oak desk next to an open notebook in the evening.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 0,
+   "event": "a brass desk lamp with a cream linen shade stands on a pale oak desk next to an open notebook in the evening",
+   "completion_cue": "a brass desk lamp with a cream linen shade stands next to an open notebook"
+  },
+  {
+   "id": "U-ECO-06.f4.event1.event1",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event1",
+   "card": "judge-event-table+phase",
+   "unit": "event1",
+   "text": "Event 2: Cleo taps the base once and bright white light fills the desk.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 1,
+   "event": "Cleo taps the base once and bright white light fills the desk",
+   "completion_cue": "bright white light fills the desk"
+  },
+  {
+   "id": "U-ECO-06.f4.event2.event2",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event2",
+   "card": "judge-event-table+phase",
+   "unit": "event2",
+   "text": "Event 3: she taps again and the light becomes warm and softer.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 2,
+   "event": "she taps again and the light becomes warm and softer",
+   "completion_cue": "the light is warm and softer"
+  },
+  {
+   "id": "U-ECO-06.f4.event3.event3",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event3",
+   "card": "judge-event-table+phase",
+   "unit": "event3",
+   "text": "Event 4: she taps a third time and it turns into a gentle amber glow.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "event": "she taps a third time and it turns into a gentle amber glow",
+   "completion_cue": "the light is a gentle amber glow"
+  },
+  {
+   "id": "U-ECO-06.f4.event4.event4",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event4",
+   "card": "judge-event-table+phase",
+   "unit": "event4",
+   "text": "Event 5: Cleo turns the notebook page and writes with the amber light on her face as the room darkens.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 4,
+   "event": "Cleo turns the notebook page and writes with the amber light on her face as the room darkens",
+   "completion_cue": "Cleo writes in the notebook lit by amber light as the room darkens"
+  },
+  {
+   "id": "U-ECO-06.f4.ending.ending_reached",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "ending",
+   "card": "derived",
+   "unit": "ending_reached",
+   "text": "The briefed ending is reached: Cleo turns the notebook page and writes with the amber light on her face as the room darkens.",
+   "checks": [
+    "final_event_done"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 4,
+   "completion_cue": "Cleo writes in the notebook lit by amber light as the room darkens"
+  }
+ ]
+}

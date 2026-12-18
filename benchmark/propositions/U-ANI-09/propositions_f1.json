@@ -1,0 +1,268 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-ANI-09",
+ "units": [
+  {
+   "id": "U-ANI-09.f1.sol.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "stylized",
+   "entity": "Sol",
+   "card": "judge-id-stylized",
+   "unit": "presence",
+   "text": "Sol is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ANI-09.f1.sol.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Sol",
+   "card": "judge-id-stylized",
+   "unit": "identity_cross_shot",
+   "text": "Sol is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-09.f1.sol.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Sol",
+   "card": "judge-id-stylized",
+   "unit": "identity_return",
+   "text": "Sol in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-09.f1.sol.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Sol",
+   "card": "judge-id-stylized",
+   "unit": "identity_cut",
+   "text": "Sol looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-09.f1.sol.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Sol",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_brief",
+   "text": "Sol matches the brief description (an astronaut chef with a round white helmet pushed back and an orange jumpsuit) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-09.f1.sol.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Sol",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_anchor",
+   "text": "Sol's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-09.f1.sol.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "stylized",
+   "entity": "Sol",
+   "card": "judge-id-stylized",
+   "unit": "within_shot",
+   "text": "Sol keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-09.f1.pip.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "creature_robot",
+   "entity": "Pip",
+   "card": "judge-id-creature-robot",
+   "unit": "presence",
+   "text": "Pip is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ANI-09.f1.pip.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "creature_robot",
+   "entity": "Pip",
+   "card": "judge-id-creature-robot",
+   "unit": "identity_cross_shot",
+   "text": "Pip is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "markings",
+    "colour",
+    "parts",
+    "size_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-09.f1.pip.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "creature_robot",
+   "entity": "Pip",
+   "card": "judge-id-creature-robot",
+   "unit": "identity_return",
+   "text": "Pip in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "markings",
+    "colour",
+    "parts",
+    "size_class"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-09.f1.pip.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "creature_robot",
+   "entity": "Pip",
+   "card": "judge-id-creature-robot",
+   "unit": "identity_cut",
+   "text": "Pip looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-09.f1.pip.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "creature_robot",
+   "entity": "Pip",
+   "card": "judge-id-creature-robot",
+   "unit": "outfit_vs_brief",
+   "text": "Pip matches the brief description (a tiny robot helper with a blue dome head) whenever visible.",
+   "checks": [
+    "markings",
+    "colour",
+    "parts"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-09.f1.pip.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "creature_robot",
+   "entity": "Pip",
+   "card": "judge-id-creature-robot",
+   "unit": "within_shot",
+   "text": "Pip keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-09.f1.sol_pip.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Sol+Pip",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Sol (an astronaut chef with a round white helmet pushed back and an orange jumpsuit) and Pip (a tiny robot helper with a blue dome head) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-09.f1.all.no_merge_no_swap",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "no_merge_no_swap",
+   "text": "No two of the main characters (Sol, Pip) are merged into one look and none of them takes another's look after a cut.",
+   "checks": [
+    "no_merge",
+    "no_swap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-09.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 2 distinct main character(s) appear (Sol, Pip).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

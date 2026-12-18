@@ -1,0 +1,78 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT T3 propositions; truth_defects fields are eval-only and are NOT put into any sandbox",
+ "task": "U-CUL-01",
+ "n_shots_plan": 6,
+ "defects": [
+  {
+   "type": "colour_shift",
+   "shot_index_1based": 4
+  },
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 2,
+   "copied_from_shot_1based": 6
+  }
+ ],
+ "units": [
+  {
+   "id": "U-CUL-01.t3.shot4.tone_shot",
+   "type": "t3",
+   "axis": "T3.2",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "judge-t3-repair",
+   "unit": "tone_shot",
+   "text": "Plan shot 4 has the same colour tone and lighting as the other shots in the same place (Inn room); the other shots at this place are: shot 1, shot 2, shot 3, shot 5, shot 6.",
+   "checks": [
+    "tone_matches_place"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4
+   ],
+   "truth_defects": [
+    "colour_shift"
+   ]
+  },
+  {
+   "id": "U-CUL-01.t3.shot2.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 2 of the film shows this setting and action: setting: Inn room: a small inn room with a wooden bed, a window, a wooden floor and a bedside table with a small candle; on stage: none; action: Close-up of the wooden floor; a bright white patch of moonlight lies on it.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2
+   ],
+   "truth_defects": [
+    "wrong_shot"
+   ]
+  },
+  {
+   "id": "U-CUL-01.t3.film.shot_count",
+   "type": "t3",
+   "axis": "T3.3",
+   "kind": "programme",
+   "entity": "film",
+   "card": "programme",
+   "unit": "shot_count",
+   "text": "The film has 6 shots, as in the plan (programme: shot manifest count and the two shot counters).",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "film",
+   "plan_shots": 6
+  }
+ ]
+}

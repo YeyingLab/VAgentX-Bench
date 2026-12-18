@@ -1,0 +1,15 @@
+{
+ "task": "U-ANI-05",
+ "n_shots_plan": 8,
+ "n_shots_defective_film": 7,
+ "defects": [
+  {
+   "type": "missing_shot",
+   "shot_index_1based": 5
+  },
+  {
+   "type": "order_swap",
+   "shot_index_1based": 2
+  }
+ ]
+}

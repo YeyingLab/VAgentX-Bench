@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ECO-10",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ECO-10.f7.blocks_fall",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "blocks_fall",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The tower of wooden blocks topples when the robot bumps it; the blocks fall downward and scatter on the rug.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ECO-10.f7.robot_walks",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "robot_walks",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The toy robot moves across the rug in short steps, its feet touching the rug in turn.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-ECO-10.f7.arms_lift",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "arms_lift",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The robot's short arms lift up and later raise in the victory pose.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

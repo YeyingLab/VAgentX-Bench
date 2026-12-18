@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1 (C-set)",
+ "task": "C-ECO-06",
+ "batch": "CT1",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "C-ECO-06.f7.drops_hit",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "drops_hit",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "A few water drops hit the speaker and run off its surface downward.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

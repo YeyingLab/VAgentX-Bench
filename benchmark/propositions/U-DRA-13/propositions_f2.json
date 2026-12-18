@@ -1,0 +1,387 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-DRA-13",
+ "units": [
+  {
+   "id": "U-DRA-13.f2.the_open_plan_office.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the open-plan office",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the open-plan office (an open-plan office with Maren's desk).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.the_open_plan_office.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the open-plan office",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the open-plan office shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.the_office_kitchen.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the office kitchen",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the office kitchen (the office kitchen where the mug is washed).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.the_office_kitchen.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the office kitchen",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the office kitchen shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.the_open_plan_office_the_off.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the open-plan office+the office kitchen",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the open-plan office and the office kitchen look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the open-plan office -> the office kitchen -> the open-plan office.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-DRA-13.f2.the_open_plan_office.place_return",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the open-plan office",
+   "card": "judge-loc-revisit",
+   "unit": "place_return",
+   "text": "After the office kitchen, the film returns to the open-plan office and it looks like the same place as before.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-13.f2.maren_s_desk.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Maren's desk",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "Maren's desk (Maren's desk with the coffee mug, the computer and the cactus) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.maren_s_desk.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Maren's desk",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "Maren's desk stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.maren_s_desk.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Maren's desk",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of Maren's desk is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.the_small_cactus.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the small cactus",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the small cactus (the small cactus next to the keyboard) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.the_small_cactus.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the small cactus",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the small cactus stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.the_small_cactus.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the small cactus",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the small cactus is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.the_box_of_pastries.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the box of pastries",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the box of pastries (the box of pastries) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.the_box_of_pastries.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the box of pastries",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the box of pastries stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.the_box_of_pastries.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the box of pastries",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the box of pastries is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-13.f2.maren_s_mug.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Maren's mug",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Maren's mug (change): on her desk, used -> washed in the kitchen -> clean on her desk.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "on her desk, used",
+    "washed in the kitchen",
+    "clean on her desk"
+   ]
+  },
+  {
+   "id": "U-DRA-13.f2.maren_s_desk.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Maren's desk",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Maren's desk (change): empty -> occupied by Maren.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "empty",
+    "occupied by Maren"
+   ]
+  },
+  {
+   "id": "U-DRA-13.f2.maren_s_computer.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Maren's computer",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Maren's computer (change): off -> turned on.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "off",
+    "turned on"
+   ]
+  },
+  {
+   "id": "U-DRA-13.f2.the_office.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the office",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: Monday morning -> afternoon.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "Monday morning",
+    "afternoon"
+   ]
+  },
+  {
+   "id": "U-DRA-13.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of Maren's computer, Maren's desk, Maren's mug continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-13.f2.the_open_plan_office.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the open-plan office",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the open-plan office the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "C-ANI-02",
+ "units": [
+  {
+   "id": "C-ANI-02.f1.rin.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "stylized",
+   "entity": "Rin",
+   "card": "judge-id-stylized",
+   "unit": "presence",
+   "text": "Rin is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "C-ANI-02.f1.rin.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Rin",
+   "card": "judge-id-stylized",
+   "unit": "identity_cross_shot",
+   "text": "Rin is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-ANI-02.f1.rin.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Rin",
+   "card": "judge-id-stylized",
+   "unit": "identity_return",
+   "text": "Rin in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "C-ANI-02.f1.rin.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Rin",
+   "card": "judge-id-stylized",
+   "unit": "identity_cut",
+   "text": "Rin looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "C-ANI-02.f1.rin.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Rin",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_anchor",
+   "text": "Rin's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-ANI-02.f1.rin.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "stylized",
+   "entity": "Rin",
+   "card": "judge-id-stylized",
+   "unit": "within_shot",
+   "text": "Rin keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-ANI-02.f1.kai.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "stylized",
+   "entity": "Kai",
+   "card": "judge-id-stylized",
+   "unit": "presence",
+   "text": "Kai is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "C-ANI-02.f1.kai.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Kai",
+   "card": "judge-id-stylized",
+   "unit": "identity_cross_shot",
+   "text": "Kai is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-ANI-02.f1.kai.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Kai",
+   "card": "judge-id-stylized",
+   "unit": "identity_return",
+   "text": "Kai in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "C-ANI-02.f1.kai.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Kai",
+   "card": "judge-id-stylized",
+   "unit": "identity_cut",
+   "text": "Kai looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "C-ANI-02.f1.kai.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Kai",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_anchor",
+   "text": "Kai's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-ANI-02.f1.kai.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "stylized",
+   "entity": "Kai",
+   "card": "judge-id-stylized",
+   "unit": "within_shot",
+   "text": "Kai keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-ANI-02.f1.rin_kai.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Rin+Kai",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Rin (a girl standing with her arms crossed) and Kai (a friend who arrives out of breath) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-ANI-02.f1.all.no_merge_no_swap",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "no_merge_no_swap",
+   "text": "No two of the main characters (Rin, Kai) are merged into one look and none of them takes another's look after a cut.",
+   "checks": [
+    "no_merge",
+    "no_swap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-ANI-02.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 2 distinct main character(s) appear (Rin, Kai).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

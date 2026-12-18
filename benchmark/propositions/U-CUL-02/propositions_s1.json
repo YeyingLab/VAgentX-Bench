@@ -1,0 +1,240 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-CUL-02",
+ "units": [
+  {
+   "id": "U-CUL-02.s1.grandpa.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Grandpa",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Grandpa (an old man with white hair, a dark-blue Tang jacket) is visible in each planned shot: shot 1, shot 5, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-CUL-02.s1.mother.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Mother",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Mother (a woman in her thirties, her hair in a low bun, a cream blouse) is visible in each planned shot: shot 2, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "U-CUL-02.s1.yue.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Yue",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Yue (a girl of about six, two buns, a red jacket) is visible in each planned shot: shot 4, shot 5, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-CUL-02.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 1; shot 2: 1; shot 3: 0; shot 4: 1; shot 5: 2; shot 6: 3. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 1,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 2,
+    "6": 3
+   }
+  },
+  {
+   "id": "U-CUL-02.s1.courtyard.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Courtyard",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 4, shot 5, shot 6 the film shows this place: Courtyard: a traditional courtyard with a round stone table, a tree and tiled roofs.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-CUL-02.s1.night_sky.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Night sky",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 3 the film shows this place: Night sky: the night sky above the courtyard roof with a rising moon.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    3
+   ]
+  },
+  {
+   "id": "U-CUL-02.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the round table with mooncakes; two red lanterns; the full moon; a pot of tea.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the round table with mooncakes",
+    "two red lanterns",
+    "the full moon",
+    "a pot of tea"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CUL-02.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Courtyard: a traditional courtyard with a round stone table, a tree and tiled roofs",
+   "onstage": [
+    "Grandpa"
+   ],
+   "action": "Grandpa sets a round table with a plate of mooncakes and a pot of tea.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Courtyard: a traditional courtyard with a round stone table, a tree and tiled roofs",
+   "onstage": [
+    "Mother"
+   ],
+   "action": "Mother lights two red lanterns.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Night sky: the night sky above the courtyard roof with a rising moon",
+   "onstage": [],
+   "action": "The full moon has just risen above the roof.",
+   "perspective": "Wide shot, low angle"
+  },
+  {
+   "shot": 4,
+   "setting": "Courtyard: a traditional courtyard with a round stone table, a tree and tiled roofs",
+   "onstage": [
+    "Yue"
+   ],
+   "action": "Yue runs out to the courtyard and points to the sky.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Courtyard: a traditional courtyard with a round stone table, a tree and tiled roofs",
+   "onstage": [
+    "Yue",
+    "Grandpa"
+   ],
+   "action": "Yue breaks a mooncake in two and gives half to her grandfather.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Courtyard: a traditional courtyard with a round stone table, a tree and tiled roofs",
+   "onstage": [
+    "Grandpa",
+    "Mother",
+    "Yue"
+   ],
+   "action": "The family looks up at the moon, which shines on their smiling faces.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

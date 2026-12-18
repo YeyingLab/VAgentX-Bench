@@ -1,0 +1,437 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-CIN-06",
+ "units": [
+  {
+   "id": "U-CIN-06.f1.greta.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Greta",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Greta is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-CIN-06.f1.greta.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Greta",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Greta is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.greta.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Greta",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Greta in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CIN-06.f1.greta.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Greta",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Greta looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CIN-06.f1.greta.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Greta",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_brief",
+   "text": "Greta matches the brief description (an explorer in an orange parka) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.greta.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Greta",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Greta's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.greta.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Greta",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Greta keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.mikkel.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Mikkel",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Mikkel is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-CIN-06.f1.mikkel.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Mikkel",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Mikkel is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.mikkel.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Mikkel",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Mikkel in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CIN-06.f1.mikkel.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Mikkel",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Mikkel looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CIN-06.f1.mikkel.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Mikkel",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_brief",
+   "text": "Mikkel matches the brief description (an explorer in a green parka) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.mikkel.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Mikkel",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Mikkel's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.mikkel.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Mikkel",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Mikkel keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.aino.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Aino",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Aino is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-CIN-06.f1.aino.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Aino",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Aino is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.aino.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Aino",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Aino in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CIN-06.f1.aino.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Aino",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Aino looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CIN-06.f1.aino.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Aino",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_brief",
+   "text": "Aino matches the brief description (an explorer in a yellow parka) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.aino.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Aino",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Aino's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.aino.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Aino",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Aino keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.greta_mikkel.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Greta+Mikkel",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Greta (an explorer in an orange parka) and Mikkel (an explorer in a green parka) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.greta_aino.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Greta+Aino",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Greta (an explorer in an orange parka) and Aino (an explorer in a yellow parka) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.mikkel_aino.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Mikkel+Aino",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Mikkel (an explorer in a green parka) and Aino (an explorer in a yellow parka) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.all.no_merge_no_swap",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "no_merge_no_swap",
+   "text": "No two of the main characters (Greta, Mikkel, Aino) are merged into one look and none of them takes another's look after a cut.",
+   "checks": [
+    "no_merge",
+    "no_swap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 3 distinct main character(s) appear (Greta, Mikkel, Aino).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

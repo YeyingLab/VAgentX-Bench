@@ -1,0 +1,16 @@
+{
+ "task": "U-CRE-02",
+ "n_shots_plan": 5,
+ "n_shots_defective_film": 5,
+ "defects": [
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 2,
+   "copied_from_shot_1based": 5
+  },
+  {
+   "type": "order_swap",
+   "shot_index_1based": 4
+  }
+ ]
+}

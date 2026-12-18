@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-SOC-04",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-SOC-04.f7.barbell_lift",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "barbell_lift",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The barbell with plates is lifted up from the floor by Kai and held; it stays level and does not float.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-SOC-04.f7.rowing_motion",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "rowing_motion",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The rowing machine seat slides back and forth along its rail with Kai's strokes.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-SOC-04.f7.pullup",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "pullup",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Kai's body moves up toward the bar in a pull-up and back down.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

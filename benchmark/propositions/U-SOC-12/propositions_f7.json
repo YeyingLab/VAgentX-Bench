@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-SOC-12",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-SOC-12.f7.bike_rides",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "bike_rides",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The bicycle moves forward with its wheels turning and Yuki stays balanced on it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-SOC-12.f7.leaves_fall",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "leaves_fall",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The leaves fall downward through the air along the path.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-SOC-12.f7.coast_hill",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "coast_hill",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "On the gentle hill the bicycle rolls downhill and speeds up without pedalling.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

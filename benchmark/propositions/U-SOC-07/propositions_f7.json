@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-SOC-07",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-SOC-07.f7.boil",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "boil",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The water in the pot boils with bubbles rising to the surface and steam rising upward.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-SOC-07.f7.egg_crack",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "egg_crack",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The egg is cracked and its contents fall downward into the pot.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-SOC-07.f7.noodle_pour",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "noodle_pour",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The steaming noodles and broth pour from the pot into the white bowl and the bowl fills.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

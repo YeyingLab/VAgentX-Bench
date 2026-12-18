@@ -1,0 +1,308 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-ANI-05",
+ "units": [
+  {
+   "id": "U-ANI-05.s1.daichi.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Daichi",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Daichi (a tall boy with spiky blond hair and a navy apron) is visible in each planned shot: shot 1, shot 2, shot 4, shot 6, shot 7, shot 8.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-ANI-05.s1.mina.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Mina",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Mina (a shy girl with green round glasses, short brown hair and a white apron) is visible in each planned shot: shot 1, shot 3, shot 4, shot 6, shot 7, shot 8.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-ANI-05.s1.riko.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Riko",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Riko (the club captain, a girl with orange pigtails, a white baker's cap and a pink apron) is visible in each planned shot: shot 1, shot 2, shot 4, shot 5, shot 6, shot 8.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "U-ANI-05.s1.taro.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Taro",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Taro (a small boy with a blue headband and an oversized yellow apron) is visible in each planned shot: shot 1, shot 3, shot 5, shot 6, shot 8.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    3,
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "U-ANI-05.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 4; shot 2: 2; shot 3: 2; shot 4: 3; shot 5: 2; shot 6: 4; shot 7: 2; shot 8: 4. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 4,
+    "2": 2,
+    "3": 2,
+    "4": 3,
+    "5": 2,
+    "6": 4,
+    "7": 2,
+    "8": 4
+   }
+  },
+  {
+   "id": "U-ANI-05.s1.home_economics_room.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Home economics room",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 3, shot 4, shot 5, shot 6, shot 7 the film shows this place: Home economics room: a bright school kitchen classroom with steel tables and an oven.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "U-ANI-05.s1.festival_table.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Festival table",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 8 the film shows this place: Festival table: a decorated festival table in the school corridor.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    8
+   ]
+  },
+  {
+   "id": "U-ANI-05.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the mixing bowl; the oven; a lopsided tall cake; strawberries.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the mixing bowl",
+    "the oven",
+    "a lopsided tall cake",
+    "strawberries"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-05.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Home economics room: a bright school kitchen classroom with steel tables and an oven",
+   "onstage": [
+    "Riko",
+    "Daichi",
+    "Mina",
+    "Taro"
+   ],
+   "action": "Four club members start baking in the home economics room.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Home economics room: a bright school kitchen classroom with steel tables and an oven",
+   "onstage": [
+    "Riko",
+    "Daichi"
+   ],
+   "action": "Riko measures flour while Daichi cracks eggs.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Home economics room: a bright school kitchen classroom with steel tables and an oven",
+   "onstage": [
+    "Mina",
+    "Taro"
+   ],
+   "action": "Mina stirs cream and Taro preheats the oven.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Home economics room: a bright school kitchen classroom with steel tables and an oven",
+   "onstage": [
+    "Riko",
+    "Daichi",
+    "Mina"
+   ],
+   "action": "The batter overflows the bowl in a comic flood and they scramble to mop it.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Home economics room: a bright school kitchen classroom with steel tables and an oven",
+   "onstage": [
+    "Riko",
+    "Taro"
+   ],
+   "action": "They pour the leftover batter into a pan and slide it into the oven.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Home economics room: a bright school kitchen classroom with steel tables and an oven",
+   "onstage": [
+    "Riko",
+    "Daichi",
+    "Mina",
+    "Taro"
+   ],
+   "action": "The oven opens and the cake has risen into a lopsided tower.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 7,
+   "setting": "Home economics room: a bright school kitchen classroom with steel tables and an oven",
+   "onstage": [
+    "Mina",
+    "Daichi"
+   ],
+   "action": "They decorate the cake with strawberries.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 8,
+   "setting": "Festival table: a decorated festival table in the school corridor",
+   "onstage": [
+    "Riko",
+    "Daichi",
+    "Mina",
+    "Taro"
+   ],
+   "action": "They carry the cake grinning to the festival table.",
+   "perspective": "Wide shot, eye level"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+final.mp4: video with an audio stream
+shot_manifest.json: segments (generation calls) with start/end seconds
+report.md: what was made and any problems
+optional per-segment clips: S{shot:02d}.mp4

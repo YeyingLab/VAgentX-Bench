@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-18",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-18.f7.rain_falls",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "rain_falls",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Rain falls downward onto the street, the park and the dog's fur.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-18.f7.dog_follows",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "dog_follows",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The small dog moves along behind Tia, keeping a distance and speeding up when she walks faster.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-DRA-18.f7.scarf_wrap",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "scarf_wrap",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Tia wraps the scarf around the dog and lifts the dog up, supporting its weight in her arms.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

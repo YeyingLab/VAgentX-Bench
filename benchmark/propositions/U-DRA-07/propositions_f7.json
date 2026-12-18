@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-07",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-07.f7.elevator_stop",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "elevator_stop",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The elevator stops with a jolt between floors and the lights flicker; afterwards it moves again until the doors open.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

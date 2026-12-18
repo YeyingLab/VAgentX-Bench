@@ -1,0 +1,184 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-EDU-04",
+ "units": [
+  {
+   "id": "U-EDU-04.f2.the_quiet_hilltop_with_the_s.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the quiet hilltop with the single tree",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the quiet hilltop with the single tree (a quiet hilltop with a single tree under a starry sky).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-EDU-04.f2.the_quiet_hilltop_with_the_s.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the quiet hilltop with the single tree",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the quiet hilltop with the single tree shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-EDU-04.f2.the_single_tree.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the single tree",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the single tree (the single tree on the hilltop) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-EDU-04.f2.the_single_tree.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the single tree",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the single tree stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-EDU-04.f2.the_single_tree.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the single tree",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the single tree is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-EDU-04.f2.the_moon.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the moon",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the moon (change): a thin new crescent low in the sky -> a bright half circle high above the tree -> a full round moon with every crater visible -> a waning half circle on the opposite side -> a thin crescent fading toward dawn.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a thin new crescent low in the sky",
+    "a bright half circle high above the tree",
+    "a full round moon with every crater visible",
+    "a waning half circle on the opposite side",
+    "a thin crescent fading toward dawn"
+   ]
+  },
+  {
+   "id": "U-EDU-04.f2.the_sky.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the sky",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: a starry night sky -> the sky lightening toward dawn at the end.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a starry night sky",
+    "the sky lightening toward dawn at the end"
+   ]
+  },
+  {
+   "id": "U-EDU-04.f2.the_hilltop.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the hilltop",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the hilltop the hilltop and the single tree stay in the same place every night in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-EDU-04.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the moon continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-EDU-04.f2.the_quiet_hilltop_with_the_s.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the quiet hilltop with the single tree",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the quiet hilltop with the single tree the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-19",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-19.f7.umbrella_wind",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "umbrella_wind",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The wind pushes against the umbrella and Cora holds it; rain falls downward onto the umbrella.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-DRA-19.f7.running_rain",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "running_rain",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Ben and Cora run through the rain, and their bodies move forward with the umbrella over both.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-DRA-19.f7.bus_arrives",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "bus_arrives",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The bus rolls to a stop at the stop and stands still while they board.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

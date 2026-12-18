@@ -1,0 +1,12 @@
+{
+ "status": "pending: generate once with the image backend from generation_prompt, then freeze and record SHA-256",
+ "refs": [
+  {
+   "id": "ref_1",
+   "file": "ref_1.png",
+   "role": "product box",
+   "description": "a small kraft-paper tea box with a green label that reads MOUNTAIN TEA",
+   "generation_prompt": "Studio product photo of a small kraft-paper box with a green label printed MOUNTAIN TEA in clean capitals on its lid, plain light background, front view, no other text."
+  }
+ ]
+}

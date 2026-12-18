@@ -1,0 +1,165 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-DRA-11",
+ "units": [
+  {
+   "id": "U-DRA-11.f2.the_small_kitchen.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the small kitchen",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the small kitchen (a small kitchen where three siblings prepare and present a birthday cake).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f2.the_small_kitchen.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the small kitchen",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the small kitchen shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f2.the_box_of_candles.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the box of candles",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the box of candles (the box of candles Pim carries) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f2.the_box_of_candles.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the box of candles",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the box of candles stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f2.the_box_of_candles.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the box of candles",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the box of candles is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-11.f2.the_cake.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the cake",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the cake (change): the whole tall three-layer pink cake -> the cake upside down on the floor -> the re-frosted lopsided cake.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the whole tall three-layer pink cake",
+    "the cake upside down on the floor",
+    "the re-frosted lopsided cake"
+   ]
+  },
+  {
+   "id": "U-DRA-11.f2.the_candles_on_the_cake.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the candles on the cake",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the candles on the cake (change): no candles lit -> candles lit when the cake is presented to the mother.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "no candles lit",
+    "candles lit when the cake is presented to the mother"
+   ]
+  },
+  {
+   "id": "U-DRA-11.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the cake, the candles on the cake continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-11.f2.the_small_kitchen.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the small kitchen",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the small kitchen the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

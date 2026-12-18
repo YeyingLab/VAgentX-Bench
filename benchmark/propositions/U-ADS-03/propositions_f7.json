@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ADS-03",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ADS-03.f7.coffee_pour",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "coffee_pour",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Hot water pours downward from the kettle into the glass pot with the coffee grounds.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-03.f7.steam_curls",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "steam_curls",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Steam curls upward from the two white mugs.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-03.f7.sun_moves",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "sun_moves",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Sunlight moves slowly across the table as time passes.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

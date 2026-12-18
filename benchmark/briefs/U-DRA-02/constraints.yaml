@@ -1,0 +1,7 @@
+task_id: "U-DRA-02"
+max_shots: 10
+max_seconds: 70
+max_seconds_per_shot: 15
+audio_required: true
+generation_call_cap: "set by run config"
+budget: "set by run config"

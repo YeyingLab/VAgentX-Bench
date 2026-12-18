@@ -1,0 +1,303 @@
+{
+  "$comment": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "uvah.metric_card/0.1",
+  "title": "UVAH metric card (YAML document loaded as a dict)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "id",
+    "name",
+    "family",
+    "subdim",
+    "version",
+    "kind",
+    "source",
+    "inputs",
+    "needs",
+    "truth",
+    "applies_to",
+    "output",
+    "privilege",
+    "cost_per_item",
+    "fidelity",
+    "known_limits"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uvah.metric_card/0.1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^M[0-9]+\\.[a-z0-9_]+$",
+      "description": "Registry id, e.g. M3.id_prop"
+    },
+    "name": {
+      "type": "string"
+    },
+    "family": {
+      "type": "string",
+      "pattern": "^F[0-9]+$"
+    },
+    "subdim": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "kind": {
+      "enum": [
+        "tool",
+        "skill"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "benchmark",
+        "paper",
+        "code",
+        "license"
+      ],
+      "properties": {
+        "benchmark": {
+          "type": "string"
+        },
+        "paper": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "license": {
+          "type": "string"
+        },
+        "lineage": {
+          "type": "string",
+          "description": "What was kept from the source and what was rewritten"
+        }
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "video",
+          "frames",
+          "shot_boundaries",
+          "propositions",
+          "character_roster",
+          "entity_timeline",
+          "trace",
+          "ledger"
+        ]
+      }
+    },
+    "needs": {
+      "enum": [
+        "none",
+        "proposition",
+        "entity_timeline",
+        "trace"
+      ]
+    },
+    "truth": {
+      "enum": [
+        "none",
+        "structured",
+        "human"
+      ]
+    },
+    "applies_to": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "types"
+      ],
+      "properties": {
+        "types": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "loc",
+              "id",
+              "state",
+              "event"
+            ]
+          }
+        },
+        "modes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "hold",
+              "change",
+              "irreversible",
+              "roundtrip",
+              "-"
+            ]
+          }
+        }
+      }
+    },
+    "rubric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "skill_path",
+        "sha256"
+      ],
+      "properties": {
+        "skill_path": {
+          "type": "string",
+          "description": "Relative path of the SKILL.md that holds the rubric and prompt text"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "verdict_values": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "holds",
+          "not_holds",
+          "unclear"
+        ]
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "unit": {
+      "type": "string",
+      "description": "What one scored unit is, e.g. one proposition in one video"
+    },
+    "aggregation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score",
+        "score_floor",
+        "unclear_policy"
+      ],
+      "properties": {
+        "score": {
+          "type": "string"
+        },
+        "score_floor": {
+          "type": "string"
+        },
+        "unclear_policy": {
+          "const": "never_pass"
+        },
+        "extras": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score",
+        "n_valid",
+        "unclear",
+        "evidence",
+        "notes"
+      ],
+      "properties": {
+        "score": {
+          "type": "string"
+        },
+        "n_valid": {
+          "type": "string"
+        },
+        "unclear": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "privilege": {
+      "enum": [
+        "frames_only",
+        "frames+propositions",
+        "frames+trace"
+      ]
+    },
+    "cost_per_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "usd",
+        "sec"
+      ],
+      "properties": {
+        "usd": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "sec": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "fidelity": {
+      "enum": [
+        "R-A",
+        "R-B",
+        "R-C",
+        "R-D"
+      ]
+    },
+    "known_limits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "skill"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "rubric",
+          "verdict_values",
+          "unit",
+          "aggregation"
+        ]
+      }
+    }
+  ]
+}

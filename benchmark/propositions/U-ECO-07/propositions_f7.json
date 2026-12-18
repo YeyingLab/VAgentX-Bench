@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ECO-07",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ECO-07.f7.reflection_lens",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "reflection_lens",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The reflections in the mirrored lenses (the street, the tram, the sky) move consistently as Elias walks and as the tram passes.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-ECO-07.f7.glasses_on",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "glasses_on",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Elias puts the sunglasses on his face and they sit on his nose and ears; the frame tips down when he pulls it with two fingers.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

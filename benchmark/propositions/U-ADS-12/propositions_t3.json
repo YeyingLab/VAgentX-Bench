@@ -1,0 +1,53 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT T3 propositions; truth_defects fields are eval-only and are NOT put into any sandbox",
+ "task": "U-ADS-12",
+ "n_shots_plan": 5,
+ "defects": [
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 4,
+   "copied_from_shot_1based": 1
+  }
+ ],
+ "units": [
+  {
+   "id": "U-ADS-12.t3.shot4.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 4 of the film shows this setting and action: setting: Living room corner: a cosy living-room corner with a rug, a round wooden side table, a floor lamp and a window; on stage: Hana; action: At night the floor lamp glows and Hana curls up on the armchair with a blanket and a cup of tea.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4
+   ],
+   "truth_defects": [
+    "wrong_shot"
+   ]
+  },
+  {
+   "id": "U-ADS-12.t3.film.shot_count",
+   "type": "t3",
+   "axis": "T3.3",
+   "kind": "programme",
+   "entity": "film",
+   "card": "programme",
+   "unit": "shot_count",
+   "text": "The film has 5 shots, as in the plan (programme: shot manifest count and the two shot counters).",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "film",
+   "plan_shots": 5
+  }
+ ]
+}

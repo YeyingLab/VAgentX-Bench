@@ -1,0 +1,250 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-ANI-14",
+ "units": [
+  {
+   "id": "U-ANI-14.s1.pearl.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Pearl",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Pearl (a girl of about twelve, a long blue braid and a white sailor cap and a striped blue dress) is visible in each planned shot: shot 1, shot 5, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-ANI-14.s1.the_harbour_master.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "The harbour master",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "The harbour master (an old man with a grey beard, a red coat and a brass bell) is visible in each planned shot: shot 2, shot 5.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2,
+    5
+   ]
+  },
+  {
+   "id": "U-ANI-14.s1.the_whale.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "The whale",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "The whale (a giant white cloud whale with small lanterns along its back) is visible in each planned shot: shot 3, shot 4, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "U-ANI-14.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 1; shot 2: 1; shot 3: 1; shot 4: 1; shot 5: 2; shot 6: 2; shot 7: 0. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 0
+   }
+  },
+  {
+   "id": "U-ANI-14.s1.harbour_dock.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Harbour dock",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 4, shot 5 the film shows this place: Harbour dock: a floating wooden dock town with lanterns and sky ships among clouds.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "U-ANI-14.s1.sky.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Sky",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 3, shot 6, shot 7 the film shows this place: Sky: a pink evening sky with drifting clouds.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "U-ANI-14.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the brass bell; the cloud whale with lanterns; the mooring rope; the wooden pier.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the brass bell",
+    "the cloud whale with lanterns",
+    "the mooring rope",
+    "the wooden pier"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-14.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Harbour dock: a floating wooden dock town with lanterns and sky ships among clouds",
+   "onstage": [
+    "Pearl"
+   ],
+   "action": "Pearl and her sparrow wait on the wooden dock among the clouds.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Harbour dock: a floating wooden dock town with lanterns and sky ships among clouds",
+   "onstage": [
+    "The harbour master"
+   ],
+   "action": "The harbour master rings a brass bell.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Sky: a pink evening sky with drifting clouds",
+   "onstage": [
+    "The whale"
+   ],
+   "action": "A giant white cloud whale glides in through the pink sky, small lanterns glowing on its back.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Harbour dock: a floating wooden dock town with lanterns and sky ships among clouds",
+   "onstage": [
+    "The whale"
+   ],
+   "action": "The whale docks softly beside the pier.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Harbour dock: a floating wooden dock town with lanterns and sky ships among clouds",
+   "onstage": [
+    "The harbour master",
+    "Pearl"
+   ],
+   "action": "A rope is thrown over it and Pearl climbs aboard.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Sky: a pink evening sky with drifting clouds",
+   "onstage": [
+    "Pearl",
+    "The whale"
+   ],
+   "action": "The whale rises slowly again, its lanterns glowing.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 7,
+   "setting": "Sky: a pink evening sky with drifting clouds",
+   "onstage": [],
+   "action": "The floating town shrinks below among the clouds.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

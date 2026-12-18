@@ -1,0 +1,274 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-DRA-13",
+ "units": [
+  {
+   "id": "U-DRA-13.s1.ayo.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Ayo",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Ayo (a man in his thirties, glasses and a navy blazer) is visible in each planned shot: shot 1, shot 4, shot 7.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "U-DRA-13.s1.kim.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Kim",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Kim (a woman in her thirties, short red hair, a green sweater) is visible in each planned shot: shot 1, shot 2, shot 5, shot 7, shot 8.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-DRA-13.s1.leo.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Leo",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Leo (a man in his twenties, a beard, a checked shirt) is visible in each planned shot: shot 1, shot 3, shot 5, shot 7.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "U-DRA-13.s1.maren.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Maren",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Maren (a woman in her forties, a long brown braid, a white blouse and a bandaged right arm) is visible in each planned shot: shot 6, shot 7, shot 8.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-DRA-13.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 3; shot 2: 1; shot 3: 1; shot 4: 1; shot 5: 2; shot 6: 1; shot 7: 4; shot 8: 2. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 3,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "6": 1,
+    "7": 4,
+    "8": 2
+   }
+  },
+  {
+   "id": "U-DRA-13.s1.office.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Office",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 3, shot 4, shot 5, shot 6, shot 7, shot 8 the film shows this place: Office: an open-plan office with desks, a window and a small kitchenette.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-DRA-13.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the empty desk with a mug and a cactus; a box of pastries; the clean mug; the computer.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the empty desk with a mug and a cactus",
+    "a box of pastries",
+    "the clean mug",
+    "the computer"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-13.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Office: an open-plan office with desks, a window and a small kitchenette",
+   "onstage": [
+    "Kim",
+    "Leo",
+    "Ayo"
+   ],
+   "action": "On Monday morning three colleagues look at the empty desk with a mug and a small cactus.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Office: an open-plan office with desks, a window and a small kitchenette",
+   "onstage": [
+    "Kim"
+   ],
+   "action": "Kim waters the cactus.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Office: an open-plan office with desks, a window and a small kitchenette",
+   "onstage": [
+    "Leo"
+   ],
+   "action": "Leo tidies a pile of papers on the empty desk.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Office: an open-plan office with desks, a window and a small kitchenette",
+   "onstage": [
+    "Ayo"
+   ],
+   "action": "Ayo checks his phone, worried.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Office: an open-plan office with desks, a window and a small kitchenette",
+   "onstage": [
+    "Kim",
+    "Leo"
+   ],
+   "action": "At lunch they carry Maren's mug to the kitchenette and wash it.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Office: an open-plan office with desks, a window and a small kitchenette",
+   "onstage": [
+    "Maren"
+   ],
+   "action": "In the afternoon Maren walks in with a bandaged arm and a box of pastries.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 7,
+   "setting": "Office: an open-plan office with desks, a window and a small kitchenette",
+   "onstage": [
+    "Kim",
+    "Leo",
+    "Ayo",
+    "Maren"
+   ],
+   "action": "Everyone smiles and gathers around her.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 8,
+   "setting": "Office: an open-plan office with desks, a window and a small kitchenette",
+   "onstage": [
+    "Maren",
+    "Kim"
+   ],
+   "action": "They put the clean mug back on her desk and she turns on her computer.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

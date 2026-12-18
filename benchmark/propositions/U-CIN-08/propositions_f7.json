@@ -1,0 +1,73 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-CIN-08",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-CIN-08.f7.waves_crash",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "waves_crash",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Black waves crash against the rocks and spray rises and falls back.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-CIN-08.f7.beam_sweeps",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "beam_sweeps",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The beam of the lighthouse sweeps around over the waves as the mechanism is cranked.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-CIN-08.f7.boat_tossed",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "boat_tossed",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The fishing boat pitches on the waves and then turns toward the light.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-CIN-08.f7.flare",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "flare",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The flare burns with a bright flame and smoke rises from it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-SOC-04",
+ "units": [
+  {
+   "id": "U-SOC-04.f2.the_gym.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the gym",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the gym (a gym with a rowing machine, a barbell with plates, a pull-up bar and a wall mirror).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_gym.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the gym",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the gym shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_barbell_with_plates.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the barbell with plates",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the barbell with plates (the barbell loaded with plates) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_barbell_with_plates.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the barbell with plates",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the barbell with plates stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_barbell_with_plates.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the barbell with plates",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the barbell with plates is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_wall_mirror.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wall mirror",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the wall mirror (the wall mirror Kai nods at) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_wall_mirror.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wall mirror",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the wall mirror stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_wall_mirror.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wall mirror",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the wall mirror is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_water_bottle.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the water bottle",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the water bottle (the water bottle Kai drinks from) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_water_bottle.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the water bottle",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the water bottle stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_water_bottle.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the water bottle",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the water bottle is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_towel.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the towel",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the towel (the towel for sweat) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_towel.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the towel",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the towel stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.the_towel.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the towel",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the towel is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.kai_s_hands.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Kai's hands",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Kai's hands (change): bare hands -> chalked hands.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "bare hands",
+    "chalked hands"
+   ]
+  },
+  {
+   "id": "U-SOC-04.f2.kai_s_forehead.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Kai's forehead",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Kai's forehead (change): dry before the sets -> wiped with the towel.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "dry before the sets",
+    "wiped with the towel"
+   ]
+  },
+  {
+   "id": "U-SOC-04.f2.the_gym.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the gym",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the gym the gym equipment stays in the same layout in every shot in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-04.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of Kai's forehead, Kai's hands continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-SOC-04.f2.the_gym.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the gym",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the gym the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+task_id: "C-CIN-03"
+max_shots: 1
+max_seconds: 50
+max_seconds_per_shot: 50
+single_continuous_take: true
+audio_required: true
+inputs: []
+generation_call_cap: "set by run config"
+budget: "set by run config"

@@ -1,0 +1,271 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-DRA-03",
+ "units": [
+  {
+   "id": "U-DRA-03.s1.grandpa.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Grandpa",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Grandpa (about seventy, white hair, a faded blue cotton jacket and a straw hat) is visible in each planned shot: shot 1, shot 3, shot 4, shot 5, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-DRA-03.s1.xiaoyu.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Xiaoyu",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Xiaoyu (a girl of about eight, two braids, red rain boots and yellow overalls) is visible in each planned shot: shot 1, shot 2, shot 3, shot 4, shot 5, shot 6, shot 7.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "U-DRA-03.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 2; shot 2: 1; shot 3: 2; shot 4: 2; shot 5: 2; shot 6: 2; shot 7: 1; shot 8: 0; shot 9: 0; shot 10: 0. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 2,
+    "2": 1,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 1,
+    "8": 0,
+    "9": 0,
+    "10": 0
+   }
+  },
+  {
+   "id": "U-DRA-03.s1.orchard.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Orchard",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 3, shot 4, shot 5, shot 7, shot 8 the film shows this place: Orchard: an orchard with apple trees and a wooden ladder.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-DRA-03.s1.farmhouse_kitchen.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Farmhouse kitchen",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 6, shot 9, shot 10 the film shows this place: Farmhouse kitchen: a farmhouse kitchen with a window, a sink and a table.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    6,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "U-DRA-03.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the wooden ladder; the wicker basket hanging on a branch; the bamboo crate; the broken branch; the kitchen window.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4",
+    "shown_5"
+   ],
+   "check_texts": [
+    "the wooden ladder",
+    "the wicker basket hanging on a branch",
+    "the bamboo crate",
+    "the broken branch",
+    "the kitchen window"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-03.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Orchard: an orchard with apple trees and a wooden ladder",
+   "onstage": [
+    "Grandpa",
+    "Xiaoyu"
+   ],
+   "action": "Grandpa steadies the wooden ladder; Xiaoyu begins to climb; bright sunlight.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Orchard: an orchard with apple trees and a wooden ladder",
+   "onstage": [
+    "Xiaoyu"
+   ],
+   "action": "Xiaoyu picks apples in the tree and drops them into the wicker basket hanging on a branch.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Orchard: an orchard with apple trees and a wooden ladder",
+   "onstage": [
+    "Grandpa",
+    "Xiaoyu"
+   ],
+   "action": "The basket is nearly full; an old branch snaps, the basket falls and apples roll across the ground.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Orchard: an orchard with apple trees and a wooden ladder",
+   "onstage": [
+    "Grandpa",
+    "Xiaoyu"
+   ],
+   "action": "Grandpa crouches, smiling, and they gather the apples into a bamboo crate.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Orchard: an orchard with apple trees and a wooden ladder",
+   "onstage": [
+    "Grandpa",
+    "Xiaoyu"
+   ],
+   "action": "The sky turns grey; they carry the crate and run toward the farmhouse.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Farmhouse kitchen: a farmhouse kitchen with a window, a sink and a table",
+   "onstage": [
+    "Grandpa",
+    "Xiaoyu"
+   ],
+   "action": "Grandpa tips the apples into a washing basin while Xiaoyu sits by the window watching raindrops hit the glass.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 7,
+   "setting": "Orchard: an orchard with apple trees and a wooden ladder",
+   "onstage": [
+    "Xiaoyu"
+   ],
+   "action": "The rain has stopped; Xiaoyu runs back among the trees.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 8,
+   "setting": "Orchard: an orchard with apple trees and a wooden ladder",
+   "onstage": [],
+   "action": "Close-up of the broken branch, water beads clinging to the break.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 9,
+   "setting": "Farmhouse kitchen: a farmhouse kitchen with a window, a sink and a table",
+   "onstage": [],
+   "action": "A plate of sliced apples sits on the table.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 10,
+   "setting": "Farmhouse kitchen: a farmhouse kitchen with a window, a sink and a table",
+   "onstage": [],
+   "action": "The old basket with the broken handle sits by the door.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

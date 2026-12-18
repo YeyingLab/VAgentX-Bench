@@ -1,0 +1,430 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-SOC-12",
+ "units": [
+  {
+   "id": "U-SOC-12.f2.the_bike_rack_outside_the_le.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the bike rack outside the lecture building",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the bike rack outside the lecture building (a bicycle rack outside the lecture building).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_bike_rack_outside_the_le.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the bike rack outside the lecture building",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the bike rack outside the lecture building shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_tree_lined_campus_path.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the tree-lined campus path",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the tree-lined campus path (a tree-lined campus path with falling leaves and students).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_tree_lined_campus_path.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the tree-lined campus path",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the tree-lined campus path shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_stone_bridge_over_the_po.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the stone bridge over the pond",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the stone bridge over the pond (a small stone bridge over a pond).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_stone_bridge_over_the_po.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the stone bridge over the pond",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the stone bridge over the pond shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_hill_toward_the_dormitor.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the hill toward the dormitories",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the hill toward the dormitories (a gentle hill with the dormitories ahead).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_hill_toward_the_dormitor.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the hill toward the dormitories",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the hill toward the dormitories shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_bike_rack_outside_the_le.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the bike rack outside the lecture building+the tree-lined campus path",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the bike rack outside the lecture building and the tree-lined campus path look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_bike_rack_outside_the_le.distinct_2",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the bike rack outside the lecture building+the stone bridge over the pond",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the bike rack outside the lecture building and the stone bridge over the pond look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_bike_rack_outside_the_le.distinct_3",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the bike rack outside the lecture building+the hill toward the dormitories",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the bike rack outside the lecture building and the hill toward the dormitories look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_tree_lined_campus_path_t.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the tree-lined campus path+the stone bridge over the pond",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the tree-lined campus path and the stone bridge over the pond look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_tree_lined_campus_path_t.distinct_2",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the tree-lined campus path+the hill toward the dormitories",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the tree-lined campus path and the hill toward the dormitories look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_stone_bridge_over_the_po.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the stone bridge over the pond+the hill toward the dormitories",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the stone bridge over the pond and the hill toward the dormitories look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the bike rack outside the lecture building -> the tree-lined campus path -> the stone bridge over the pond -> the hill toward the dormitories.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-SOC-12.f2.the_white_bicycle.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the white bicycle",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the white bicycle (Yuki's white bicycle) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_white_bicycle.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the white bicycle",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the white bicycle stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_white_bicycle.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the white bicycle",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the white bicycle is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_bicycle_lock.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bicycle lock",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the bicycle lock (the lock Yuki opens) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_bicycle_lock.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bicycle lock",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the bicycle lock stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_bicycle_lock.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bicycle lock",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the bicycle lock is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-12.f2.the_bicycle.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the bicycle",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the bicycle (change): locked in the rack -> ridden by Yuki.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "locked in the rack",
+    "ridden by Yuki"
+   ]
+  },
+  {
+   "id": "U-SOC-12.f2.the_sky.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the sky",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: daylight on the path -> orange sky at the end.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "daylight on the path",
+    "orange sky at the end"
+   ]
+  },
+  {
+   "id": "U-SOC-12.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the bicycle continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-SOC-12.f2.the_tree_lined_campus_path.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the tree-lined campus path",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the tree-lined campus path the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

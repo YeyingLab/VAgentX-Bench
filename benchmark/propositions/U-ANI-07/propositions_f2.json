@@ -1,0 +1,165 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ANI-07",
+ "units": [
+  {
+   "id": "U-ANI-07.f2.the_bamboo_grove.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the bamboo grove",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the bamboo grove (a quiet bamboo grove with a stack of green bamboo poles).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-07.f2.the_bamboo_grove.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the bamboo grove",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the bamboo grove shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-07.f2.the_wooden_sword.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wooden sword",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the wooden sword (Kaede's wooden training sword) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-07.f2.the_wooden_sword.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wooden sword",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the wooden sword stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-07.f2.the_wooden_sword.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wooden sword",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the wooden sword is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-07.f2.the_top_bamboo_pole.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the top bamboo pole",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the top bamboo pole (change): the pole standing intact -> the top of the pole slid off after the clean cut.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the pole standing intact",
+    "the top of the pole slid off after the clean cut"
+   ]
+  },
+  {
+   "id": "U-ANI-07.f2.the_grove.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the grove",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: bright noon light -> amber light after hours have passed -> sunset behind the bamboo at the end.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "bright noon light",
+    "amber light after hours have passed",
+    "sunset behind the bamboo at the end"
+   ]
+  },
+  {
+   "id": "U-ANI-07.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the top bamboo pole continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-07.f2.the_bamboo_grove.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the bamboo grove",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the bamboo grove the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

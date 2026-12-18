@@ -1,0 +1,345 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ECO-11",
+ "units": [
+  {
+   "id": "U-ECO-11.f2.the_butcher_block_counter.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the butcher-block counter",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the butcher-block counter (a kitchen with a butcher-block counter and a wooden board).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_butcher_block_counter.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the butcher-block counter",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the butcher-block counter shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_black_box.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the black box",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the black box (a flat black box with a magnetic lid) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_black_box.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the black box",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the black box stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_black_box.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the black box",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the black box is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_wooden_board.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wooden board",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the wooden board (the wooden chopping board) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_wooden_board.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wooden board",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the wooden board stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_wooden_board.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wooden board",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the wooden board is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_green_onions.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the green onions",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the green onions (a bunch of green onions) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_green_onions.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the green onions",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the green onions stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_green_onions.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the green onions",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the green onions is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_grey_foam_cut_outs.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the grey foam cut-outs",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the grey foam cut-outs (the foam holding the knives) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_grey_foam_cut_outs.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the grey foam cut-outs",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the grey foam cut-outs stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_grey_foam_cut_outs.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the grey foam cut-outs",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the grey foam cut-outs is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.the_box_lid.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the box lid",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the box lid (change): closed -> open showing three knives.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "closed",
+    "open showing three knives"
+   ]
+  },
+  {
+   "id": "U-ECO-11.f2.the_knives.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the knives",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the knives (change): in the foam cut-outs -> the chef's knife lifted -> all three laid side by side on the board.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "in the foam cut-outs",
+    "the chef's knife lifted",
+    "all three laid side by side on the board"
+   ]
+  },
+  {
+   "id": "U-ECO-11.f2.the_green_onions.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the green onions",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the green onions (irreversible): whole bunch -> chopped.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "irreversible",
+   "stages": [
+    "whole bunch",
+    "chopped"
+   ]
+  },
+  {
+   "id": "U-ECO-11.f2.the_three_knives.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the three knives",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the three knives wooden handles and plain steel blades in every shot in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-11.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the box lid, the green onions, the knives continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ECO-11.f2.the_butcher_block_counter.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the butcher-block counter",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the butcher-block counter the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+task_id,set,type,use_case,difficulty_tier,shot_form,n_shots,seconds,genre,visual_style,realism,n_units,max_recurrence_gap
+C-ADS-01,C,T1,ADS,easy,multi,5,30,commercial,cinematic film look,realistic,27,1
+C-ADS-02,C,T2,ADS,easy,multi,5,30,commercial,cinematic film look,realistic,14,2
+C-ADS-03,C,T1,ADS,medium,LT-15,1,12,commercial,abstract / surreal,realistic,14,0
+C-ADS-04,C,T1,ADS,easy,multi,5,30,commercial,photorealistic live-action,realistic,28,2
+C-ANI-01,C,T2,ANI,easy,multi,6,36,fantasy,anime,realistic,36,2
+C-ANI-02,C,T1,ANI,hard,LT-15,1,12,social life,anime,realistic,22,0
+C-ARC-01,C,T2,ARC,hard,multi,6,36,documentary-style,photorealistic live-action,realistic,24,5
+C-ARC-03,C,T1,ARC,medium,LT-15,1,12,documentary-style,photorealistic live-action,realistic,16,0
+C-ARC-04,C,T1,ARC,hard,LT-chain,1,40,documentary-style,photorealistic live-action,realistic,16,0
+C-ARC-05,C,T1,ARC,hard,LT-chain,1,40,documentary-style,photorealistic live-action,realistic,15,0
+C-CIN-01,C,T1,CIN,medium,LT-15,1,12,adventure / survival,cinematic film look,realistic,19,0
+C-CIN-02,C,T1,CIN,medium,LT-15,1,12,suspense / crime,cinematic film look,realistic,20,0
+C-CIN-03,C,T1,CIN,hard,LT-chain,1,40,romance,cinematic film look,realistic,26,0
+C-CIN-04,C,T1,CIN,hard,LT-chain,1,40,adventure / survival,cinematic film look,realistic,21,0
+C-CRE-01,C,T1,CRE,medium,LT-15,1,12,fantasy,abstract / surreal,realistic,16,0
+C-CRE-03,C,T1,CRE,hard,LT-chain,1,40,fantasy,photorealistic live-action,realistic,20,0
+C-CRE-04,C,T1,CRE,medium,LT-15,1,12,fantasy,photorealistic live-action,realistic,17,0
+C-CUL-01,C,T1,CUL,medium,LT-15,1,12,historical,cinematic film look,realistic,20,0
+C-DIG-01,C,T1,DIG,medium,LT-15,1,12,documentary-style,photorealistic live-action,realistic,14,0
+C-DIG-04,C,T1,DIG,medium,LT-15,1,12,social life,photorealistic live-action,realistic,16,0
+C-DIG-05,C,T1,DIG,medium,LT-15,1,12,social life,photorealistic live-action,realistic,17,0
+C-DIG-06,C,T1,DIG,medium,LT-15,1,12,educational,photorealistic live-action,realistic,14,0
+C-DIG-07,C,T1,DIG,medium,LT-15,1,12,documentary-style,photorealistic live-action,realistic,14,0
+C-DIG-09,C,T1,DIG,medium,LT-15,1,12,educational,photorealistic live-action,realistic,14,0
+C-DIG-10,C,T1,DIG,medium,LT-15,1,12,commercial,photorealistic live-action,realistic,17,0
+C-DRA-01,C,T1,DRA,hard,multi,6,36,social life,cinematic film look,realistic,41,5
+C-DRA-02,C,T1,DRA,medium,LT-15,1,12,social life,cinematic film look,realistic,16,0
+C-DRA-03,C,T2,DRA,medium,multi,6,36,suspense / crime,cinematic film look,realistic,44,3
+C-ECO-03,C,T1,ECO,medium,multi,6,36,commercial,photorealistic live-action,realistic,33,4
+C-ECO-04,C,T2,ECO,easy,multi,5,30,commercial,photorealistic live-action,realistic,13,2
+C-ECO-05,C,T1,ECO,medium,multi,5,30,commercial,photorealistic live-action,realistic,26,3
+C-ECO-06,C,T1,ECO,medium,LT-15,1,12,commercial,photorealistic live-action,realistic,19,0
+C-EDU-01,C,T1,EDU,medium,multi,5,30,educational,3D animation,realistic,24,3
+C-EDU-02,C,T2,EDU,easy,multi,5,30,educational,photorealistic live-action,realistic,28,1
+C-EDU-03,C,T1,EDU,easy,multi,5,30,educational,3D animation,realistic,27,1
+C-EDU-04,C,T1,EDU,medium,LT-15,1,12,educational,3D animation,realistic,19,0
+C-SOC-01,C,T1,SOC,medium,LT-15,1,12,social life,photorealistic live-action,realistic,16,0
+C-SOC-03,C,T1,SOC,medium,LT-15,1,12,social life,photorealistic live-action,realistic,15,0
+C-SOC-04,C,T1,SOC,hard,LT-chain,1,40,social life,photorealistic live-action,realistic,17,0
+C-SOC-05,C,T1,SOC,medium,LT-15,1,12,social life,photorealistic live-action,realistic,15,0
+C-UIM-01,C,T1,UIM,medium,LT-15,1,12,commercial,abstract / surreal,realistic,14,0
+C-UIM-03,C,T1,UIM,medium,LT-15,1,12,educational,abstract / surreal,realistic,15,0
+C-UIM-04,C,T1,UIM,easy,multi,4,24,documentary-style,abstract / surreal,realistic,21,1
+U-ADS-01,U,T1,ADS,easy,multi,5,30,commercial,photorealistic live-action,realistic,29,2
+U-ADS-02,U,T2,ADS,easy,multi,5,30,commercial,photorealistic live-action,realistic,15,2
+U-ADS-03,U,T1,ADS,easy,multi,5,30,commercial,photorealistic live-action,realistic,28,2
+U-ADS-04,U,T1,ADS,medium,multi,6,36,commercial,photorealistic live-action,realistic,35,2
+U-ADS-05,U,T1,ADS,medium,multi,5,30,commercial,photorealistic live-action,realistic,27,3
+U-ADS-06,U,T1,ADS,easy,multi,5,30,commercial,photorealistic live-action,realistic,32,2
+U-ADS-08,U,T1,ADS,easy,multi,6,36,commercial,photorealistic live-action,realistic,33,1
+U-ADS-09,U,T2,ADS,medium,multi,6,36,commercial,photorealistic live-action,realistic,15,3
+U-ADS-10,U,T1,ADS,medium,multi,5,30,commercial,photorealistic live-action,realistic,29,3
+U-ADS-11,U,T1,ADS,easy,multi,5,30,commercial,photorealistic live-action,realistic,32,2
+U-ADS-12,U,T1,ADS,medium,multi,5,30,commercial,photorealistic live-action,realistic,27,4
+U-ADS-13,U,T1,ADS,easy,multi,5,30,commercial,photorealistic live-action,realistic,25,2
+U-ADS-14,U,T1,ADS,easy,multi,5,30,commercial,photorealistic live-action,realistic,29,2
+U-ANI-02,U,T2,ANI,hard,multi,8,48,fantasy,anime,realistic,17,5
+U-ANI-03,U,T1,ANI,medium,multi,7,42,fantasy,anime,realistic,27,4
+U-ANI-04,U,T1,ANI,medium,multi,8,48,fantasy,anime,realistic,41,1
+U-ANI-05,U,T1,ANI,hard,multi,8,48,comedy,anime,realistic,41,2
+U-ANI-06,U,T1,ANI,medium,multi,7,42,fantasy,anime,realistic,35,4
+U-ANI-07,U,T1,ANI,easy,multi,6,36,adventure / survival,anime,realistic,29,1
+U-ANI-08,U,T2,ANI,medium,multi,8,48,science fiction,neon / stylized,realistic,18,4
+U-ANI-09,U,T1,ANI,medium,multi,7,42,science fiction,anime,realistic,32,3
+U-ANI-10,U,T1,ANI,hard,multi,7,42,fantasy,anime,realistic,37,5
+U-ANI-11,U,T1,ANI,medium,multi,8,48,folktale / fairy tale,anime,realistic,31,4
+U-ANI-12,U,T1,ANI,hard,multi,9,54,adventure / survival,anime,realistic,47,7
+U-ANI-13,U,T1,ANI,medium,multi,7,42,science fiction,anime,realistic,35,4
+U-ANI-14,U,T1,ANI,medium,multi,7,42,fantasy,anime,realistic,38,4
+U-ANI-15,U,T1,ANI,medium,multi,7,42,fantasy,anime,realistic,34,3
+U-CIN-01,U,T2,CIN,hard,multi,8,48,suspense / crime,black-and-white noir,realistic,17,6
+U-CIN-02,U,T1,CIN,medium,multi,8,48,science fiction,cinematic film look,realistic,43,4
+U-CIN-04,U,T1,CIN,medium,multi,6,36,romance,cinematic film look,realistic,35,4
+U-CIN-05,U,T2,CIN,medium,multi,7,42,adventure / survival,cinematic film look,realistic,16,3
+U-CIN-06,U,T1,CIN,medium,multi,7,42,adventure / survival,cinematic film look,realistic,40,4
+U-CIN-07,U,T1,CIN,hard,multi,8,48,suspense / crime,cinematic film look,realistic,46,4
+U-CIN-08,U,T1,CIN,hard,multi,7,42,adventure / survival,cinematic film look,realistic,39,6
+U-CRE-01,U,T2,CRE,medium,multi,6,36,fantasy,abstract / surreal,realistic,14,4
+U-CRE-02,U,T1,CRE,medium,multi,5,30,fantasy,abstract / surreal,realistic,28,3
+U-CRE-03,U,T1,CRE,medium,multi,5,30,fantasy,abstract / surreal,realistic,31,3
+U-CUL-01,U,T1,CUL,medium,multi,6,36,historical,cinematic film look,realistic,32,3
+U-CUL-02,U,T1,CUL,medium,multi,6,36,folktale / fairy tale,cinematic film look,realistic,36,4
+U-CUL-03,U,T2,CUL,hard,multi,7,42,social life,photorealistic live-action,realistic,18,4
+U-CUL-04,U,T1,CUL,medium,multi,7,42,adventure / survival,cinematic film look,realistic,38,4
+U-CUL-06,U,T1,CUL,medium,multi,6,36,folktale / fairy tale,cinematic film look,realistic,38,4
+U-DRA-01,U,T2,DRA,hard,multi,10,60,social life,photorealistic live-action,realistic,20,4
+U-DRA-02,U,T1,DRA,hard,multi,10,60,social life,photorealistic live-action,realistic,49,5
+U-DRA-03,U,T1,DRA,hard,multi,10,60,social life,photorealistic live-action,realistic,45,5
+U-DRA-04,U,T1,DRA,hard,multi,10,60,social life,photorealistic live-action,realistic,44,5
+U-DRA-06,U,T2,DRA,hard,multi,8,48,social life,photorealistic live-action,realistic,17,6
+U-DRA-07,U,T1,DRA,medium,multi,6,36,romance,photorealistic live-action,realistic,34,4
+U-DRA-08,U,T1,DRA,medium,multi,8,48,social life,photorealistic live-action,realistic,44,4
+U-DRA-09,U,T1,DRA,medium,multi,8,48,suspense / crime,photorealistic live-action,realistic,36,3
+U-DRA-10,U,T1,DRA,medium,multi,8,48,social life,photorealistic live-action,realistic,40,3
+U-DRA-11,U,T1,DRA,medium,multi,7,42,comedy,photorealistic live-action,realistic,37,1
+U-DRA-12,U,T2,DRA,medium,multi,8,48,romance,photorealistic live-action,realistic,16,1
+U-DRA-13,U,T1,DRA,hard,multi,8,48,social life,photorealistic live-action,realistic,41,4
+U-DRA-14,U,T2,DRA,hard,multi,10,60,suspense / crime,photorealistic live-action,realistic,18,7
+U-DRA-15,U,T1,DRA,hard,multi,8,48,comedy,photorealistic live-action,realistic,42,5
+U-DRA-16,U,T1,DRA,medium,multi,7,42,social life,photorealistic live-action,realistic,34,4
+U-DRA-17,U,T1,DRA,hard,multi,8,48,suspense / crime,photorealistic live-action,realistic,37,5
+U-DRA-18,U,T1,DRA,medium,multi,8,48,social life,photorealistic live-action,realistic,41,1
+U-DRA-19,U,T1,DRA,medium,multi,7,42,romance,photorealistic live-action,realistic,36,3
+U-DRA-20,U,T1,DRA,medium,multi,8,48,social life,photorealistic live-action,realistic,36,3
+U-DRA-21,U,T1,DRA,medium,multi,8,48,social life,photorealistic live-action,realistic,40,3
+U-ECO-01,U,T2,ECO,easy,multi,5,30,commercial,photorealistic live-action,realistic,13,1
+U-ECO-02,U,T1,ECO,medium,multi,5,30,commercial,photorealistic live-action,realistic,29,3
+U-ECO-03,U,T1,ECO,easy,multi,5,30,commercial,photorealistic live-action,realistic,22,1
+U-ECO-04,U,T1,ECO,easy,multi,5,30,commercial,photorealistic live-action,realistic,28,2
+U-ECO-06,U,T2,ECO,easy,multi,5,30,commercial,photorealistic live-action,realistic,14,1
+U-ECO-07,U,T1,ECO,easy,multi,5,30,commercial,photorealistic live-action,realistic,29,2
+U-ECO-08,U,T1,ECO,easy,multi,5,30,commercial,photorealistic live-action,realistic,29,1
+U-ECO-09,U,T2,ECO,easy,multi,6,36,commercial,photorealistic live-action,realistic,15,2
+U-ECO-10,U,T1,ECO,easy,multi,5,30,commercial,photorealistic live-action,realistic,26,2
+U-ECO-11,U,T1,ECO,easy,multi,6,36,commercial,photorealistic live-action,realistic,31,2
+U-ECO-12,U,T1,ECO,easy,multi,5,30,commercial,photorealistic live-action,realistic,29,2
+U-EDU-01,U,T2,EDU,hard,multi,6,36,educational,3D animation,realistic,15,5
+U-EDU-03,U,T1,EDU,easy,multi,5,30,educational,3D animation,realistic,26,2
+U-EDU-04,U,T1,EDU,easy,multi,5,30,educational,3D animation,realistic,29,1
+U-SOC-01,U,T2,SOC,easy,multi,6,36,social life,photorealistic live-action,realistic,16,1
+U-SOC-02,U,T1,SOC,easy,multi,5,30,social life,photorealistic live-action,realistic,27,2
+U-SOC-03,U,T2,SOC,easy,multi,6,36,social life,photorealistic live-action,realistic,15,2
+U-SOC-04,U,T1,SOC,easy,multi,6,36,social life,photorealistic live-action,realistic,29,1
+U-SOC-05,U,T1,SOC,medium,multi,6,36,social life,photorealistic live-action,realistic,31,4
+U-SOC-06,U,T2,SOC,easy,multi,5,30,social life,photorealistic live-action,realistic,15,2
+U-SOC-07,U,T1,SOC,easy,multi,6,36,social life,photorealistic live-action,realistic,32,2
+U-SOC-08,U,T1,SOC,medium,multi,5,30,social life,photorealistic live-action,realistic,31,3
+U-SOC-09,U,T1,SOC,medium,multi,5,30,social life,photorealistic live-action,realistic,28,3
+U-SOC-10,U,T1,SOC,easy,multi,5,30,social life,photorealistic live-action,realistic,25,1
+U-SOC-11,U,T1,SOC,easy,multi,5,30,social life,photorealistic live-action,realistic,30,2
+U-SOC-12,U,T1,SOC,easy,multi,6,36,social life,photorealistic live-action,realistic,31,1
+U-SOC-14,U,T1,SOC,easy,multi,6,36,social life,photorealistic live-action,realistic,26,2
+U-SOC-15,U,T1,SOC,hard,multi,6,36,social life,photorealistic live-action,realistic,38,3
+U-SOC-16,U,T1,SOC,easy,multi,5,30,social life,photorealistic live-action,realistic,28,1
+U-SOC-17,U,T1,SOC,hard,multi,6,36,social life,photorealistic live-action,realistic,35,5

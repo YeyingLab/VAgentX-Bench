@@ -1,0 +1,592 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-ANI-05",
+ "units": [
+  {
+   "id": "U-ANI-05.f1.riko.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "stylized",
+   "entity": "Riko",
+   "card": "judge-id-stylized",
+   "unit": "presence",
+   "text": "Riko is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ANI-05.f1.riko.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Riko",
+   "card": "judge-id-stylized",
+   "unit": "identity_cross_shot",
+   "text": "Riko is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.riko.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Riko",
+   "card": "judge-id-stylized",
+   "unit": "identity_return",
+   "text": "Riko in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-05.f1.riko.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Riko",
+   "card": "judge-id-stylized",
+   "unit": "identity_cut",
+   "text": "Riko looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-05.f1.riko.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Riko",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_brief",
+   "text": "Riko matches the brief description (captain with orange pigtails) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.riko.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Riko",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_anchor",
+   "text": "Riko's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.riko.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "stylized",
+   "entity": "Riko",
+   "card": "judge-id-stylized",
+   "unit": "within_shot",
+   "text": "Riko keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.daichi.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "stylized",
+   "entity": "Daichi",
+   "card": "judge-id-stylized",
+   "unit": "presence",
+   "text": "Daichi is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ANI-05.f1.daichi.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Daichi",
+   "card": "judge-id-stylized",
+   "unit": "identity_cross_shot",
+   "text": "Daichi is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.daichi.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Daichi",
+   "card": "judge-id-stylized",
+   "unit": "identity_return",
+   "text": "Daichi in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-05.f1.daichi.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Daichi",
+   "card": "judge-id-stylized",
+   "unit": "identity_cut",
+   "text": "Daichi looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-05.f1.daichi.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Daichi",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_brief",
+   "text": "Daichi matches the brief description (tall with spiky blond hair) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.daichi.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Daichi",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_anchor",
+   "text": "Daichi's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.daichi.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "stylized",
+   "entity": "Daichi",
+   "card": "judge-id-stylized",
+   "unit": "within_shot",
+   "text": "Daichi keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.mina.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "stylized",
+   "entity": "Mina",
+   "card": "judge-id-stylized",
+   "unit": "presence",
+   "text": "Mina is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ANI-05.f1.mina.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Mina",
+   "card": "judge-id-stylized",
+   "unit": "identity_cross_shot",
+   "text": "Mina is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.mina.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Mina",
+   "card": "judge-id-stylized",
+   "unit": "identity_return",
+   "text": "Mina in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-05.f1.mina.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Mina",
+   "card": "judge-id-stylized",
+   "unit": "identity_cut",
+   "text": "Mina looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-05.f1.mina.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Mina",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_brief",
+   "text": "Mina matches the brief description (shy with green glasses) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.mina.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Mina",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_anchor",
+   "text": "Mina's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.mina.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "stylized",
+   "entity": "Mina",
+   "card": "judge-id-stylized",
+   "unit": "within_shot",
+   "text": "Mina keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.taro.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "stylized",
+   "entity": "Taro",
+   "card": "judge-id-stylized",
+   "unit": "presence",
+   "text": "Taro is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ANI-05.f1.taro.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Taro",
+   "card": "judge-id-stylized",
+   "unit": "identity_cross_shot",
+   "text": "Taro is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.taro.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Taro",
+   "card": "judge-id-stylized",
+   "unit": "identity_return",
+   "text": "Taro in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-05.f1.taro.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Taro",
+   "card": "judge-id-stylized",
+   "unit": "identity_cut",
+   "text": "Taro looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-05.f1.taro.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Taro",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_brief",
+   "text": "Taro matches the brief description (little with a blue headband) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.taro.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Taro",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_anchor",
+   "text": "Taro's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.taro.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "stylized",
+   "entity": "Taro",
+   "card": "judge-id-stylized",
+   "unit": "within_shot",
+   "text": "Taro keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.riko_daichi.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Riko+Daichi",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Riko (captain with orange pigtails) and Daichi (tall with spiky blond hair) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.riko_mina.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Riko+Mina",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Riko (captain with orange pigtails) and Mina (shy with green glasses) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.riko_taro.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Riko+Taro",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Riko (captain with orange pigtails) and Taro (little with a blue headband) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.daichi_mina.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Daichi+Mina",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Daichi (tall with spiky blond hair) and Mina (shy with green glasses) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.daichi_taro.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Daichi+Taro",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Daichi (tall with spiky blond hair) and Taro (little with a blue headband) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.mina_taro.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Mina+Taro",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Mina (shy with green glasses) and Taro (little with a blue headband) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.all.no_merge_no_swap",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "no_merge_no_swap",
+   "text": "No two of the main characters (Riko, Daichi, Mina, Taro) are merged into one look and none of them takes another's look after a cut.",
+   "checks": [
+    "no_merge",
+    "no_swap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-05.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 4 distinct main character(s) appear (Riko, Daichi, Mina, Taro).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

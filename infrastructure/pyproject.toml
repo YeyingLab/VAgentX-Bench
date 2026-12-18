@@ -1,0 +1,16 @@
+[project]
+name = "uvah-infra"
+version = "0.2.0"
+description = "VAgentX-Bench infrastructure: bus, LLM shim, brief loader, hygiene tools"
+requires-python = ">=3.10"
+dependencies = ["pillow", "jsonschema"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["uvah_cond", "uvah_shim", "uvah_bus", "uvah_bus.backends", "uvah_bus.tests", "uvah_brief", "uvah_hygiene"]

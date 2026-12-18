@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1 (C-set)",
+ "task": "C-CIN-04",
+ "batch": "CT1",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "C-CIN-04.f7.oranges_fall",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "oranges_fall",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The crate of oranges is knocked over and the oranges fall downward and roll along the ground.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "C-CIN-04.f7.guard_vault",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "guard_vault",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The guard vaults over the cart: his body rises over the cart and comes down on the far side.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

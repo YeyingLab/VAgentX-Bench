@@ -1,0 +1,257 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-CIN-06",
+ "units": [
+  {
+   "id": "U-CIN-06.s1.aino.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Aino",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Aino (a young explorer, a short blond cut, a yellow parka and a camera) is visible in each planned shot: shot 1, shot 3, shot 5, shot 7.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "U-CIN-06.s1.greta.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Greta",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Greta (an explorer in her thirties, a long dark braid, an orange parka and goggles) is visible in each planned shot: shot 1, shot 2, shot 5, shot 7.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "U-CIN-06.s1.mikkel.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Mikkel",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Mikkel (a strong explorer in his forties, a grey beard, a green parka and a sled harness) is visible in each planned shot: shot 1, shot 3, shot 5, shot 7.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "U-CIN-06.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 3; shot 2: 1; shot 3: 2; shot 4: 0; shot 5: 3; shot 6: 0; shot 7: 3. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 3,
+    "2": 1,
+    "3": 2,
+    "4": 0,
+    "5": 3,
+    "6": 0,
+    "7": 3
+   }
+  },
+  {
+   "id": "U-CIN-06.s1.frozen_plain.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Frozen plain",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 3, shot 4, shot 6, shot 7 the film shows this place: Frozen plain: an endless frozen arctic plain with ice ridges.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "U-CIN-06.s1.red_tent.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Red tent",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 5 the film shows this place: Red tent: the inside of a small red tent with a gas stove.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    5
+   ]
+  },
+  {
+   "id": "U-CIN-06.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the red tent; the sled; the gas stove; footprints in snow.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the red tent",
+    "the sled",
+    "the gas stove",
+    "footprints in snow"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CIN-06.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Frozen plain: an endless frozen arctic plain with ice ridges",
+   "onstage": [
+    "Greta",
+    "Mikkel",
+    "Aino"
+   ],
+   "action": "Three explorers trek across the frozen plain, pulling a sled with a red tent and supplies.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Frozen plain: an endless frozen arctic plain with ice ridges",
+   "onstage": [
+    "Greta"
+   ],
+   "action": "Greta leads with a compass.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Frozen plain: an endless frozen arctic plain with ice ridges",
+   "onstage": [
+    "Mikkel",
+    "Aino"
+   ],
+   "action": "Mikkel pulls the sled while Aino follows with a camera.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Frozen plain: an endless frozen arctic plain with ice ridges",
+   "onstage": [],
+   "action": "A snow wind rises and visibility drops to white.",
+   "perspective": "Wide shot, high angle"
+  },
+  {
+   "shot": 5,
+   "setting": "Red tent: the inside of a small red tent with a gas stove",
+   "onstage": [
+    "Greta",
+    "Mikkel",
+    "Aino"
+   ],
+   "action": "The three huddle inside the red tent as a small gas stove glows.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Frozen plain: an endless frozen arctic plain with ice ridges",
+   "onstage": [],
+   "action": "In the morning the storm has passed and the sun lights up an ice-blue landscape.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 7,
+   "setting": "Frozen plain: an endless frozen arctic plain with ice ridges",
+   "onstage": [
+    "Greta",
+    "Mikkel",
+    "Aino"
+   ],
+   "action": "They set out toward a distant ridge, their footprints trailing behind.",
+   "perspective": "Wide shot, low angle"
+  }
+ ]
+}

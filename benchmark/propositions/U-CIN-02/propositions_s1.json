@@ -1,0 +1,255 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-CIN-02",
+ "units": [
+  {
+   "id": "U-CIN-02.s1.imara.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Imara",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Imara (a scientist in her forties, short silver hair, a white lab coat and a headset) is visible in each planned shot: shot 1, shot 5, shot 7, shot 8.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-CIN-02.s1.jonas.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Jonas",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Jonas (a radio operator in his thirties, a grey jacket and a beard) is visible in each planned shot: shot 1, shot 4.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "U-CIN-02.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 2; shot 2: 0; shot 3: 0; shot 4: 1; shot 5: 1; shot 6: 0; shot 7: 1; shot 8: 1. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 2,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 1,
+    "6": 0,
+    "7": 1,
+    "8": 1
+   }
+  },
+  {
+   "id": "U-CIN-02.s1.research_camp.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Research camp",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 3 the film shows this place: Research camp: a small desert research camp with tents and antennas at dawn.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "U-CIN-02.s1.control_tent.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Control tent",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 4 the film shows this place: Control tent: a dim control tent with screens and cables.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4
+   ]
+  },
+  {
+   "id": "U-CIN-02.s1.dunes.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Dunes",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 5, shot 6, shot 7, shot 8 the film shows this place: Dunes: open desert dunes under the hovering ship.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-CIN-02.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the vast black ship with a blue ring of light; the control screens; the long shadow; the vertical slit of white light.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the vast black ship with a blue ring of light",
+    "the control screens",
+    "the long shadow",
+    "the vertical slit of white light"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CIN-02.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Research camp: a small desert research camp with tents and antennas at dawn",
+   "onstage": [
+    "Imara",
+    "Jonas"
+   ],
+   "action": "At dawn Imara and Jonas stand at the research camp as the ground begins to tremble.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Research camp: a small desert research camp with tents and antennas at dawn",
+   "onstage": [],
+   "action": "A vast black ship with a ring of pale blue light descends from the clouds.",
+   "perspective": "Wide shot, low angle"
+  },
+  {
+   "shot": 3,
+   "setting": "Research camp: a small desert research camp with tents and antennas at dawn",
+   "onstage": [],
+   "action": "The ship hangs silently above the dunes.",
+   "perspective": "Wide shot, low angle"
+  },
+  {
+   "shot": 4,
+   "setting": "Control tent: a dim control tent with screens and cables",
+   "onstage": [
+    "Jonas"
+   ],
+   "action": "In the control tent screens fill with static and then a clear pulsing pattern.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Dunes: open desert dunes under the hovering ship",
+   "onstage": [
+    "Imara"
+   ],
+   "action": "Imara walks alone toward the ship across the sand, her shadow stretching long.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Dunes: open desert dunes under the hovering ship",
+   "onstage": [],
+   "action": "The ring of light opens a vertical slit and soft white glow spills out.",
+   "perspective": "Medium shot, low angle"
+  },
+  {
+   "shot": 7,
+   "setting": "Dunes: open desert dunes under the hovering ship",
+   "onstage": [
+    "Imara"
+   ],
+   "action": "Imara stops at the edge of the light and raises one hand.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 8,
+   "setting": "Dunes: open desert dunes under the hovering ship",
+   "onstage": [
+    "Imara"
+   ],
+   "action": "Her silhouette stands against the white glow.",
+   "perspective": "Wide shot, eye level"
+  }
+ ]
+}

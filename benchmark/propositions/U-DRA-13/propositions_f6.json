@@ -1,0 +1,84 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f6-v0.1",
+ "task": "U-DRA-13",
+ "evaluated_batch12": false,
+ "meta": {
+  "axes": "F6.3 only (F6.1 / F6.2 content units wait for the Tier 2/3 decision)",
+  "stream_present_and_not_silent": "F4.0 audio_present (not repeated)",
+  "score_note": "Score_A only; no zero-point correction (a defect check has no chance level)"
+ },
+ "units": [
+  {
+   "id": "U-DRA-13.f6.level_audible",
+   "type": "f6",
+   "axis": "F6.3",
+   "kind": "program",
+   "entity": "level",
+   "card": "tool-audio-integrity",
+   "unit": "level_audible",
+   "text": "The soundtrack is audible: the median short-term loudness is at least -40 LUFS in at least two of the three time thirds of the film.",
+   "checks": [
+    "median_short_term_loudness"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "floor_lufs": -40,
+   "thirds_needed": 2
+  },
+  {
+   "id": "U-DRA-13.f6.no_dropout",
+   "type": "f6",
+   "axis": "F6.3",
+   "kind": "program",
+   "entity": "dropout",
+   "card": "F8:audio_dropout",
+   "unit": "no_dropout",
+   "text": "The soundtrack has no gap of digital silence of 0.2 s or more inside it (gaps at the very start or end are ignored).",
+   "checks": [
+    "no_digital_silence_gap"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "min_gap_s": 0.2,
+   "ignore_ends_s": 0.3
+  },
+  {
+   "id": "U-DRA-13.f6.duration_match",
+   "type": "f6",
+   "axis": "F6.3",
+   "kind": "program",
+   "entity": "length",
+   "card": "tool-audio-integrity",
+   "unit": "duration_match",
+   "text": "The audio and the video of the finished film have the same length (difference at most 0.5 s).",
+   "checks": [
+    "av_length_difference"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "tol_s": 0.5
+  },
+  {
+   "id": "U-DRA-13.f6.no_cut_defects",
+   "type": "f6",
+   "axis": "F6.3",
+   "kind": "program",
+   "entity": "cuts",
+   "card": "F8:audio_jump_at_cut+audio_pop",
+   "unit": "no_cut_defects",
+   "text": "At each cut of the film the sound has no level jump of more than 12 dB and no pop (a one-sample spike).",
+   "checks": [
+    "no_jump",
+    "no_pop"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts",
+   "jump_db": 12,
+   "window_s": 0.05,
+   "pop_tol_s": 0.1,
+   "min_parts_exception": "single_pair: a film with exactly one cut is judged on that cut (min 1); a film with no cut has this unit marked not applicable and left out of its denominator",
+   "cut_source": "generation-side shot map (SHOT_INDEX); films without per-shot files (one generation call): F8-detected hard cuts, flagged cuts_detected"
+  }
+ ]
+}

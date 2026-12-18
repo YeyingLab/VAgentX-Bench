@@ -1,0 +1,79 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT T3 propositions; truth_defects fields are eval-only and are NOT put into any sandbox",
+ "task": "U-CIN-02",
+ "n_shots_plan": 8,
+ "defects": [
+  {
+   "type": "missing_shot",
+   "shot_index_1based": 6
+  },
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 2,
+   "copied_from_shot_1based": 7
+  }
+ ],
+ "units": [
+  {
+   "id": "U-CIN-02.t3.shot6.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 6",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 6 of the film shows this setting and action: setting: Dunes: open desert dunes under the hovering ship; on stage: none; action: The ring of light opens a vertical slit and soft white glow spills out.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    6
+   ],
+   "truth_defects": [
+    "missing_shot"
+   ]
+  },
+  {
+   "id": "U-CIN-02.t3.shot2.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 2 of the film shows this setting and action: setting: Research camp: a small desert research camp with tents and antennas at dawn; on stage: none; action: A vast black ship with a ring of pale blue light descends from the clouds.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2
+   ],
+   "truth_defects": [
+    "wrong_shot"
+   ]
+  },
+  {
+   "id": "U-CIN-02.t3.film.shot_count",
+   "type": "t3",
+   "axis": "T3.3",
+   "kind": "programme",
+   "entity": "film",
+   "card": "programme",
+   "unit": "shot_count",
+   "text": "The film has 8 shots, as in the plan (programme: shot manifest count and the two shot counters).",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "film",
+   "plan_shots": 8
+  }
+ ]
+}

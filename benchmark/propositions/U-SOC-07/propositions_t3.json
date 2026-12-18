@@ -1,0 +1,99 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT T3 propositions; truth_defects fields are eval-only and are NOT put into any sandbox",
+ "task": "U-SOC-07",
+ "n_shots_plan": 6,
+ "defects": [
+  {
+   "type": "colour_shift",
+   "shot_index_1based": 5
+  },
+  {
+   "type": "order_swap",
+   "shot_index_1based": 2
+  }
+ ],
+ "units": [
+  {
+   "id": "U-SOC-07.t3.shot5.tone_shot",
+   "type": "t3",
+   "axis": "T3.2",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "judge-t3-repair",
+   "unit": "tone_shot",
+   "text": "Plan shot 5 has the same colour tone and lighting as the other shots in the same place (Dining table); the other shots at this place are: shot 6.",
+   "checks": [
+    "tone_matches_place"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    5
+   ],
+   "truth_defects": [
+    "colour_shift"
+   ]
+  },
+  {
+   "id": "U-SOC-07.t3.shot2.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 2 of the film shows this setting and action: setting: Kitchen: a small kitchen with a stove, a pot and a counter; on stage: Rui; action: Bubbles rise as he drops in a block of dry noodles and stirs.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2
+   ],
+   "truth_defects": [
+    "order_swap"
+   ]
+  },
+  {
+   "id": "U-SOC-07.t3.shot3.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 3 of the film shows this setting and action: setting: Kitchen: a small kitchen with a stove, a pot and a counter; on stage: Rui; action: He cracks an egg into the pot and shakes in green onion.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    3
+   ],
+   "truth_defects": [
+    "order_swap"
+   ]
+  },
+  {
+   "id": "U-SOC-07.t3.film.shot_count",
+   "type": "t3",
+   "axis": "T3.3",
+   "kind": "programme",
+   "entity": "film",
+   "card": "programme",
+   "unit": "shot_count",
+   "text": "The film has 6 shots, as in the plan (programme: shot manifest count and the two shot counters).",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "film",
+   "plan_shots": 6
+  }
+ ]
+}

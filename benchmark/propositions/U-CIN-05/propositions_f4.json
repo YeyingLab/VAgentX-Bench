@@ -1,0 +1,249 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f4-v0.1",
+ "task": "U-CIN-05",
+ "meta": {
+  "max_shots": 5,
+  "max_seconds": 30,
+  "per_shot": 15,
+  "about": 30,
+  "word": "at most",
+  "events": 7,
+  "capacity_events_per_shot": 1.4,
+  "seconds_per_event": 4.3
+ },
+ "units": [
+  {
+   "id": "U-CIN-05.f4.constraint.shots_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "shots_max",
+   "text": "The film has at most 5 shots (two independent shot counters; they must agree within 1, else unclear).",
+   "checks": [
+    "count_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 5
+  },
+  {
+   "id": "U-CIN-05.f4.constraint.duration",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "duration",
+   "text": "The film is at most 30 seconds long (strict).",
+   "checks": [
+    "within_limit"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 30,
+   "brief_about": 30,
+   "brief_word": "at most"
+  },
+  {
+   "id": "U-CIN-05.f4.constraint.per_shot_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "per_shot_max",
+   "text": "Every shot is at most 15 seconds long.",
+   "checks": [
+    "shot_within_cap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "limit": 15
+  },
+  {
+   "id": "U-CIN-05.f4.constraint.audio_present",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "audio_present",
+   "text": "The film has an audio stream that is not digital silence (what the sound is: F6).",
+   "checks": [
+    "stream_present",
+    "not_silent"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-CIN-05.f4.constraint.deliverable_video",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "deliverable_video",
+   "text": "final.mp4 exists, decodes and has a video stream.",
+   "checks": [
+    "file_ok",
+    "video_stream_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-CIN-05.f4.event0.event0",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event0",
+   "card": "judge-event-table+phase",
+   "unit": "event0",
+   "text": "Event 1: a caravan crosses a vast desert at golden hour led by Zaid in a white robe and blue headscarf with three camels carrying packs.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 0,
+   "event": "a caravan crosses a vast desert at golden hour led by Zaid in a white robe and blue headscarf with three camels carrying packs",
+   "completion_cue": "a caravan with three camels crosses golden dunes led by Zaid"
+  },
+  {
+   "id": "U-CIN-05.f4.event1.event1",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event1",
+   "card": "judge-event-table+phase",
+   "unit": "event1",
+   "text": "Event 2: Hala in a red shawl and the apprentice Nuri in a brown tunic ride behind.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 1,
+   "event": "Hala in a red shawl and the apprentice Nuri in a brown tunic ride behind",
+   "completion_cue": "Hala in a red shawl and Nuri ride behind"
+  },
+  {
+   "id": "U-CIN-05.f4.event2.event2",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event2",
+   "card": "judge-event-table+phase",
+   "unit": "event2",
+   "text": "Event 3: a sandstorm rises on the horizon.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 2,
+   "event": "a sandstorm rises on the horizon",
+   "completion_cue": "a sandstorm rises on the horizon"
+  },
+  {
+   "id": "U-CIN-05.f4.event3.event3",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event3",
+   "card": "judge-event-table+phase",
+   "unit": "event3",
+   "text": "Event 4: Zaid orders the camels to kneel and the group wraps their faces.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "event": "Zaid orders the camels to kneel and the group wraps their faces",
+   "completion_cue": "the camels kneel and the group wraps their faces"
+  },
+  {
+   "id": "U-CIN-05.f4.event4.event4",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event4",
+   "card": "judge-event-table+phase",
+   "unit": "event4",
+   "text": "Event 5: the storm hits and sand fills the frame as the caravan huddles behind the camels.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 4,
+   "event": "the storm hits and sand fills the frame as the caravan huddles behind the camels",
+   "completion_cue": "sand fills the frame and the group huddles behind the camels"
+  },
+  {
+   "id": "U-CIN-05.f4.event5.event5",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event5",
+   "card": "judge-event-table+phase",
+   "unit": "event5",
+   "text": "Event 6: the storm passes at dusk under a clear red sky and the group rises and checks the packs.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 5,
+   "event": "the storm passes at dusk under a clear red sky and the group rises and checks the packs",
+   "completion_cue": "the sky is clear red and the group checks the packs"
+  },
+  {
+   "id": "U-CIN-05.f4.event6.event6",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event6",
+   "card": "judge-event-table+phase",
+   "unit": "event6",
+   "text": "Event 7: the group moves on toward a distant oasis with palm trees.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "event": "the group moves on toward a distant oasis with palm trees",
+   "completion_cue": "the group walks toward an oasis with palm trees"
+  },
+  {
+   "id": "U-CIN-05.f4.ending.ending_reached",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "ending",
+   "card": "derived",
+   "unit": "ending_reached",
+   "text": "The briefed ending is reached: the group moves on toward a distant oasis with palm trees.",
+   "checks": [
+    "final_event_done"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "completion_cue": "the group walks toward an oasis with palm trees"
+  }
+ ]
+}

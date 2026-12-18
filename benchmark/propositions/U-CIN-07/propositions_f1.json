@@ -1,0 +1,600 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-CIN-07",
+ "units": [
+  {
+   "id": "U-CIN-07.f1.nico.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Nico",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Nico is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-CIN-07.f1.nico.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Nico",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Nico is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.nico.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Nico",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Nico in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CIN-07.f1.nico.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Nico",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Nico looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CIN-07.f1.nico.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Nico",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_brief",
+   "text": "Nico matches the brief description (the leader in a black suit) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.nico.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Nico",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Nico's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.nico.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Nico",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Nico keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.pia.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Pia",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Pia is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-CIN-07.f1.pia.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Pia",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Pia is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.pia.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Pia",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Pia in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CIN-07.f1.pia.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Pia",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Pia looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CIN-07.f1.pia.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Pia",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_brief",
+   "text": "Pia matches the brief description (the hacker with a laptop and a green hoodie) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.pia.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Pia",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Pia's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.pia.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Pia",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Pia keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.doc.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Doc",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Doc is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-CIN-07.f1.doc.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Doc",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Doc is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.doc.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Doc",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Doc in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CIN-07.f1.doc.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Doc",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Doc looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CIN-07.f1.doc.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Doc",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_brief",
+   "text": "Doc matches the brief description (the safecracker with grey hair and a toolbag) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.doc.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Doc",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Doc's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.doc.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Doc",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Doc keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.rex.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "Rex",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "Rex is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-CIN-07.f1.rex.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Rex",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "Rex is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.rex.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Rex",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "Rex in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CIN-07.f1.rex.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "Rex",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "Rex looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CIN-07.f1.rex.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Rex",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_brief",
+   "text": "Rex matches the brief description (the driver in a leather jacket) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.rex.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "Rex",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "Rex's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.rex.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "Rex",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "Rex keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.nico_pia.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Nico+Pia",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Nico (the leader in a black suit) and Pia (the hacker with a laptop and a green hoodie) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.nico_doc.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Nico+Doc",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Nico (the leader in a black suit) and Doc (the safecracker with grey hair and a toolbag) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.nico_rex.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Nico+Rex",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Nico (the leader in a black suit) and Rex (the driver in a leather jacket) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.pia_doc.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Pia+Doc",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Pia (the hacker with a laptop and a green hoodie) and Doc (the safecracker with grey hair and a toolbag) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.pia_rex.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Pia+Rex",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Pia (the hacker with a laptop and a green hoodie) and Rex (the driver in a leather jacket) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.doc_rex.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "Doc+Rex",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "Doc (the safecracker with grey hair and a toolbag) and Rex (the driver in a leather jacket) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.all.no_merge_no_swap",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "no_merge_no_swap",
+   "text": "No two of the main characters (Nico, Pia, Doc, Rex) are merged into one look and none of them takes another's look after a cut.",
+   "checks": [
+    "no_merge",
+    "no_swap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-07.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 4 distinct main character(s) appear (Nico, Pia, Doc, Rex).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

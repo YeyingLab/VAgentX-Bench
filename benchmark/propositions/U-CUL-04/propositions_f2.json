@@ -1,0 +1,370 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-CUL-04",
+ "units": [
+  {
+   "id": "U-CUL-04.f2.the_wide_river.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the wide river",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the wide river (a wide river course with a start line, a finish line and a bank with a crowd).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_wide_river.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the wide river",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the wide river shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_red_dragon_boat.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the red dragon boat",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the red dragon boat (the long painted red dragon boat) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_red_dragon_boat.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the red dragon boat",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the red dragon boat stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_red_dragon_boat.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the red dragon boat",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the red dragon boat is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_green_dragon_boat.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the green dragon boat",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the green dragon boat (the long painted green dragon boat) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_green_dragon_boat.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the green dragon boat",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the green dragon boat stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_green_dragon_boat.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the green dragon boat",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the green dragon boat is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_flag.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the flag",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the flag (the starter's flag) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_flag.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the flag",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the flag stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_flag.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the flag",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the flag is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_finish_line.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the finish line",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the finish line (the finish line) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_finish_line.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the finish line",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the finish line stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_finish_line.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the finish line",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the finish line is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_drums.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the drums",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the drums (the drums at the front of each boat) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_drums.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the drums",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the drums stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_drums.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the drums",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the drums is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.the_boat_positions.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the boat positions",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the boat positions (change): lined up side by side -> the red boat leading in the middle -> the green boat catching up -> the green boat ahead at the line by a nose.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "lined up side by side",
+    "the red boat leading in the middle",
+    "the green boat catching up",
+    "the green boat ahead at the line by a nose"
+   ]
+  },
+  {
+   "id": "U-CUL-04.f2.the_river.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the river",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: sunny festival daylight.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "sunny festival daylight"
+   ]
+  },
+  {
+   "id": "U-CUL-04.f2.the_two_boats.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the two boats",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the two boats the red boat stays red and the green boat stays green in every shot in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the boat positions continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CUL-04.f2.the_wide_river.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the wide river",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the wide river the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

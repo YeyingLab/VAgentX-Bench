@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-CUL-02",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-CUL-02.f7.tea_pour",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "tea_pour",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Tea pours downward from the pot into the cups.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-CUL-02.f7.mooncake_break",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "mooncake_break",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The mooncake breaks into two pieces in Yue's hands.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

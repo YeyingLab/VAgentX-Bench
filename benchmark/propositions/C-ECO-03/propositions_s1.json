@@ -1,0 +1,58 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT, mechanical parse of the PUBLIC structured brief shot plan (C-set); [] = continuous take / no plan",
+ "task": "C-ECO-03",
+ "units": [],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Table: a light wooden table with a window behind",
+   "onstage": [
+    "Lena"
+   ],
+   "action": "Lena places the small tea box on the table.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Table: a light wooden table with a window behind",
+   "onstage": [],
+   "action": "Close-up of the label on the box lid.",
+   "perspective": "Close-up shot, high angle"
+  },
+  {
+   "shot": 3,
+   "setting": "Table: a light wooden table with a window behind",
+   "onstage": [
+    "Lena"
+   ],
+   "action": "Lena opens the lid.",
+   "perspective": "Close-up shot, high angle"
+  },
+  {
+   "shot": 4,
+   "setting": "Table: a light wooden table with a window behind",
+   "onstage": [
+    "Lena"
+   ],
+   "action": "Lena removes the tissue paper.",
+   "perspective": "Close-up shot, high angle"
+  },
+  {
+   "shot": 5,
+   "setting": "Table: a light wooden table with a window behind",
+   "onstage": [
+    "Lena"
+   ],
+   "action": "Lena lifts out a round tin.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Table: a light wooden table with a window behind",
+   "onstage": [],
+   "action": "Close-up of the label on the tin.",
+   "perspective": "Close-up shot, eye level"
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ADS-11",
+ "units": [
+  {
+   "id": "U-ADS-11.f2.the_seaside_square_with_the_.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the seaside square with the ice-cream cart",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the seaside square with the ice-cream cart (a seaside square with a pastel ice-cream cart).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.the_seaside_square_with_the_.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the seaside square with the ice-cream cart",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the seaside square with the ice-cream cart shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.the_promenade.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the promenade",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the promenade (the promenade along the sea).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.the_promenade.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the promenade",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the promenade shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.the_bench_by_the_sea.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the bench by the sea",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the bench by the sea (a bench by the sea).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.the_bench_by_the_sea.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the bench by the sea",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the bench by the sea shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.the_seaside_square_with_the_.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the seaside square with the ice-cream cart+the promenade",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the seaside square with the ice-cream cart and the promenade look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.the_seaside_square_with_the_.distinct_2",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the seaside square with the ice-cream cart+the bench by the sea",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the seaside square with the ice-cream cart and the bench by the sea look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.the_promenade_the_bench_by_t.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the promenade+the bench by the sea",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the promenade and the bench by the sea look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the seaside square with the ice-cream cart -> the promenade -> the bench by the sea.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-ADS-11.f2.the_pastel_ice_cream_cart.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the pastel ice-cream cart",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the pastel ice-cream cart (the pastel ice-cream cart in the seaside square) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.the_pastel_ice_cream_cart.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the pastel ice-cream cart",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the pastel ice-cream cart stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.the_pastel_ice_cream_cart.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the pastel ice-cream cart",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the pastel ice-cream cart is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-11.f2.pia_s_pink_strawberry_scoop.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Pia's pink strawberry scoop",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Pia's pink strawberry scoop (change): a whole pink scoop in a waffle cone -> the scoop melting and dripping -> the pink scoop shared on the bench.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a whole pink scoop in a waffle cone",
+    "the scoop melting and dripping",
+    "the pink scoop shared on the bench"
+   ]
+  },
+  {
+   "id": "U-ADS-11.f2.jo_s_green_mint_scoop.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Jo's green mint scoop",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Jo's green mint scoop (irreversible): a whole green scoop in the cone -> the scoop dripping -> the scoop fallen off and gone.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "irreversible",
+   "stages": [
+    "a whole green scoop in the cone",
+    "the scoop dripping",
+    "the scoop fallen off and gone"
+   ]
+  },
+  {
+   "id": "U-ADS-11.f2.the_film.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the film",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: a hot summer day with bright sun.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a hot summer day with bright sun"
+   ]
+  },
+  {
+   "id": "U-ADS-11.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of Jo's green mint scoop, Pia's pink strawberry scoop continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ADS-11.f2.the_seaside_square_with_the_.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the seaside square with the ice-cream cart",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the seaside square with the ice-cream cart the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-11",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-11.f7.blossoms_fall",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "blossoms_fall",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Cherry blossoms fall downward onto the stone steps.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-11.f7.leaves_cover",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "leaves_cover",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Red and gold maple leaves fall and cover the steps.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-11.f7.snow_falls",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "snow_falls",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Snow falls and settles on the shrine in winter.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-11.f7.sweeping",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "sweeping",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Haru sweeps and the leaves or snow move along with the broom.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

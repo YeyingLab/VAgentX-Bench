@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-CRE-02",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-CRE-02.f7.clock_melts",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "clock_melts",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The clock face droops and melts like wax and golden liquid runs downward along the tower.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-CRE-02.f7.liquid_spreads",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "liquid_spreads",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The golden liquid spreads outward across the sand and forms a river that flows away from the tower toward the horizon.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-CRE-02.f7.boats_float",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "boats_float",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The hourglass boats float on the surface of the golden river and drift along with it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

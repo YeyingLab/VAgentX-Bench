@@ -1,0 +1,73 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-21",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-21.f7.match_lit",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "match_lit",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Ned strikes the match and a flame appears at its tip; the flame lights the candle.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-21.f7.candle_light",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "candle_light",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The candle in the middle of the table lights the faces and hands and casts shadows on the wall that move with the hands.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-DRA-21.f7.lights_back",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "lights_back",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The lights come back on and the room brightens at once.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-21.f7.candle_out",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "candle_out",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The candle flame goes out when they blow on it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

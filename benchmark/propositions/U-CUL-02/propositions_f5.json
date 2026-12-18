@@ -1,0 +1,194 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f5-v0.1",
+ "task": "U-CUL-02",
+ "evaluated_batch12": true,
+ "meta": {
+  "n_shots": 6,
+  "scale_shares": {
+   "wide": 2,
+   "medium": 4
+  },
+  "Z_scale": 0.6667,
+  "n_audit_pool": 5,
+  "frames_per_shot": 3,
+  "scale_map": {
+   "close-up": [
+    "ECU",
+    "CU",
+    "MCU"
+   ],
+   "medium": [
+    "MS",
+    "MLS"
+   ],
+   "wide": [
+    "LS",
+    "ELS"
+   ]
+  },
+  "score_order": "N = (A - Z)/(1 - Z) first, Score_A beside it"
+ },
+ "units": [
+  {
+   "id": "U-CUL-02.f5.shot1.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 1 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "Grandpa sets a round table with a plate of mooncakes and a pot of tea."
+  },
+  {
+   "id": "U-CUL-02.f5.shot2.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 2 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Mother lights two red lanterns."
+  },
+  {
+   "id": "U-CUL-02.f5.shot3.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 3 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "The full moon has just risen above the roof."
+  },
+  {
+   "id": "U-CUL-02.f5.shot3.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 3 is filmed from a low angle (camera below the subject's eye line, looking up).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "low",
+   "judge_sees_expected": false,
+   "plan_action": "The full moon has just risen above the roof."
+  },
+  {
+   "id": "U-CUL-02.f5.shot4.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 4 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Yue runs out to the courtyard and points to the sky."
+  },
+  {
+   "id": "U-CUL-02.f5.shot5.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 5 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Yue breaks a mooncake in two and gives half to her grandfather."
+  },
+  {
+   "id": "U-CUL-02.f5.shot6.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 6",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 6 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 6,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "The family looks up at the moon, which shines on their smiling faces."
+  }
+ ],
+ "audit_pool": [
+  {
+   "plan_shot": 1,
+   "expected": "eye",
+   "plan_action": "Grandpa sets a round table with a plate of mooncakes and a pot of tea."
+  },
+  {
+   "plan_shot": 2,
+   "expected": "eye",
+   "plan_action": "Mother lights two red lanterns."
+  },
+  {
+   "plan_shot": 4,
+   "expected": "eye",
+   "plan_action": "Yue runs out to the courtyard and points to the sky."
+  },
+  {
+   "plan_shot": 5,
+   "expected": "eye",
+   "plan_action": "Yue breaks a mooncake in two and gives half to her grandfather."
+  },
+  {
+   "plan_shot": 6,
+   "expected": "eye",
+   "plan_action": "The family looks up at the moon, which shines on their smiling faces."
+  }
+ ]
+}

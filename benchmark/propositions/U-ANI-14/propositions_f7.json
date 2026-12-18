@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-14",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-14.f7.whale_glides",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "whale_glides",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The cloud whale glides in through the sky and slows down as it docks beside the pier.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-14.f7.rope_thrown",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "rope_thrown",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The rope is thrown over the whale and falls into place, it does not float.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-14.f7.whale_rises",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "whale_rises",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The whale rises slowly again with Pearl aboard and the town shrinks below.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

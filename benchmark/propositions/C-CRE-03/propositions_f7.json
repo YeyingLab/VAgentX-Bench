@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1 (C-set)",
+ "task": "C-CRE-03",
+ "batch": "CT1",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "C-CRE-03.f7.marble_rolls",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "marble_rolls",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The marble rolls down the ramp, moving downhill and gathering speed.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "C-CRE-03.f7.dominoes_fall",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "dominoes_fall",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The dominoes tip over in sequence, each knocking the next one down.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "C-CRE-03.f7.lever_launch",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "lever_launch",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The tipped lever launches the small ball up and into the cup.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

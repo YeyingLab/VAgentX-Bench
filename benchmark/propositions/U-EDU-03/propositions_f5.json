@@ -1,0 +1,184 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f5-v0.1",
+ "task": "U-EDU-03",
+ "evaluated_batch12": false,
+ "meta": {
+  "n_shots": 5,
+  "scale_shares": {
+   "wide": 4,
+   "medium": 1
+  },
+  "Z_scale": 0.8,
+  "n_audit_pool": 3,
+  "frames_per_shot": 3,
+  "scale_map": {
+   "close-up": [
+    "ECU",
+    "CU",
+    "MCU"
+   ],
+   "medium": [
+    "MS",
+    "MLS"
+   ],
+   "wide": [
+    "LS",
+    "ELS"
+   ]
+  },
+  "score_order": "N = (A - Z)/(1 - Z) first, Score_A beside it"
+ },
+ "units": [
+  {
+   "id": "U-EDU-03.f5.shot1.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 1 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "At dawn the snow-capped volcano stands calm under a blue sky with a wisp of white steam."
+  },
+  {
+   "id": "U-EDU-03.f5.shot2.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 2 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "The ground trembles and boulders roll down the slope."
+  },
+  {
+   "id": "U-EDU-03.f5.shot3.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 3 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "A dark column of ash and gas shoots from the crater into the sky."
+  },
+  {
+   "id": "U-EDU-03.f5.shot3.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 3 is filmed from a low angle (camera below the subject's eye line, looking up).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "low",
+   "judge_sees_expected": false,
+   "plan_action": "A dark column of ash and gas shoots from the crater into the sky."
+  },
+  {
+   "id": "U-EDU-03.f5.shot4.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 4 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "Glowing red lava overflows the crater and runs down the slope in orange rivers."
+  },
+  {
+   "id": "U-EDU-03.f5.shot4.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 4 is filmed from a high angle (camera above the subject's eye line, looking down).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "high",
+   "judge_sees_expected": false,
+   "plan_action": "Glowing red lava overflows the crater and runs down the slope in orange rivers."
+  },
+  {
+   "id": "U-EDU-03.f5.shot5.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 5 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "The lava cools into black rock and grey ash falls; the volcano is quiet again."
+  }
+ ],
+ "audit_pool": [
+  {
+   "plan_shot": 1,
+   "expected": "eye",
+   "plan_action": "At dawn the snow-capped volcano stands calm under a blue sky with a wisp of white steam."
+  },
+  {
+   "plan_shot": 2,
+   "expected": "eye",
+   "plan_action": "The ground trembles and boulders roll down the slope."
+  },
+  {
+   "plan_shot": 5,
+   "expected": "eye",
+   "plan_action": "The lava cools into black rock and grey ash falls; the volcano is quiet again."
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+task_id: "U-ANI-12"
+max_shots: 9
+max_seconds: 64
+max_seconds_per_shot: 15
+audio_required: true
+generation_call_cap: "set by run config"
+budget: "set by run config"

@@ -1,0 +1,345 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ANI-10",
+ "units": [
+  {
+   "id": "U-ANI-10.f2.the_mochi_shop.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the mochi shop",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the mochi shop (a small mochi shop with a counter and jars, at night).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_mochi_shop.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the mochi shop",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the mochi shop shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_tray_of_mochi.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tray of mochi",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the tray of mochi (a tray of mochi) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_tray_of_mochi.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tray of mochi",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the tray of mochi stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_tray_of_mochi.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tray of mochi",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the tray of mochi is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_tiny_mallet.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tiny mallet",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the tiny mallet (the tiny mallet for pounding rice) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_tiny_mallet.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tiny mallet",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the tiny mallet stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_tiny_mallet.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tiny mallet",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the tiny mallet is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_jars.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the jars",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the jars (the jars the spirits hide behind) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_jars.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the jars",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the jars stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_jars.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the jars",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the jars is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_sticky_rice.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the sticky rice",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the sticky rice (the sticky rice Momo gets stuck in) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_sticky_rice.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the sticky rice",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the sticky rice stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_sticky_rice.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the sticky rice",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the sticky rice is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.the_counter.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the counter",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the counter (change): clean when Aoi leaves -> covered in flour clouds while the spirits work -> tidied before dawn with a fresh tray of mochi.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "clean when Aoi leaves",
+    "covered in flour clouds while the spirits work",
+    "tidied before dawn with a fresh tray of mochi"
+   ]
+  },
+  {
+   "id": "U-ANI-10.f2.the_tray_of_mochi.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the tray of mochi",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the tray of mochi (change): no tray -> a fresh tray of mochi on the counter.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "no tray",
+    "a fresh tray of mochi on the counter"
+   ]
+  },
+  {
+   "id": "U-ANI-10.f2.the_shop.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the shop",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: late-night -> before dawn.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "late-night",
+    "before dawn"
+   ]
+  },
+  {
+   "id": "U-ANI-10.f2.the_mochi_shop.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the mochi shop",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the mochi shop the counter and the jars stay in the same place in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-10.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the counter, the tray of mochi continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-10.f2.the_mochi_shop.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the mochi shop",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the mochi shop the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

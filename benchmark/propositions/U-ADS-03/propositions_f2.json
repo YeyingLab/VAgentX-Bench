@@ -1,0 +1,297 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ADS-03",
+ "units": [
+  {
+   "id": "U-ADS-03.f2.the_sunlit_kitchen.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the sunlit kitchen",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the sunlit kitchen (a sunlit kitchen with a wooden table).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.the_sunlit_kitchen.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the sunlit kitchen",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the sunlit kitchen shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.the_wooden_kitchen_table.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wooden kitchen table",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the wooden kitchen table (the wooden kitchen table) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.the_wooden_kitchen_table.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wooden kitchen table",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the wooden kitchen table stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.the_wooden_kitchen_table.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wooden kitchen table",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the wooden kitchen table is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.the_glass_pot.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the glass pot",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the glass pot (the glass pot Lars pours into) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.the_glass_pot.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the glass pot",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the glass pot stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.the_glass_pot.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the glass pot",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the glass pot is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.the_coffee_grinder.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the coffee grinder",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the coffee grinder (the grinder for the beans) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.the_coffee_grinder.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the coffee grinder",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the coffee grinder stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.the_coffee_grinder.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the coffee grinder",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the coffee grinder is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.the_two_white_mugs.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the two white mugs",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the two white mugs (change): empty or being filled -> steaming full mugs -> half empty at the end.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "empty or being filled",
+    "steaming full mugs",
+    "half empty at the end"
+   ]
+  },
+  {
+   "id": "U-ADS-03.f2.the_sunlight_on_the_table.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the sunlight on the table",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the sunlight on the table (change): sunlight in one position -> sunlight moved across the table.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "sunlight in one position",
+    "sunlight moved across the table"
+   ]
+  },
+  {
+   "id": "U-ADS-03.f2.the_kitchen.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the kitchen",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: sunlit Sunday morning light.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "sunlit Sunday morning light"
+   ]
+  },
+  {
+   "id": "U-ADS-03.f2.the_kitchen.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the kitchen",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the kitchen the table and the window stay in the same place in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-03.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the sunlight on the table, the two white mugs continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ADS-03.f2.the_sunlit_kitchen.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the sunlit kitchen",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the sunlit kitchen the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

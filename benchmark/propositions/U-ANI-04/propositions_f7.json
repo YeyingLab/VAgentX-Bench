@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-04",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-04.f7.dragon_flap",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "dragon_flap",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Ember's healed wings flap and lift it and Lian into the air, then carry them forward over the terraces.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-ANI-04.f7.dragon_lands",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "dragon_lands",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Ember descends and lands gently on the peak and does not pass through the ground.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

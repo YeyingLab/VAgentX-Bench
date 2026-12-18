@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-15",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-15.f7.pages_birds",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "pages_birds",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The glowing words rise from the open book's pages and turn into paper birds that fly away from the book.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-15.f7.birds_fly",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "birds_fly",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The paper birds fly through the air around the library without falling or passing through shelves.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

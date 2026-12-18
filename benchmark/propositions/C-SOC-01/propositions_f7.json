@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1 (C-set)",
+ "task": "C-SOC-01",
+ "batch": "CT1",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "C-SOC-01.f7.steam_rises",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "steam_rises",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Steam rises upward from the wok at the food stall.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "C-SOC-01.f7.skewers_flip",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "skewers_flip",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The vendor flips skewers over the grill.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

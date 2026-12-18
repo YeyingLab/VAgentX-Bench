@@ -1,0 +1,204 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f5-v0.1",
+ "task": "U-ANI-15",
+ "evaluated_batch12": true,
+ "meta": {
+  "n_shots": 7,
+  "scale_shares": {
+   "wide": 1,
+   "medium": 6
+  },
+  "Z_scale": 0.8571,
+  "n_audit_pool": 7,
+  "frames_per_shot": 3,
+  "scale_map": {
+   "close-up": [
+    "ECU",
+    "CU",
+    "MCU"
+   ],
+   "medium": [
+    "MS",
+    "MLS"
+   ],
+   "wide": [
+    "LS",
+    "ELS"
+   ]
+  },
+  "score_order": "N = (A - Z)/(1 - Z) first, Score_A beside it"
+ },
+ "units": [
+  {
+   "id": "U-ANI-15.f5.shot1.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 1 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "Emi enters the hidden library and tiptoes between towering shelves."
+  },
+  {
+   "id": "U-ANI-15.f5.shot2.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 2 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "A book with a golden cover waves its pages like wings at her."
+  },
+  {
+   "id": "U-ANI-15.f5.shot3.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 3 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Sage the owl perches on a ladder."
+  },
+  {
+   "id": "U-ANI-15.f5.shot4.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 4 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Sage points to a shelf where a book with a red cover is shaking."
+  },
+  {
+   "id": "U-ANI-15.f5.shot5.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 5 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Emi opens the red book and a swirl of glowing words rises from its pages."
+  },
+  {
+   "id": "U-ANI-15.f5.shot6.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 6",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 6 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 6,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "The words turn into a flock of paper birds that fly around the library as Emi laughs."
+  },
+  {
+   "id": "U-ANI-15.f5.shot7.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 7",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 7 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 7,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "The books settle into whispers and Sage nods."
+  }
+ ],
+ "audit_pool": [
+  {
+   "plan_shot": 1,
+   "expected": "eye",
+   "plan_action": "Emi enters the hidden library and tiptoes between towering shelves."
+  },
+  {
+   "plan_shot": 2,
+   "expected": "eye",
+   "plan_action": "A book with a golden cover waves its pages like wings at her."
+  },
+  {
+   "plan_shot": 3,
+   "expected": "eye",
+   "plan_action": "Sage the owl perches on a ladder."
+  },
+  {
+   "plan_shot": 4,
+   "expected": "eye",
+   "plan_action": "Sage points to a shelf where a book with a red cover is shaking."
+  },
+  {
+   "plan_shot": 5,
+   "expected": "eye",
+   "plan_action": "Emi opens the red book and a swirl of glowing words rises from its pages."
+  },
+  {
+   "plan_shot": 6,
+   "expected": "eye",
+   "plan_action": "The words turn into a flock of paper birds that fly around the library as Emi laughs."
+  },
+  {
+   "plan_shot": 7,
+   "expected": "eye",
+   "plan_action": "The books settle into whispers and Sage nods."
+  }
+ ]
+}

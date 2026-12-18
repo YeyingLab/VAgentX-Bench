@@ -1,0 +1,59 @@
+# UVAH-CANARY-EVAL-0633456B230C8AEB
+schema: uvah.metric_card/0.1
+id: M5.loc_lar
+name: Location adherence proposition judge (LAR-style)
+family: F2
+subdim: F2.1 location adherence and revisit consistency
+version: 0.1.0
+kind: skill
+source:
+  benchmark: LAR (location adherence rate) from the group's NCT benchmark, judge version
+  paper: group ICLR submission (under review)
+  code: none
+  license: Apache-2.0
+  lineage: Rule 'a PASS needs explicit visual evidence' kept; the original prompt text was not available
+    in this window, so the prompt is rewritten (R-D).
+inputs:
+- frames
+- propositions
+- shot_boundaries
+needs: proposition
+truth: none
+applies_to:
+  types:
+  - loc
+  modes:
+  - hold
+  - change
+rubric:
+  skill_path: skills/judge-location/SKILL.md
+  sha256: 9e9d612d6bc18426b16f58d7573d9d885c830e7849865b90d5ffe7981a448d3c
+verdict_values:
+- holds
+- not_holds
+- unclear
+unit: one location proposition in one video; parts are shots or visits
+aggregation:
+  score: holds / (holds + not_holds)
+  score_floor: holds / n_units (unclear and missing units count as not passing)
+  unclear_policy: never_pass
+  extras:
+  - part_pass_rate
+output:
+  score: holds / (holds + not_holds) over propositions of this card; null when n_valid = 0
+  n_valid: number of propositions with verdict holds or not_holds
+  unclear: number of propositions with verdict unclear (also reported as unclear_rate); never counted
+    as pass
+  evidence: frame ids on every part and every finding
+  notes: per-part observed text; harness violations listed separately
+privilege: frames+propositions
+cost_per_item:
+  usd: null
+  sec: null
+  note: measured in smoke runs
+fidelity: R-D
+known_limits:
+- Close-ups with blurred background cannot be placed and become unclear
+- Revisit consistency is judged by eye, not by geometry (geometry cards belong to W6a)
+- Original LAR prompt not reproduced
+

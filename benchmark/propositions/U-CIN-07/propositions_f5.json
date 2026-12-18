@@ -1,0 +1,271 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f5-v0.1",
+ "task": "U-CIN-07",
+ "evaluated_batch12": false,
+ "meta": {
+  "n_shots": 8,
+  "scale_shares": {
+   "wide": 2,
+   "close-up": 3,
+   "medium": 3
+  },
+  "Z_scale": 0.375,
+  "n_audit_pool": 5,
+  "frames_per_shot": 3,
+  "scale_map": {
+   "close-up": [
+    "ECU",
+    "CU",
+    "MCU"
+   ],
+   "medium": [
+    "MS",
+    "MLS"
+   ],
+   "wide": [
+    "LS",
+    "ELS"
+   ]
+  },
+  "score_order": "N = (A - Z)/(1 - Z) first, Score_A beside it"
+ },
+ "units": [
+  {
+   "id": "U-CIN-07.f5.shot1.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 1 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "Four people meet in a dim warehouse."
+  },
+  {
+   "id": "U-CIN-07.f5.shot2.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 2 is framed as a close-up (head and shoulders or tighter, or a detail of an object).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "close-up",
+   "judge_sees_expected": false,
+   "plan_action": "Nico circles the target on a pinned blueprint with a red marker."
+  },
+  {
+   "id": "U-CIN-07.f5.shot3.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 3 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Pia types fast and a security camera feed on her screen freezes."
+  },
+  {
+   "id": "U-CIN-07.f5.shot4.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 4 is framed as a close-up (head and shoulders or tighter, or a detail of an object).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "close-up",
+   "judge_sees_expected": false,
+   "plan_action": "Doc tests a stethoscope against a safe door and nods."
+  },
+  {
+   "id": "U-CIN-07.f5.shot5.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 5 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Rex revs a black car engine in the parking garage."
+  },
+  {
+   "id": "U-CIN-07.f5.shot5.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 5 is filmed from a low angle (camera below the subject's eye line, looking up).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "low",
+   "judge_sees_expected": false,
+   "plan_action": "Rex revs a black car engine in the parking garage."
+  },
+  {
+   "id": "U-CIN-07.f5.shot6.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 6",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 6 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 6,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "They gather around the blueprint and Nico taps the red circle."
+  },
+  {
+   "id": "U-CIN-07.f5.shot6.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 6",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 6 is filmed from a high angle (camera above the subject's eye line, looking down).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 6,
+   "expected": "high",
+   "judge_sees_expected": false,
+   "plan_action": "They gather around the blueprint and Nico taps the red circle."
+  },
+  {
+   "id": "U-CIN-07.f5.shot7.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 7",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 7 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 7,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "The four stand shoulder to shoulder in the warehouse door, silhouetted by white light."
+  },
+  {
+   "id": "U-CIN-07.f5.shot7.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 7",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 7 is filmed from a low angle (camera below the subject's eye line, looking up).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 7,
+   "expected": "low",
+   "judge_sees_expected": false,
+   "plan_action": "The four stand shoulder to shoulder in the warehouse door, silhouetted by white light."
+  },
+  {
+   "id": "U-CIN-07.f5.shot8.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 8",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 8 is framed as a close-up (head and shoulders or tighter, or a detail of an object).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 8,
+   "expected": "close-up",
+   "judge_sees_expected": false,
+   "plan_action": "The red circle on the blueprint remains in the empty warehouse."
+  }
+ ],
+ "audit_pool": [
+  {
+   "plan_shot": 1,
+   "expected": "eye",
+   "plan_action": "Four people meet in a dim warehouse."
+  },
+  {
+   "plan_shot": 2,
+   "expected": "eye",
+   "plan_action": "Nico circles the target on a pinned blueprint with a red marker."
+  },
+  {
+   "plan_shot": 3,
+   "expected": "eye",
+   "plan_action": "Pia types fast and a security camera feed on her screen freezes."
+  },
+  {
+   "plan_shot": 4,
+   "expected": "eye",
+   "plan_action": "Doc tests a stethoscope against a safe door and nods."
+  },
+  {
+   "plan_shot": 8,
+   "expected": "eye",
+   "plan_action": "The red circle on the blueprint remains in the empty warehouse."
+  }
+ ]
+}

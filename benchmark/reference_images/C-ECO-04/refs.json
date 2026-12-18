@@ -1,0 +1,12 @@
+{
+ "status": "pending: generate once with the image backend from generation_prompt, then freeze and record SHA-256",
+ "refs": [
+  {
+   "id": "ref_1",
+   "file": "ref_1.png",
+   "role": "product reference",
+   "description": "a matte blue insulated thermos with a silver lid, front view",
+   "generation_prompt": "Studio product photo of a matte blue insulated steel thermos with a silver screw-on lid, plain white background, front view, no logo or text."
+  }
+ ]
+}

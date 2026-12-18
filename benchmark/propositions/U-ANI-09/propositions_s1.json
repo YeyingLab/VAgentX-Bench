@@ -1,0 +1,191 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-ANI-09",
+ "units": [
+  {
+   "id": "U-ANI-09.s1.sol.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Sol",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Sol (an astronaut chef, short curly hair, an orange jumpsuit and a white helmet pushed back) is visible in each planned shot: shot 1, shot 2, shot 3, shot 5, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-ANI-09.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 1; shot 2: 1; shot 3: 1; shot 4: 0; shot 5: 1; shot 6: 1; shot 7: 0. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 0,
+    "5": 1,
+    "6": 1,
+    "7": 0
+   }
+  },
+  {
+   "id": "U-ANI-09.s1.space_station_kitchen.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Space station kitchen",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 3, shot 4, shot 5, shot 6, shot 7 the film shows this place: Space station kitchen: a compact orbital kitchen with a round window showing the Earth, magnetic strips and floating items.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "U-ANI-09.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the floating bowl of green broth; the blue-domed robot; the round window with Earth; magnetic strips.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the floating bowl of green broth",
+    "the blue-domed robot",
+    "the round window with Earth",
+    "magnetic strips"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-09.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Space station kitchen: a compact orbital kitchen with a round window showing the Earth, magnetic strips and floating items",
+   "onstage": [
+    "Sol"
+   ],
+   "action": "Sol prepares dinner in zero gravity as Pip floats beside him with spice jars.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Space station kitchen: a compact orbital kitchen with a round window showing the Earth, magnetic strips and floating items",
+   "onstage": [
+    "Sol"
+   ],
+   "action": "Sol squeezes bright green broth into a floating bowl and a bubble escapes.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Space station kitchen: a compact orbital kitchen with a round window showing the Earth, magnetic strips and floating items",
+   "onstage": [
+    "Sol"
+   ],
+   "action": "He chases the bubble across the kitchen and pops it.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Space station kitchen: a compact orbital kitchen with a round window showing the Earth, magnetic strips and floating items",
+   "onstage": [],
+   "action": "Pip drops a pinch of red spice and the broth swirls into a spiral.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Space station kitchen: a compact orbital kitchen with a round window showing the Earth, magnetic strips and floating items",
+   "onstage": [
+    "Sol"
+   ],
+   "action": "They seal a lid on the bowl and attach it to the table with magnetic strips.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Space station kitchen: a compact orbital kitchen with a round window showing the Earth, magnetic strips and floating items",
+   "onstage": [
+    "Sol"
+   ],
+   "action": "Sol and Pip sit side by side and look out the round window at Earth.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 7,
+   "setting": "Space station kitchen: a compact orbital kitchen with a round window showing the Earth, magnetic strips and floating items",
+   "onstage": [],
+   "action": "Steam curls up inside the sealed bowl as the Earth turns in the window.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

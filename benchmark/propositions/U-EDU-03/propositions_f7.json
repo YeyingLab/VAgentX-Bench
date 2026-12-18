@@ -1,0 +1,89 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-EDU-03",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-EDU-03.f7.boulders_roll",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "boulders_roll",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "A few boulders roll down the slope under gravity and come to rest lower down.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-EDU-03.f7.ash_column",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "ash_column",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "A dark column of ash and gas shoots upward from the crater into the sky and spreads at the top.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-EDU-03.f7.lava_flows",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "lava_flows",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Glowing lava overflows the crater and runs down the slope in rivers, not uphill.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-EDU-03.f7.ash_falls",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "ash_falls",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Ash falls downward like grey snow after the eruption.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-EDU-03.f7.lava_cools",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "lava_cools",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The lava cools slowly from glowing orange into black rock.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

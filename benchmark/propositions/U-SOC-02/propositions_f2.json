@@ -1,0 +1,367 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-SOC-02",
+ "units": [
+  {
+   "id": "U-SOC-02.f2.the_window_table.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the window table",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the window table (a window table in a small cafe with rain on the glass and a street outside).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_window_table.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the window table",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the window table shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_laptop.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the laptop",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the laptop (Jonas's laptop) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_laptop.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the laptop",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the laptop stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_laptop.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the laptop",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the laptop is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_mug_of_tea.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the mug of tea",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the mug of tea (Jonas's mug of tea) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_mug_of_tea.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the mug of tea",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the mug of tea stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_mug_of_tea.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the mug of tea",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the mug of tea is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_candle.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the candle",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the candle (the candle on the next table) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_candle.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the candle",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the candle stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_candle.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the candle",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the candle is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_street_with_umbrellas.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the street with umbrellas",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the street with umbrellas (the street outside with hurrying umbrellas) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_street_with_umbrellas.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the street with umbrellas",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the street with umbrellas stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_street_with_umbrellas.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the street with umbrellas",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the street with umbrellas is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.the_mug_of_tea.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the mug of tea",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the mug of tea (change): full -> empty.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "full",
+    "empty"
+   ]
+  },
+  {
+   "id": "U-SOC-02.f2.the_candle.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the candle",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the candle (change): unlit -> lit by the waiter.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "unlit",
+    "lit by the waiter"
+   ]
+  },
+  {
+   "id": "U-SOC-02.f2.the_laptop.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the laptop",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the laptop (change): open while Jonas works -> closed.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "open while Jonas works",
+    "closed"
+   ]
+  },
+  {
+   "id": "U-SOC-02.f2.the_weather.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the weather",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: rain streaking the glass -> rain thinning -> a ray of sun through the clouds.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "rain streaking the glass",
+    "rain thinning",
+    "a ray of sun through the clouds"
+   ]
+  },
+  {
+   "id": "U-SOC-02.f2.the_cafe.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the cafe",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the cafe the window table and the street view stay in the same place in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-02.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the candle, the laptop, the mug of tea continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-SOC-02.f2.the_window_table.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the window table",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the window table the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

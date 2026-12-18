@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-06",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-06.f7.stars_swirl",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "stars_swirl",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The tiny stars swirl in the cup of tea and drift upward out of the cup.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-06.f7.stars_fly",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "stars_fly",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The stars fly out of the window and join the night sky.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

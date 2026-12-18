@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-CRE-03",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-CRE-03.f7.room_shrinks",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "room_shrinks",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The far wall and the ceiling move steadily inward and the armchair is pushed toward the corner, objects do not jump.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-CRE-03.f7.elan_bends",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "elan_bends",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Elan bends and folds his body under the lowering ceiling, with his head and back staying below it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

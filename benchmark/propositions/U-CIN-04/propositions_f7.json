@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-CIN-04",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-CIN-04.f7.rain_falls",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "rain_falls",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The rain falls downward and shows on the umbrella, the awning and the street, with splashes on the ground.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-CIN-04.f7.umbrella_opens",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "umbrella_opens",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Jules opens the umbrella and it keeps its shape over their heads, with rain running off it, not through it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

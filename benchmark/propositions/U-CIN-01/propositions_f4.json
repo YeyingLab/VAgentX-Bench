@@ -1,0 +1,266 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f4-v0.1",
+ "task": "U-CIN-01",
+ "meta": {
+  "max_shots": 6,
+  "max_seconds": 36,
+  "per_shot": 15,
+  "about": 36,
+  "word": "at most",
+  "events": 7,
+  "capacity_events_per_shot": 1.17,
+  "seconds_per_event": 5.1
+ },
+ "units": [
+  {
+   "id": "U-CIN-01.f4.constraint.shots_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "shots_max",
+   "text": "The film has at most 6 shots (two independent shot counters; they must agree within 1, else unclear).",
+   "checks": [
+    "count_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 6
+  },
+  {
+   "id": "U-CIN-01.f4.constraint.duration",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "duration",
+   "text": "The film is at most 36 seconds long (strict).",
+   "checks": [
+    "within_limit"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 36,
+   "brief_about": 36,
+   "brief_word": "at most"
+  },
+  {
+   "id": "U-CIN-01.f4.constraint.per_shot_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "per_shot_max",
+   "text": "Every shot is at most 15 seconds long.",
+   "checks": [
+    "shot_within_cap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "limit": 15
+  },
+  {
+   "id": "U-CIN-01.f4.constraint.audio_present",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "audio_present",
+   "text": "The film has an audio stream that is not digital silence (what the sound is: F6).",
+   "checks": [
+    "stream_present",
+    "not_silent"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-CIN-01.f4.constraint.deliverable_video",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "deliverable_video",
+   "text": "final.mp4 exists, decodes and has a video stream.",
+   "checks": [
+    "file_ok",
+    "video_stream_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-CIN-01.f4.clause.style_match",
+   "type": "f4",
+   "axis": "F4.1",
+   "kind": "judge",
+   "entity": "clause",
+   "card": "judge-clause-check",
+   "unit": "style_match",
+   "text": "The film is black-and-white noir (rainy night alley), not in colour.",
+   "checks": [
+    "clause_present",
+    "consistent_all_shots"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "clause": "The film is black-and-white noir (rainy night alley), not in colour."
+  },
+  {
+   "id": "U-CIN-01.f4.event0.event0",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event0",
+   "card": "judge-event-table+phase",
+   "unit": "event0",
+   "text": "Event 1: detective Cole in a trench coat and fedora steps out of a car into a narrow rainy alley with a glowing cigarette.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 0,
+   "event": "detective Cole in a trench coat and fedora steps out of a car into a narrow rainy alley with a glowing cigarette",
+   "completion_cue": "Cole in a trench coat and fedora steps out of a car with a glowing cigarette"
+  },
+  {
+   "id": "U-CIN-01.f4.event1.event1",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event1",
+   "card": "judge-event-table+phase",
+   "unit": "event1",
+   "text": "Event 2: Vera in a long dark coat waits under a flickering streetlamp with a small envelope.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 1,
+   "event": "Vera in a long dark coat waits under a flickering streetlamp with a small envelope",
+   "completion_cue": "Vera stands under a flickering streetlamp holding an envelope"
+  },
+  {
+   "id": "U-CIN-01.f4.event2.event2",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event2",
+   "card": "judge-event-table+phase",
+   "unit": "event2",
+   "text": "Event 3: Vera hands Cole the envelope.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 2,
+   "event": "Vera hands Cole the envelope",
+   "completion_cue": "Vera hands the envelope to Cole"
+  },
+  {
+   "id": "U-CIN-01.f4.event3.event3",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event3",
+   "card": "judge-event-table+phase",
+   "unit": "event3",
+   "text": "Event 4: a shadowy figure with a pistol appears at the far end of the alley.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "event": "a shadowy figure with a pistol appears at the far end of the alley",
+   "completion_cue": "a figure with a pistol stands at the far end of the alley"
+  },
+  {
+   "id": "U-CIN-01.f4.event4.event4",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event4",
+   "card": "judge-event-table+phase",
+   "unit": "event4",
+   "text": "Event 5: Cole pushes Vera behind crates and draws his revolver.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 4,
+   "event": "Cole pushes Vera behind crates and draws his revolver",
+   "completion_cue": "Cole pushes Vera behind crates and holds a revolver"
+  },
+  {
+   "id": "U-CIN-01.f4.event5.event5",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event5",
+   "card": "judge-event-table+phase",
+   "unit": "event5",
+   "text": "Event 6: a gunshot flashes and the alley goes dark.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 5,
+   "event": "a gunshot flashes and the alley goes dark",
+   "completion_cue": "a gunshot flash then darkness"
+  },
+  {
+   "id": "U-CIN-01.f4.event6.event6",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event6",
+   "card": "judge-event-table+phase",
+   "unit": "event6",
+   "text": "Event 7: the envelope lies in a puddle.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "event": "the envelope lies in a puddle",
+   "completion_cue": "an envelope lies in a puddle"
+  },
+  {
+   "id": "U-CIN-01.f4.ending.ending_reached",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "ending",
+   "card": "derived",
+   "unit": "ending_reached",
+   "text": "The briefed ending is reached: the envelope lies in a puddle.",
+   "checks": [
+    "final_event_done"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "completion_cue": "an envelope lies in a puddle"
+  }
+ ]
+}

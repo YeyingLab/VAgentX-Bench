@@ -1,0 +1,335 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-DRA-10",
+ "units": [
+  {
+   "id": "U-DRA-10.f2.the_small_kitchen_child_year.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the small kitchen (child years)",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the small kitchen (child years) (Rosa's small kitchen where she teaches Lucia).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f2.the_small_kitchen_child_year.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the small kitchen (child years)",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the small kitchen (child years) shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f2.the_same_kitchen_years_later.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the same kitchen (years later)",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the same kitchen (years later) (the same small kitchen years later with the same drawer).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f2.the_same_kitchen_years_later.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the same kitchen (years later)",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the same kitchen (years later) shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f2.the_small_kitchen_child_year.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the small kitchen (child years)+the same kitchen (years later)",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the small kitchen (child years) and the same kitchen (years later) look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the small kitchen (child years) -> the same kitchen (years later).",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-DRA-10.f2.the_same_kitchen_years_later.place_return",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the same kitchen (years later)",
+   "card": "judge-loc-revisit",
+   "unit": "place_return",
+   "text": "After the small kitchen (child years), the film returns to the same kitchen (years later) and it looks like the same place as before.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-10.f2.the_kitchen_drawer.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the kitchen drawer",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the kitchen drawer (the kitchen drawer the recipe card is kept in) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f2.the_kitchen_drawer.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the kitchen drawer",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the kitchen drawer stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f2.the_kitchen_drawer.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the kitchen drawer",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the kitchen drawer is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f2.the_plate_of_dumplings.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the plate of dumplings",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the plate of dumplings (the plate of crescents) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f2.the_plate_of_dumplings.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the plate of dumplings",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the plate of dumplings stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f2.the_plate_of_dumplings.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the plate of dumplings",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the plate of dumplings is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-10.f2.the_handwritten_recipe_card.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the handwritten recipe card",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the handwritten recipe card (change): the flour-stained card on the counter -> the same worn card pulled from the same drawer years later.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the flour-stained card on the counter",
+    "the same worn card pulled from the same drawer years later"
+   ]
+  },
+  {
+   "id": "U-DRA-10.f2.lucia_s_dumpling.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Lucia's dumpling",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Lucia's dumpling (change): a wrapper overfilled with stuffing -> the dumpling burst in the boiling water.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a wrapper overfilled with stuffing",
+    "the dumpling burst in the boiling water"
+   ]
+  },
+  {
+   "id": "U-DRA-10.f2.the_wrapper_folding.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the wrapper folding",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the wrapper folding (change): a clumsy fold -> a neat crescent folded by Rosa -> a lopsided dumpling folded by the little girl -> a plate of neat crescents.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a clumsy fold",
+    "a neat crescent folded by Rosa",
+    "a lopsided dumpling folded by the little girl",
+    "a plate of neat crescents"
+   ]
+  },
+  {
+   "id": "U-DRA-10.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of Lucia's dumpling, the handwritten recipe card, the wrapper folding continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-10.f2.the_small_kitchen_child_year.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the small kitchen (child years)",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the small kitchen (child years) the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-10.f2.the_same_kitchen_years_later.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the same kitchen (years later)",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the same kitchen (years later) the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

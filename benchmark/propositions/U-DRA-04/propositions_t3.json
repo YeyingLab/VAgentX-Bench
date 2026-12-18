@@ -1,0 +1,79 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT T3 propositions; truth_defects fields are eval-only and are NOT put into any sandbox",
+ "task": "U-DRA-04",
+ "n_shots_plan": 10,
+ "defects": [
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 8,
+   "copied_from_shot_1based": 5
+  },
+  {
+   "type": "missing_shot",
+   "shot_index_1based": 3
+  }
+ ],
+ "units": [
+  {
+   "id": "U-DRA-04.t3.shot8.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 8",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 8 of the film shows this setting and action: setting: Platform: a snow-covered platform with a signal lamp and rails; on stage: none; action: The train pulls away; only the footprints remain, slowly covered by fresh snow.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    8
+   ],
+   "truth_defects": [
+    "wrong_shot"
+   ]
+  },
+  {
+   "id": "U-DRA-04.t3.shot3.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 3 of the film shows this setting and action: setting: Platform: a snow-covered platform with a signal lamp and rails; on stage: Old Sun; action: Old Sun switches on the signal lamp, leaving footprints in the deep snow.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    3
+   ],
+   "truth_defects": [
+    "missing_shot"
+   ]
+  },
+  {
+   "id": "U-DRA-04.t3.film.shot_count",
+   "type": "t3",
+   "axis": "T3.3",
+   "kind": "programme",
+   "entity": "film",
+   "card": "programme",
+   "unit": "shot_count",
+   "text": "The film has 10 shots, as in the plan (programme: shot manifest count and the two shot counters).",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "film",
+   "plan_shots": 10
+  }
+ ]
+}

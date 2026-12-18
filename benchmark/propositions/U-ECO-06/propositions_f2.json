@@ -1,0 +1,252 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ECO-06",
+ "units": [
+  {
+   "id": "U-ECO-06.f2.the_desk.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the desk",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the desk (a pale oak desk with an open notebook).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-06.f2.the_desk.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the desk",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the desk shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-06.f2.the_brass_desk_lamp.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the brass desk lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the brass desk lamp (the brass desk lamp with a cream linen shade and a touch dimmer base) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-06.f2.the_brass_desk_lamp.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the brass desk lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the brass desk lamp stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-06.f2.the_brass_desk_lamp.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the brass desk lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the brass desk lamp is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-06.f2.the_notebook.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the notebook",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the notebook (the open notebook) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-06.f2.the_notebook.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the notebook",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the notebook stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-06.f2.the_notebook.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the notebook",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the notebook is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-06.f2.the_lamp_light.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the lamp light",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the lamp light (change): bright white -> warm and softer -> gentle amber.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "bright white",
+    "warm and softer",
+    "gentle amber"
+   ]
+  },
+  {
+   "id": "U-ECO-06.f2.the_room.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the room",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the room (change): lit -> darkening around the amber light.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "lit",
+    "darkening around the amber light"
+   ]
+  },
+  {
+   "id": "U-ECO-06.f2.the_lamp.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the lamp",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: bright white light -> warm soft light -> amber glow.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "bright white light",
+    "warm soft light",
+    "amber glow"
+   ]
+  },
+  {
+   "id": "U-ECO-06.f2.the_lamp.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the lamp",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the lamp the lamp keeps the same brass body and cream shade in every shot in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-06.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the lamp light, the room continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ECO-06.f2.the_desk.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the desk",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the desk the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

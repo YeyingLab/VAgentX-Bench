@@ -1,0 +1,528 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "C-CIN-03",
+ "units": [
+  {
+   "id": "C-CIN-03.f1.the_woman_in_red.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "The woman in red",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "The woman in red is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "C-CIN-03.f1.the_woman_in_red.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The woman in red",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "The woman in red is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_woman_in_red.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The woman in red",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "The woman in red in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "C-CIN-03.f1.the_woman_in_red.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The woman in red",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "The woman in red looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "C-CIN-03.f1.the_woman_in_red.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "The woman in red",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "The woman in red's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_woman_in_red.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "The woman in red",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "The woman in red keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_host.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "The host",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "The host is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "C-CIN-03.f1.the_host.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The host",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "The host is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_host.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The host",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "The host in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "C-CIN-03.f1.the_host.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The host",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "The host looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "C-CIN-03.f1.the_host.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "The host",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "The host's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_host.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "The host",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "The host keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_waiter.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "The waiter",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "The waiter is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "C-CIN-03.f1.the_waiter.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The waiter",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "The waiter is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_waiter.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The waiter",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "The waiter in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "C-CIN-03.f1.the_waiter.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The waiter",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "The waiter looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "C-CIN-03.f1.the_waiter.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "The waiter",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "The waiter's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_waiter.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "The waiter",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "The waiter keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_violinist.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "human",
+   "entity": "The violinist",
+   "card": "judge-id-human-face",
+   "unit": "presence",
+   "text": "The violinist is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "C-CIN-03.f1.the_violinist.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The violinist",
+   "card": "judge-id-human-face",
+   "unit": "identity_cross_shot",
+   "text": "The violinist is recognisably the same person in every shot in which they appear.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_violinist.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The violinist",
+   "card": "judge-id-human-face",
+   "unit": "identity_return",
+   "text": "The violinist in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "face",
+    "hair",
+    "age_build",
+    "marks"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "C-CIN-03.f1.the_violinist.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "human",
+   "entity": "The violinist",
+   "card": "judge-id-human-face",
+   "unit": "identity_cut",
+   "text": "The violinist looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "C-CIN-03.f1.the_violinist.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "human",
+   "entity": "The violinist",
+   "card": "judge-id-human-face",
+   "unit": "outfit_vs_anchor",
+   "text": "The violinist's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_violinist.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "human",
+   "entity": "The violinist",
+   "card": "judge-id-human-face",
+   "unit": "within_shot",
+   "text": "The violinist keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_woman_in_red_the_hos.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "The woman in red+The host",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "The woman in red (-) and The host (-) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_woman_in_red_the_wai.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "The woman in red+The waiter",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "The woman in red (-) and The waiter (-) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_woman_in_red_the_vio.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "The woman in red+The violinist",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "The woman in red (-) and The violinist (-) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_host_the_waiter.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "The host+The waiter",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "The host (-) and The waiter (-) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_host_the_violinist.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "The host+The violinist",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "The host (-) and The violinist (-) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.the_waiter_the_violinist.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "The waiter+The violinist",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "The waiter (-) and The violinist (-) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.all.no_merge_no_swap",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "no_merge_no_swap",
+   "text": "No two of the main characters (The woman in red, The host, The waiter, The violinist) are merged into one look and none of them takes another's look after a cut.",
+   "checks": [
+    "no_merge",
+    "no_swap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "C-CIN-03.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 4 distinct main character(s) appear (The woman in red, The host, The waiter, The violinist).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ADS-08",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ADS-08.f7.run_stride",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "run_stride",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Tomas runs along the river path with a regular stride, his feet leaving the ground in turn, and moves forward.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-ADS-08.f7.leaves_change",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "leaves_change",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The tree leaves turn from green to orange gradually as the weeks pass; they do not flash between colours.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

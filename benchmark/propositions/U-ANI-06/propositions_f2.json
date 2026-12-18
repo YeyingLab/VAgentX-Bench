@@ -1,0 +1,276 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ANI-06",
+ "units": [
+  {
+   "id": "U-ANI-06.f2.the_magical_cafe.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the magical cafe",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the magical cafe (a cozy magical cafe with a counter, seats, a shelf and a window to the night sky).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.the_magical_cafe.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the magical cafe",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the magical cafe shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.the_cup_of_star_tea.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cup of star tea",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the cup of star tea (the cup of star tea with tiny swirling stars) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.the_cup_of_star_tea.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cup of star tea",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the cup of star tea stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.the_cup_of_star_tea.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cup of star tea",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the cup of star tea is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.professor_hoot_s_shelf.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Professor Hoot's shelf",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "Professor Hoot's shelf (the shelf Professor Hoot takes his story from) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.professor_hoot_s_shelf.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Professor Hoot's shelf",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "Professor Hoot's shelf stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.professor_hoot_s_shelf.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Professor Hoot's shelf",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of Professor Hoot's shelf is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.the_window.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the window",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the window (the night-sky window) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.the_window.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the window",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the window stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.the_window.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the window",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the window is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.the_stars.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the stars",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the stars (change): tiny stars swirling in the cup -> stars drifting upward from the cup -> stars flying out of the window into the night sky.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "tiny stars swirling in the cup",
+    "stars drifting upward from the cup",
+    "stars flying out of the window into the night sky"
+   ]
+  },
+  {
+   "id": "U-ANI-06.f2.the_cafe.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the cafe",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: cozy interior light -> night sky outside the window.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "cozy interior light",
+    "night sky outside the window"
+   ]
+  },
+  {
+   "id": "U-ANI-06.f2.the_cafe.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the cafe",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the cafe the counter, the shelf and the window stay in the same place in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-06.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the stars continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-06.f2.the_magical_cafe.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the magical cafe",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the magical cafe the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

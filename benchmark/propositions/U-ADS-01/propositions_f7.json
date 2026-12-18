@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ADS-01",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ADS-01.f7.bubbles_rise",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "bubbles_rise",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Bubbles rise upward through the liquid in the clear glass bottle and escape at the top.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-01.f7.condensation_runs",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "condensation_runs",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Drops of condensation on the bottle run downward along its surface.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-01.f7.drink_tilt",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "drink_tilt",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "While Diego drinks, the bottle is tilted and the liquid moves toward his mouth, not out of the bottle sideways or upward.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

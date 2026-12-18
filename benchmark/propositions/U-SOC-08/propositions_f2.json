@@ -1,0 +1,365 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-SOC-08",
+ "units": [
+  {
+   "id": "U-SOC-08.f2.the_shower_bathroom.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the shower/bathroom",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the shower/bathroom (the bathroom where Priya showers).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.the_shower_bathroom.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the shower/bathroom",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the shower/bathroom shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.priya_s_bedroom.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Priya's bedroom",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows Priya's bedroom (Priya's bedroom with a bed, a blanket and a pillow).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.priya_s_bedroom.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "Priya's bedroom",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in Priya's bedroom shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.the_living_room.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the living room",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the living room (the living room with a sofa).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.the_living_room.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the living room",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the living room shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.the_shower_bathroom_priya_s_.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the shower/bathroom+Priya's bedroom",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the shower/bathroom and Priya's bedroom look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.the_shower_bathroom_the_livi.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the shower/bathroom+the living room",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the shower/bathroom and the living room look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.priya_s_bedroom_the_living_r.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Priya's bedroom+the living room",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "Priya's bedroom and the living room look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the shower/bathroom -> Priya's bedroom -> the living room -> Priya's bedroom -> the living room.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-SOC-08.f2.priya_s_bedroom.place_return",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "Priya's bedroom",
+   "card": "judge-loc-revisit",
+   "unit": "place_return",
+   "text": "After the living room, the film returns to Priya's bedroom and it looks like the same place as before.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-SOC-08.f2.the_magazine.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the magazine",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the magazine (the magazine Dan pretends to read) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.the_magazine.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the magazine",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the magazine stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.the_magazine.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the magazine",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the magazine is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.the_pillow.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the pillow",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the pillow (the pillow on Priya's bed) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.the_pillow.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the pillow",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the pillow stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.the_pillow.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the pillow",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the pillow is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-08.f2.the_big_yellow_rubber_duck.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the big yellow rubber duck",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the big yellow rubber duck (change): the duck in Dan's hands -> the duck hidden under the blanket -> the duck pulled out and squeaked -> the duck thrown at Dan.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the duck in Dan's hands",
+    "the duck hidden under the blanket",
+    "the duck pulled out and squeaked",
+    "the duck thrown at Dan"
+   ]
+  },
+  {
+   "id": "U-SOC-08.f2.the_blanket.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the blanket",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the blanket (change): the blanket smooth with the duck under it -> the blanket lifted by Priya.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the blanket smooth with the duck under it",
+    "the blanket lifted by Priya"
+   ]
+  },
+  {
+   "id": "U-SOC-08.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the big yellow rubber duck, the blanket continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-SOC-08.f2.priya_s_bedroom.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "Priya's bedroom",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside Priya's bedroom the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

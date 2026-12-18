@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1 (C-set)",
+ "task": "C-DIG-04",
+ "batch": "CT1",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "C-DIG-04.f7.squat",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "squat",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The coach lowers into a squat and then pushes back up to standing.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-SOC-02",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-SOC-02.f7.rain_glass",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "rain_glass",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Rain streaks run down the window glass.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-SOC-02.f7.rain_thins",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "rain_thins",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The rain thins out gradually and a ray of sun comes through the clouds.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-SOC-02.f7.tea_empty",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "tea_empty",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The level of tea in the mug goes down as Jonas drinks until it is empty.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-SOC-02.f7.candle_lit",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "candle_lit",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The waiter lights the candle and its flame burns upright.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

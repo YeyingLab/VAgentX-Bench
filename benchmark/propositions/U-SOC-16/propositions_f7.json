@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-SOC-16",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-SOC-16.f7.drum_spins",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "drum_spins",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The washing machine drum spins and the clothes tumble inside it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-SOC-16.f7.sock_static",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "sock_static",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The sock hangs stuck to the back of Theo's t-shirt and moves with it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

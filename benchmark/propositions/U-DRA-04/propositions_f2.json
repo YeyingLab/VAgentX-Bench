@@ -1,0 +1,507 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-DRA-04",
+ "units": [
+  {
+   "id": "U-DRA-04.f2.the_waiting_room.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the waiting room",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the waiting room (a station waiting room with a stove and a bench).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_waiting_room.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the waiting room",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the waiting room shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_platform.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the platform",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the platform (a snow-covered platform with a signal lamp).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_platform.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the platform",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the platform shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_waiting_room_the_platfor.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the waiting room+the platform",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the waiting room and the platform look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the waiting room -> the platform -> the waiting room -> the platform.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-DRA-04.f2.the_waiting_room.place_return",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the waiting room",
+   "card": "judge-loc-revisit",
+   "unit": "place_return",
+   "text": "After the platform, the film returns to the waiting room and it looks like the same place as before.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-04.f2.the_platform.place_return",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the platform",
+   "card": "judge-loc-revisit",
+   "unit": "place_return",
+   "text": "After the waiting room, the film returns to the platform and it looks like the same place as before.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-04.f2.the_iron_kettle.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the iron kettle",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the iron kettle (the iron kettle on the stove) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_iron_kettle.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the iron kettle",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the iron kettle stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_iron_kettle.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the iron kettle",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the iron kettle is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_black_cello_case.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the black cello case",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the black cello case (the black cello case against the bench) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_black_cello_case.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the black cello case",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the black cello case stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_black_cello_case.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the black cello case",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the black cello case is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_signal_lamp.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the signal lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the signal lamp (the signal lamp on the platform) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_signal_lamp.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the signal lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the signal lamp stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_signal_lamp.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the signal lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the signal lamp is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_cup_of_tea.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cup of tea",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the cup of tea (the cup of hot tea) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_cup_of_tea.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cup of tea",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the cup of tea stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_cup_of_tea.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the cup of tea",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the cup of tea is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.the_signal_lamp.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the signal lamp",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the signal lamp (change): off -> on and flickering in the snow.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "off",
+    "on and flickering in the snow"
+   ]
+  },
+  {
+   "id": "U-DRA-04.f2.the_footprints_on_the_platfo.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the footprints on the platform",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the footprints on the platform (change): a fresh line of footprints -> covered by fresh snow.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a fresh line of footprints",
+    "covered by fresh snow"
+   ]
+  },
+  {
+   "id": "U-DRA-04.f2.the_iron_kettle.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the iron kettle",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the iron kettle (change): set on the stove -> whistling -> lifted off the stove.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "set on the stove",
+    "whistling",
+    "lifted off the stove"
+   ]
+  },
+  {
+   "id": "U-DRA-04.f2.the_cello_case.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the cello case",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the cello case (roundtrip): closed against the bench -> open while the woman plays -> closed again.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "roundtrip",
+   "stages": [
+    "closed against the bench",
+    "open while the woman plays",
+    "closed again"
+   ]
+  },
+  {
+   "id": "U-DRA-04.f2.the_weather.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the weather",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: heavy snow throughout.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "heavy snow throughout"
+   ]
+  },
+  {
+   "id": "U-DRA-04.f2.the_waiting_room.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the waiting room",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the waiting room the stove and the bench stay in the same place in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-04.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the cello case, the footprints on the platform, the iron kettle, the signal lamp continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-04.f2.the_waiting_room.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the waiting room",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the waiting room the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-04.f2.the_platform.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the platform",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the platform the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

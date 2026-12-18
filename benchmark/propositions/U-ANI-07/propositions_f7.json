@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-07",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-07.f7.sword_bounce",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "sword_bounce",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The wooden sword strikes the bamboo pole and bounces back, the pole stays standing.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-ANI-07.f7.pole_top_slides",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "pole_top_slides",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "After the final swing the cut top of the bamboo pole slides off along the cut and falls downward.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

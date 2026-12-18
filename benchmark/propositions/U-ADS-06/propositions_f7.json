@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ADS-06",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ADS-06.f7.stream_flows",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "stream_flows",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The water of the small stream flows downhill toward the sea and fills the bottle from the stream, not away from it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

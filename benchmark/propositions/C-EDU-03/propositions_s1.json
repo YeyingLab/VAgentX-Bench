@@ -1,0 +1,43 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT, mechanical parse of the PUBLIC structured brief shot plan (C-set); [] = continuous take / no plan",
+ "task": "C-EDU-03",
+ "units": [],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Animated map: a simple flat city map with streets, blocks and a green park",
+   "onstage": [],
+   "action": "A city map shows a start marker and an end marker.",
+   "perspective": "Wide shot, high angle"
+  },
+  {
+   "shot": 2,
+   "setting": "Animated map: a simple flat city map with streets, blocks and a green park",
+   "onstage": [],
+   "action": "A line draws along the streets from the start marker.",
+   "perspective": "Wide shot, high angle"
+  },
+  {
+   "shot": 3,
+   "setting": "Animated map: a simple flat city map with streets, blocks and a green park",
+   "onstage": [],
+   "action": "The line passes a green park area.",
+   "perspective": "Medium shot, high angle"
+  },
+  {
+   "shot": 4,
+   "setting": "Animated map: a simple flat city map with streets, blocks and a green park",
+   "onstage": [],
+   "action": "The line reaches the end marker, which pulses.",
+   "perspective": "Medium shot, high angle"
+  },
+  {
+   "shot": 5,
+   "setting": "Animated map: a simple flat city map with streets, blocks and a green park",
+   "onstage": [],
+   "action": "A label shows the total walking time.",
+   "perspective": "Wide shot, high angle"
+  }
+ ]
+}

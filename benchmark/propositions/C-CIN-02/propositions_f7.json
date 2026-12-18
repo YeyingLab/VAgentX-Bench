@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1 (C-set)",
+ "task": "C-CIN-02",
+ "batch": "CT1",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "C-CIN-02.f7.envelope_handover",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "envelope_handover",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The informant hands the small envelope across and it moves with the hand to the detective.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

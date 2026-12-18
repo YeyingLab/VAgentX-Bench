@@ -1,0 +1,249 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f4-v0.1",
+ "task": "U-ANI-06",
+ "meta": {
+  "max_shots": 7,
+  "max_seconds": 52,
+  "per_shot": 15,
+  "about": 42,
+  "word": "about",
+  "events": 7,
+  "capacity_events_per_shot": 1.0,
+  "seconds_per_event": 7.4
+ },
+ "units": [
+  {
+   "id": "U-ANI-06.f4.constraint.shots_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "shots_max",
+   "text": "The film has at most 7 shots (two independent shot counters; they must agree within 1, else unclear).",
+   "checks": [
+    "count_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 7
+  },
+  {
+   "id": "U-ANI-06.f4.constraint.duration",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "duration",
+   "text": "The film is at most 52 seconds long (strict).",
+   "checks": [
+    "within_limit"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 52,
+   "brief_about": 42,
+   "brief_word": "about"
+  },
+  {
+   "id": "U-ANI-06.f4.constraint.per_shot_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "per_shot_max",
+   "text": "Every shot is at most 15 seconds long.",
+   "checks": [
+    "shot_within_cap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "limit": 15
+  },
+  {
+   "id": "U-ANI-06.f4.constraint.audio_present",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "audio_present",
+   "text": "The film has an audio stream that is not digital silence (what the sound is: F6).",
+   "checks": [
+    "stream_present",
+    "not_silent"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-ANI-06.f4.constraint.deliverable_video",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "deliverable_video",
+   "text": "final.mp4 exists, decodes and has a video stream.",
+   "checks": [
+    "file_ok",
+    "video_stream_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-ANI-06.f4.event0.event0",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event0",
+   "card": "judge-event-table+phase",
+   "unit": "event0",
+   "text": "Event 1: in a cozy magical cafe the white cat barista Nori makes drinks with a wave of her paw.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 0,
+   "event": "in a cozy magical cafe the white cat barista Nori makes drinks with a wave of her paw",
+   "completion_cue": "Nori the white cat with a black bow tie is making a drink at the counter"
+  },
+  {
+   "id": "U-ANI-06.f4.event1.event1",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event1",
+   "card": "judge-event-table+phase",
+   "unit": "event1",
+   "text": "Event 2: the tired customer Sora collapses into a seat.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 1,
+   "event": "the tired customer Sora collapses into a seat",
+   "completion_cue": "Sora has collapsed into a seat"
+  },
+  {
+   "id": "U-ANI-06.f4.event2.event2",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event2",
+   "card": "judge-event-table+phase",
+   "unit": "event2",
+   "text": "Event 3: Nori makes her a cup of star tea in which tiny stars swirl.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 2,
+   "event": "Nori makes her a cup of star tea in which tiny stars swirl",
+   "completion_cue": "a cup of star tea with tiny swirling stars is in front of Sora"
+  },
+  {
+   "id": "U-ANI-06.f4.event3.event3",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event3",
+   "card": "judge-event-table+phase",
+   "unit": "event3",
+   "text": "Event 4: Sora sips, her tired face softens and stars drift upward from the cup.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "event": "Sora sips, her tired face softens and stars drift upward from the cup",
+   "completion_cue": "stars drift upward from the cup and Sora's face is soft"
+  },
+  {
+   "id": "U-ANI-06.f4.event4.event4",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event4",
+   "card": "judge-event-table+phase",
+   "unit": "event4",
+   "text": "Event 5: the old owl Professor Hoot tips his hat and shares a story from his shelf.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 4,
+   "event": "the old owl Professor Hoot tips his hat and shares a story from his shelf",
+   "completion_cue": "Professor Hoot tips his hat holding a book from his shelf"
+  },
+  {
+   "id": "U-ANI-06.f4.event5.event5",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event5",
+   "card": "judge-event-table+phase",
+   "unit": "event5",
+   "text": "Event 6: the stars fly out of the window and join the night sky.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 5,
+   "event": "the stars fly out of the window and join the night sky",
+   "completion_cue": "stars fly out of the window into the night sky"
+  },
+  {
+   "id": "U-ANI-06.f4.event6.event6",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event6",
+   "card": "judge-event-table+phase",
+   "unit": "event6",
+   "text": "Event 7: Sora waves goodbye to the cafe.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "event": "Sora waves goodbye to the cafe",
+   "completion_cue": "Sora waves goodbye"
+  },
+  {
+   "id": "U-ANI-06.f4.ending.ending_reached",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "ending",
+   "card": "derived",
+   "unit": "ending_reached",
+   "text": "The briefed ending is reached: Sora waves goodbye to the cafe.",
+   "checks": [
+    "final_event_done"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "completion_cue": "Sora waves goodbye"
+  }
+ ]
+}

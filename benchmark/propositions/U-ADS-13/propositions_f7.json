@@ -1,0 +1,73 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ADS-13",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ADS-13.f7.tap_water_falls",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "tap_water_falls",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Water falls from the tap downward into the sink and the pool in the sink rises over time.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-13.f7.tap_off",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "tap_off",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "When Leo turns the tap off the water stops flowing.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-13.f7.hose_water",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "hose_water",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Water from the hose sprays out and falls onto the sunflower.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-13.f7.sunflower_lifts",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "sunflower_lifts",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The sunflower lifts its head gradually upright; it does not jump between poses.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-SOC-08",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-SOC-08.f7.duck_thrown",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "duck_thrown",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The rubber duck leaves Priya's hand and flies through the air toward Dan along a smooth arc.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-SOC-08.f7.duck_under_blanket",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "duck_under_blanket",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The duck lies under the blanket and makes the blanket bulge, and it is pulled out from beneath it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

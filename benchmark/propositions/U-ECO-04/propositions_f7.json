@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ECO-04",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ECO-04.f7.lid_flips",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "lid_flips",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The lid of the case flips open on its hinge and stays open until closed.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

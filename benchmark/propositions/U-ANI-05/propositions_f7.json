@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-05",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-05.f7.batter_overflow",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "batter_overflow",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The batter rises over the rim of the bowl and flows down its outside, then spreads on the table.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-05.f7.cake_rises",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "cake_rises",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The cake in the pan rises while baking, so it is taller when the oven opens.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

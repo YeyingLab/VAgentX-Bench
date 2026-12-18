@@ -1,0 +1,235 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-ADS-04",
+ "units": [
+  {
+   "id": "U-ADS-04.s1.lila.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Lila",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Lila (a girl of about six, two pigtails, a yellow swimsuit and a sun hat) is visible in each planned shot: shot 1, shot 2, shot 3, shot 4, shot 5, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-ADS-04.s1.omar.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Omar",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Omar (a man in his late thirties, short dark hair, a blue linen shirt and rolled-up trousers) is visible in each planned shot: shot 1, shot 2, shot 3, shot 5, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-ADS-04.s1.zara.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Zara",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Zara (a woman in her thirties, long wavy hair, a white summer dress) is visible in each planned shot: shot 4, shot 5, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-ADS-04.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 2; shot 2: 2; shot 3: 2; shot 4: 2; shot 5: 3; shot 6: 3. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 3,
+    "6": 3
+   }
+  },
+  {
+   "id": "U-ADS-04.s1.beach.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Beach",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 3, shot 4, shot 5, shot 6 the film shows this place: Beach: a wide sandy beach with gentle waves and a picnic blanket.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-ADS-04.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the sandcastle; shell decorations; the picnic blanket; the setting sun.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the sandcastle",
+    "shell decorations",
+    "the picnic blanket",
+    "the setting sun"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ADS-04.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Beach: a wide sandy beach with gentle waves and a picnic blanket",
+   "onstage": [
+    "Omar",
+    "Lila"
+   ],
+   "action": "Omar and Lila build a sandcastle while Zara watches from a blanket.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Beach: a wide sandy beach with gentle waves and a picnic blanket",
+   "onstage": [
+    "Omar",
+    "Lila"
+   ],
+   "action": "A wave rolls in and washes the sandcastle away; Lila's face falls.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Beach: a wide sandy beach with gentle waves and a picnic blanket",
+   "onstage": [
+    "Omar",
+    "Lila"
+   ],
+   "action": "Omar kneels and rebuilds a bigger castle with his hands as Lila helps.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Beach: a wide sandy beach with gentle waves and a picnic blanket",
+   "onstage": [
+    "Zara",
+    "Lila"
+   ],
+   "action": "Zara joins and decorates the new castle with shells.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Beach: a wide sandy beach with gentle waves and a picnic blanket",
+   "onstage": [
+    "Omar",
+    "Lila",
+    "Zara"
+   ],
+   "action": "As the sun sets, the family stands in a warm embrace before the finished castle.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Beach: a wide sandy beach with gentle waves and a picnic blanket",
+   "onstage": [
+    "Omar",
+    "Lila",
+    "Zara"
+   ],
+   "action": "The tide rises gently around their feet without reaching the castle, and the three look out at the sea.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

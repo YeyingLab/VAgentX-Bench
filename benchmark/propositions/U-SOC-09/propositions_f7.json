@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-SOC-09",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-SOC-09.f7.keys_dangle",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "keys_dangle",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The keys hang from the backpack zipper and swing under gravity, not upward.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-SOC-09.f7.cushions",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "cushions",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Sam lifts the sofa cushions and they move away from the sofa as he searches under them.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+jsonschema
+pyyaml
+pillow
+numpy
+requests
+psutil
+mcp
+pytest

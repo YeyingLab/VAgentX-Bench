@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-03",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-03.f7.watering_can",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "watering_can",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Water from the dented watering can falls downward onto the flowers or the pot.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-03.f7.plant_grows",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "plant_grows",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The sprout grows gradually upward from the soil into a flower over time; it does not appear or vanish suddenly.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

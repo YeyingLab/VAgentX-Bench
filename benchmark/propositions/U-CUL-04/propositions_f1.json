@@ -1,0 +1,209 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-CUL-04",
+ "units": [
+  {
+   "id": "U-CUL-04.f1.the_red_crew.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "group",
+   "entity": "The red crew",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "presence",
+   "text": "The red crew is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-CUL-04.f1.the_red_crew.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "group",
+   "entity": "The red crew",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "identity_cross_shot",
+   "text": "The red crew is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "matching_outfit",
+    "member_count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f1.the_red_crew.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "group",
+   "entity": "The red crew",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "identity_return",
+   "text": "The red crew in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "matching_outfit",
+    "member_count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CUL-04.f1.the_red_crew.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "group",
+   "entity": "The red crew",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "identity_cut",
+   "text": "The red crew looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CUL-04.f1.the_red_crew.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "group",
+   "entity": "The red crew",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "within_shot",
+   "text": "The red crew keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f1.the_green_crew.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "group",
+   "entity": "The green crew",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "presence",
+   "text": "The green crew is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-CUL-04.f1.the_green_crew.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "group",
+   "entity": "The green crew",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "identity_cross_shot",
+   "text": "The green crew is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "matching_outfit",
+    "member_count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f1.the_green_crew.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "group",
+   "entity": "The green crew",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "identity_return",
+   "text": "The green crew in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "matching_outfit",
+    "member_count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CUL-04.f1.the_green_crew.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "group",
+   "entity": "The green crew",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "identity_cut",
+   "text": "The green crew looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CUL-04.f1.the_green_crew.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "group",
+   "entity": "The green crew",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "within_shot",
+   "text": "The green crew keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f1.the_red_crew_the_green_c.distinct",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "The red crew+The green crew",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "distinct",
+   "text": "The red crew (paddlers in matching shirts on the red boat) and The green crew (paddlers in matching shirts on the green boat) look clearly different from each other whenever both are visible.",
+   "checks": [
+    "assignable"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f1.all.no_merge_no_swap",
+   "type": "f1",
+   "axis": "F1.3",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-ensemble-distinct",
+   "unit": "no_merge_no_swap",
+   "text": "No two of the main characters (The red crew, The green crew) are merged into one look and none of them takes another's look after a cut.",
+   "checks": [
+    "no_merge",
+    "no_swap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-04.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 2 distinct main character(s) appear (The red crew, The green crew).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

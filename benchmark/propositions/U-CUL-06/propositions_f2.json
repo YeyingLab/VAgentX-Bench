@@ -1,0 +1,277 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-CUL-06",
+ "units": [
+  {
+   "id": "U-CUL-06.f2.the_river_bank.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the river bank",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the river bank (the bank of the dark river on the night of the Lantern Festival).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-06.f2.the_river_bank.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the river bank",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the river bank shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-06.f2.the_river_of_lanterns.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the river of lanterns",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the river of lanterns (the dark river with hundreds of floating lanterns turning the water into a river of light).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-06.f2.the_river_of_lanterns.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the river of lanterns",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the river of lanterns shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-06.f2.the_river_bank_the_river_of_.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the river bank+the river of lanterns",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the river bank and the river of lanterns look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-06.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the river bank -> the river of lanterns.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-CUL-06.f2.the_paper_lanterns.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the paper lanterns",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the paper lanterns (the paper lanterns with small candles Lin, Mo and Nainai hold) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-06.f2.the_paper_lanterns.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the paper lanterns",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the paper lanterns stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-06.f2.the_paper_lanterns.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the paper lanterns",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the paper lanterns is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CUL-06.f2.lin_s_lantern.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Lin's lantern",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Lin's lantern (change): unlit lantern in Lin's hand -> lit lantern -> lantern floating on the water.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "unlit lantern in Lin's hand",
+    "lit lantern",
+    "lantern floating on the water"
+   ]
+  },
+  {
+   "id": "U-CUL-06.f2.mo_s_lantern.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Mo's lantern",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Mo's lantern (change): unlit lantern in Mo's hand -> lit lantern, held back -> lantern floating on the water.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "unlit lantern in Mo's hand",
+    "lit lantern, held back",
+    "lantern floating on the water"
+   ]
+  },
+  {
+   "id": "U-CUL-06.f2.nainai_s_lantern.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Nainai's lantern",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Nainai's lantern (change): unlit lantern in Nainai's hand -> lit lantern -> lantern floating on the water.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "unlit lantern in Nainai's hand",
+    "lit lantern",
+    "lantern floating on the water"
+   ]
+  },
+  {
+   "id": "U-CUL-06.f2.the_film.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the film",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: a dark night lit by lantern light -> the water turned into a river of light by hundreds of lanterns.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a dark night lit by lantern light",
+    "the water turned into a river of light by hundreds of lanterns"
+   ]
+  },
+  {
+   "id": "U-CUL-06.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of Lin's lantern, Mo's lantern, Nainai's lantern continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CUL-06.f2.the_river_bank.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the river bank",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the river bank the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

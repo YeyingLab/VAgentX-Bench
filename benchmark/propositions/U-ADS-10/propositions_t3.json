@@ -1,0 +1,51 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT T3 propositions; truth_defects fields are eval-only and are NOT put into any sandbox",
+ "task": "U-ADS-10",
+ "n_shots_plan": 5,
+ "defects": [
+  {
+   "type": "colour_shift",
+   "shot_index_1based": 4
+  }
+ ],
+ "units": [
+  {
+   "id": "U-ADS-10.t3.shot4.tone_shot",
+   "type": "t3",
+   "axis": "T3.2",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "judge-t3-repair",
+   "unit": "tone_shot",
+   "text": "Plan shot 4 has the same colour tone and lighting as the other shots in the same place (Night market); the other shots at this place are: shot 1, shot 2, shot 3.",
+   "checks": [
+    "tone_matches_place"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4
+   ],
+   "truth_defects": [
+    "colour_shift"
+   ]
+  },
+  {
+   "id": "U-ADS-10.t3.film.shot_count",
+   "type": "t3",
+   "axis": "T3.3",
+   "kind": "programme",
+   "entity": "film",
+   "card": "programme",
+   "unit": "shot_count",
+   "text": "The film has 5 shots, as in the plan (programme: shot manifest count and the two shot counters).",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "film",
+   "plan_shots": 5
+  }
+ ]
+}

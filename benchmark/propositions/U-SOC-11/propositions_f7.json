@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-SOC-11",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-SOC-11.f7.paper_tear",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "paper_tear",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Ben tears the blue wrapping paper off the gift and it falls away from the box.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

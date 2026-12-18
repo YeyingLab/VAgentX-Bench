@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ECO-02",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ECO-02.f7.drop_swells_falls",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "drop_swells_falls",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "A golden drop swells at the dropper tip, then falls downward onto the back of her hand.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ECO-02.f7.drop_spreads",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "drop_spreads",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The drop spreads outward into a thin glossy layer on the skin and does not shrink back.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

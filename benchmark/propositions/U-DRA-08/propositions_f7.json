@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-08",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-08.f7.coffee_spill",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "coffee_spill",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Coffee spills from the cup onto the coat sleeve and leaves a stain that stays on the sleeve.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

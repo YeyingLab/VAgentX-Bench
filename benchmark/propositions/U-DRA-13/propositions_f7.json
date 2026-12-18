@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-13",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-13.f7.water_cactus",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "water_cactus",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Water from Kim's can falls downward onto the cactus pot.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-13.f7.mug_wash",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "mug_wash",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The mug is washed under running water that falls downward into the sink.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

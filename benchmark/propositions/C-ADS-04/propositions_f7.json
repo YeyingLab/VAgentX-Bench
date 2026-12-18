@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1 (C-set)",
+ "task": "C-ADS-04",
+ "batch": "CT1",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "C-ADS-04.f7.sneaker_pickup",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "sneaker_pickup",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Dana lifts the white sneaker from the shelf and holds it in her hand; it does not float.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

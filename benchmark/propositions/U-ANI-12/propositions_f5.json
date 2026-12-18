@@ -1,0 +1,252 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f5-v0.1",
+ "task": "U-ANI-12",
+ "evaluated_batch12": false,
+ "meta": {
+  "n_shots": 9,
+  "scale_shares": {
+   "wide": 3,
+   "medium": 6
+  },
+  "Z_scale": 0.6667,
+  "n_audit_pool": 9,
+  "frames_per_shot": 3,
+  "scale_map": {
+   "close-up": [
+    "ECU",
+    "CU",
+    "MCU"
+   ],
+   "medium": [
+    "MS",
+    "MLS"
+   ],
+   "wide": [
+    "LS",
+    "ELS"
+   ]
+  },
+  "score_order": "N = (A - Z)/(1 - Z) first, Score_A beside it"
+ },
+ "units": [
+  {
+   "id": "U-ANI-12.f5.shot1.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 1 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "Finn, Marla and Pico find a bottle on the beach; inside is a torn treasure map."
+  },
+  {
+   "id": "U-ANI-12.f5.shot2.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 2 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "The map shows a path past a twisted palm tree into the jungle to a cave marked with a red X."
+  },
+  {
+   "id": "U-ANI-12.f5.shot3.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 3 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "They follow the path into the dense green jungle."
+  },
+  {
+   "id": "U-ANI-12.f5.shot4.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 4 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "They cross a wobbly rope bridge."
+  },
+  {
+   "id": "U-ANI-12.f5.shot5.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 5 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "They reach a dark cave; Marla lights a lantern."
+  },
+  {
+   "id": "U-ANI-12.f5.shot6.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 6",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 6 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 6,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "They dig below a skull-shaped rock with their hands and a small spade."
+  },
+  {
+   "id": "U-ANI-12.f5.shot7.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 7",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 7 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 7,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "They pull out a small wooden chest."
+  },
+  {
+   "id": "U-ANI-12.f5.shot8.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 8",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 8 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 8,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Finn opens the chest to find golden shells and a note."
+  },
+  {
+   "id": "U-ANI-12.f5.shot9.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 9",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 9 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 9,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "They run laughing along the beach as the sun sets."
+  }
+ ],
+ "audit_pool": [
+  {
+   "plan_shot": 1,
+   "expected": "eye",
+   "plan_action": "Finn, Marla and Pico find a bottle on the beach; inside is a torn treasure map."
+  },
+  {
+   "plan_shot": 2,
+   "expected": "eye",
+   "plan_action": "The map shows a path past a twisted palm tree into the jungle to a cave marked with a red X."
+  },
+  {
+   "plan_shot": 3,
+   "expected": "eye",
+   "plan_action": "They follow the path into the dense green jungle."
+  },
+  {
+   "plan_shot": 4,
+   "expected": "eye",
+   "plan_action": "They cross a wobbly rope bridge."
+  },
+  {
+   "plan_shot": 5,
+   "expected": "eye",
+   "plan_action": "They reach a dark cave; Marla lights a lantern."
+  },
+  {
+   "plan_shot": 6,
+   "expected": "eye",
+   "plan_action": "They dig below a skull-shaped rock with their hands and a small spade."
+  },
+  {
+   "plan_shot": 7,
+   "expected": "eye",
+   "plan_action": "They pull out a small wooden chest."
+  },
+  {
+   "plan_shot": 8,
+   "expected": "eye",
+   "plan_action": "Finn opens the chest to find golden shells and a note."
+  },
+  {
+   "plan_shot": 9,
+   "expected": "eye",
+   "plan_action": "They run laughing along the beach as the sun sets."
+  }
+ ]
+}

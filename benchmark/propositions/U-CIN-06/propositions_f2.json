@@ -1,0 +1,368 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-CIN-06",
+ "units": [
+  {
+   "id": "U-CIN-06.f2.the_frozen_arctic_plain.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the frozen arctic plain",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the frozen arctic plain (a frozen arctic plain).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_frozen_arctic_plain.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the frozen arctic plain",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the frozen arctic plain shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_pitched_red_tent.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the pitched red tent",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the pitched red tent (inside and around the red tent pitched on the plain).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_pitched_red_tent.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the pitched red tent",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the pitched red tent shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_ice_blue_landscape_towar.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the ice-blue landscape toward the ridge",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the ice-blue landscape toward the ridge (the landscape in the morning with a distant mountain ridge).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_ice_blue_landscape_towar.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the ice-blue landscape toward the ridge",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the ice-blue landscape toward the ridge shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_frozen_arctic_plain_the_.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the frozen arctic plain+the pitched red tent",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the frozen arctic plain and the pitched red tent look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_frozen_arctic_plain_the_.distinct_2",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the frozen arctic plain+the ice-blue landscape toward the ridge",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the frozen arctic plain and the ice-blue landscape toward the ridge look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_pitched_red_tent_the_ice.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the pitched red tent+the ice-blue landscape toward the ridge",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the pitched red tent and the ice-blue landscape toward the ridge look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the frozen arctic plain -> the pitched red tent -> the ice-blue landscape toward the ridge.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-CIN-06.f2.the_sled.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the sled",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the sled (the sled with supplies) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_sled.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the sled",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the sled stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_sled.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the sled",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the sled is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_gas_stove.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the gas stove",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the gas stove (the small gas stove in the tent) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_gas_stove.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the gas stove",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the gas stove stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_gas_stove.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the gas stove",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the gas stove is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-CIN-06.f2.the_red_tent.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the red tent",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the red tent (change): the tent packed on the sled -> the tent pitched against the wind -> the tent packed again.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the tent packed on the sled",
+    "the tent pitched against the wind",
+    "the tent packed again"
+   ]
+  },
+  {
+   "id": "U-CIN-06.f2.the_gas_stove.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the gas stove",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the gas stove (change): no stove glowing -> the small gas stove glowing in the tent.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "no stove glowing",
+    "the small gas stove glowing in the tent"
+   ]
+  },
+  {
+   "id": "U-CIN-06.f2.the_film.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the film",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: a snow wind with visibility dropping to white -> a calm bright morning with the sun on an ice-blue landscape.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a snow wind with visibility dropping to white",
+    "a calm bright morning with the sun on an ice-blue landscape"
+   ]
+  },
+  {
+   "id": "U-CIN-06.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the gas stove, the red tent continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-CIN-06.f2.the_pitched_red_tent.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the pitched red tent",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the pitched red tent the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

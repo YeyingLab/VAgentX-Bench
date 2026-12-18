@@ -1,0 +1,179 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f5-v0.1",
+ "task": "U-ECO-03",
+ "evaluated_batch12": true,
+ "meta": {
+  "n_shots": 5,
+  "scale_shares": {
+   "wide": 1,
+   "medium": 3,
+   "close-up": 1
+  },
+  "Z_scale": 0.6,
+  "n_audit_pool": 5,
+  "frames_per_shot": 3,
+  "scale_map": {
+   "close-up": [
+    "ECU",
+    "CU",
+    "MCU"
+   ],
+   "medium": [
+    "MS",
+    "MLS"
+   ],
+   "wide": [
+    "LS",
+    "ELS"
+   ]
+  },
+  "score_order": "N = (A - Z)/(1 - Z) first, Score_A beside it"
+ },
+ "units": [
+  {
+   "id": "U-ECO-03.f5.shot1.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 1 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "The shoes stand on the grey studio floor, seen from the front."
+  },
+  {
+   "id": "U-ECO-03.f5.shot2.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 2 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "The camera moves to the side to show the blue mesh upper and the black laces."
+  },
+  {
+   "id": "U-ECO-03.f5.shot3.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 3 is framed as a close-up (head and shoulders or tighter, or a detail of an object).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "close-up",
+   "judge_sees_expected": false,
+   "plan_action": "Close-up of the heel and the air-pocket window in the white midsole."
+  },
+  {
+   "id": "U-ECO-03.f5.shot4.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 4 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "One shoe is turned over to show the grooved yellow outsole."
+  },
+  {
+   "id": "U-ECO-03.f5.shot5.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 5 is framed as a medium shot (from about the knees up, or the whole object with little surround).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "medium",
+   "judge_sees_expected": false,
+   "plan_action": "Both shoes stand side by side under a soft spotlight."
+  },
+  {
+   "id": "U-ECO-03.f5.shot2.move",
+   "type": "f5",
+   "axis": "F5.3",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "judge-move-clause",
+   "unit": "move_clause",
+   "text": "In shot 2 the view has moved from the front of the shoes to the side: the blue mesh upper and the black laces are seen from the side.",
+   "checks": [
+    "view_moved_to_side"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected_motion_programme": [
+    "pan_tilt",
+    "complex",
+    "static"
+   ],
+   "note": "brief: 'The camera moves to the side to show the blue mesh upper and the black laces' (shot 2 action); also the story paragraph 'moves around the shoes from the front to the side to the heel'"
+  }
+ ],
+ "audit_pool": [
+  {
+   "plan_shot": 1,
+   "expected": "eye",
+   "plan_action": "The shoes stand on the grey studio floor, seen from the front."
+  },
+  {
+   "plan_shot": 2,
+   "expected": "eye",
+   "plan_action": "The camera moves to the side to show the blue mesh upper and the black laces."
+  },
+  {
+   "plan_shot": 3,
+   "expected": "eye",
+   "plan_action": "Close-up of the heel and the air-pocket window in the white midsole."
+  },
+  {
+   "plan_shot": 4,
+   "expected": "eye",
+   "plan_action": "One shoe is turned over to show the grooved yellow outsole."
+  },
+  {
+   "plan_shot": 5,
+   "expected": "eye",
+   "plan_action": "Both shoes stand side by side under a soft spotlight."
+  }
+ ]
+}

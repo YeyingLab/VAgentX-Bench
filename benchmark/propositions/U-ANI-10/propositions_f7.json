@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-10",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-10.f7.flour_puff",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "flour_puff",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Clouds of flour puff up into the air when the mallet strikes the rice.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-10.f7.mallet_pound",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "mallet_pound",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The tiny mallet comes down on the rice and the rice flattens under it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ANI-10.f7.momo_pulled",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "momo_pulled",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Daikon pulls Momo out of the sticky rice and Momo comes free.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

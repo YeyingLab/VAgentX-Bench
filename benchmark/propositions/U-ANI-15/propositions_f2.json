@@ -1,0 +1,233 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ANI-15",
+ "units": [
+  {
+   "id": "U-ANI-15.f2.the_hidden_library.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the hidden library",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the hidden library (a hidden library with towering shelves where the books whisper).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-15.f2.the_hidden_library.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the hidden library",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the hidden library shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-15.f2.the_ladder.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the ladder",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the ladder (the ladder on which Sage perches) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-15.f2.the_ladder.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the ladder",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the ladder stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-15.f2.the_ladder.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the ladder",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the ladder is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-15.f2.the_towering_shelves.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the towering shelves",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the towering shelves (the towering bookshelves) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-15.f2.the_towering_shelves.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the towering shelves",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the towering shelves stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-15.f2.the_towering_shelves.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the towering shelves",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the towering shelves is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-15.f2.the_red_covered_book.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the red-covered book",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the red-covered book (change): the red book shaking on its shelf -> the red book opened with glowing words swirling out.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the red book shaking on its shelf",
+    "the red book opened with glowing words swirling out"
+   ]
+  },
+  {
+   "id": "U-ANI-15.f2.the_glowing_words.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the glowing words",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the glowing words (change): glowing words swirling out of the book -> a flock of paper birds flying around the library.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "glowing words swirling out of the book",
+    "a flock of paper birds flying around the library"
+   ]
+  },
+  {
+   "id": "U-ANI-15.f2.the_books_on_the_shelves.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the books on the shelves",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the books on the shelves (change): the books whispering and waving -> the books settled into whispers.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the books whispering and waving",
+    "the books settled into whispers"
+   ]
+  },
+  {
+   "id": "U-ANI-15.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the books on the shelves, the glowing words, the red-covered book continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-15.f2.the_hidden_library.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the hidden library",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the hidden library the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

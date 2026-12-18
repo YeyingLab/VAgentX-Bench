@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1 (C-set)",
+ "task": "C-ECO-05",
+ "batch": "CT1",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "C-ECO-05.f7.belt_tie",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "belt_tie",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Iris ties the coat belt around the coat at her waist.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

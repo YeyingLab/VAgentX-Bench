@@ -1,0 +1,12 @@
+{
+ "task": "U-ADS-12",
+ "n_shots_plan": 5,
+ "n_shots_defective_film": 5,
+ "defects": [
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 4,
+   "copied_from_shot_1based": 1
+  }
+ ]
+}

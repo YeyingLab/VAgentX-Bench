@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ANI-12",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ANI-12.f7.bridge_wobble",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "bridge_wobble",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The rope bridge sags and wobbles under the children's weight and holds them.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-ANI-12.f7.digging",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "digging",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The sand or earth below the rock is dug away and piles up beside the hole.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

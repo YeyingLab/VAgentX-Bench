@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-11",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-11.f7.cake_falls",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "cake_falls",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The cake slides off the plate, falls downward and lands upside down on the floor.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-11.f7.candles_blown",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "candles_blown",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The candle flames bend and go out when the mother blows on them.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

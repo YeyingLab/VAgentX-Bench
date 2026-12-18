@@ -1,0 +1,15 @@
+{
+ "task": "U-CUL-06",
+ "n_shots_plan": 6,
+ "n_shots_defective_film": 5,
+ "defects": [
+  {
+   "type": "order_swap",
+   "shot_index_1based": 4
+  },
+  {
+   "type": "missing_shot",
+   "shot_index_1based": 2
+  }
+ ]
+}

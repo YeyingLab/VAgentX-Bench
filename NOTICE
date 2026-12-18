@@ -1,0 +1,16 @@
+VAgentX-Bench
+Copyright 2026 Chen Yuxi, Yingrui Wang, Yan Zhang, Yuecong Xu, Yeying Jin
+
+Code, judge cards and prompts, schemas and skills (everything outside benchmark/) are licensed under the Apache License 2.0 (LICENSE).
+Benchmark data (everything under benchmark/) is licensed under Creative Commons Attribution-NonCommercial 4.0 International (benchmark/LICENSE).
+
+Authors and affiliations:
+- Chen Yuxi — University of Electronic Science and Technology of China (UESTC), CN
+- Yingrui Wang — National University of Singapore (NUS), SG
+- Yan Zhang — ByteDance Inc., US
+- Yuecong Xu — National University of Singapore (NUS), SG
+- Yeying Jin — National University of Singapore (NUS), SG
+
+Reference images and videos under benchmark/ were produced with third-party generation models. The licence above covers only the rights the
+authors hold in them; the terms of the respective model providers also apply.
+Third-party models, tools and agent systems named in this repository keep their own licences.

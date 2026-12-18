@@ -1,0 +1,9 @@
+task_id: "C-UIM-04"
+max_shots: 4
+max_seconds: 34
+max_seconds_per_shot: 15
+single_continuous_take: false
+audio_required: true
+inputs: []
+generation_call_cap: "set by run config"
+budget: "set by run config"

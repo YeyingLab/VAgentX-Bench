@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ECO-08",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ECO-08.f7.mat_unrolls",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "mat_unrolls",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The mat unrolls across the floor and lies flat; it does not stay curled or rise into the air.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ECO-08.f7.mat_flat",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "mat_flat",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The mat stays flat under her hands and feet during the poses and does not slide or ripple.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-ECO-08.f7.mat_rolls_up",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "mat_rolls_up",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The mat rolls up into a tube in a smooth motion.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

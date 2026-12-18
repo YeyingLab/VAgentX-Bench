@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-SOC-05",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-SOC-05.f7.cat_jump",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "cat_jump",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Marmalade jumps onto the window sill and lands on it, her body following a smooth arc.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-SOC-05.f7.chase_light",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "chase_light",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The cat's body moves along the corridor following the moving spot of light.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

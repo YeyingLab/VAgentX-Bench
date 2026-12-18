@@ -1,0 +1,251 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ECO-10",
+ "units": [
+  {
+   "id": "U-ECO-10.f2.the_living_room_rug.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the living-room rug",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the living-room rug (a living-room rug with a tower of wooden blocks).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-10.f2.the_living_room_rug.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the living-room rug",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the living-room rug shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-10.f2.the_toy_robot.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the toy robot",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the toy robot (a small toy robot with a round red head, a cube-shaped silver body, blue eyes and short yellow arms) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-10.f2.the_toy_robot.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the toy robot",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the toy robot stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-10.f2.the_toy_robot.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the toy robot",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the toy robot is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-10.f2.the_tower_of_wooden_blocks.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tower of wooden blocks",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the tower of wooden blocks (the tower of wooden blocks) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-10.f2.the_tower_of_wooden_blocks.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tower of wooden blocks",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the tower of wooden blocks stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-10.f2.the_tower_of_wooden_blocks.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tower of wooden blocks",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the tower of wooden blocks is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-10.f2.the_tower_of_wooden_blocks.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the tower of wooden blocks",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the tower of wooden blocks (change): standing -> fallen after the bump.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "standing",
+    "fallen after the bump"
+   ]
+  },
+  {
+   "id": "U-ECO-10.f2.the_robot_s_eyes.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the robot's eyes",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the robot's eyes (change): dark -> glowing blue.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "dark",
+    "glowing blue"
+   ]
+  },
+  {
+   "id": "U-ECO-10.f2.the_robot_s_arms.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the robot's arms",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the robot's arms (change): down -> lifted -> both raised in a victory pose.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "down",
+    "lifted",
+    "both raised in a victory pose"
+   ]
+  },
+  {
+   "id": "U-ECO-10.f2.the_toy_robot.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the toy robot",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the toy robot red round head, silver cube body and yellow arms in every shot in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-10.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the robot's arms, the robot's eyes, the tower of wooden blocks continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ECO-10.f2.the_living_room_rug.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the living-room rug",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the living-room rug the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

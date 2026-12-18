@@ -1,0 +1,350 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ANI-11",
+ "units": [
+  {
+   "id": "U-ANI-11.f2.the_mountain_shrine.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the mountain shrine",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the mountain shrine (a mountain shrine with stone steps, a red gate and a stone lantern).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_mountain_shrine.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the mountain shrine",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the mountain shrine shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_red_gate.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the red gate",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the red gate (the red gate of the shrine) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_red_gate.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the red gate",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the red gate stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_red_gate.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the red gate",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the red gate is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_stone_lantern.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the stone lantern",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the stone lantern (the stone lantern) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_stone_lantern.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the stone lantern",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the stone lantern stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_stone_lantern.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the stone lantern",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the stone lantern is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_bird_s_nest.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bird's nest",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the bird's nest (the nest in the red gate) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_bird_s_nest.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bird's nest",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the bird's nest stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_bird_s_nest.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bird's nest",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the bird's nest is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_stone_steps.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the stone steps",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the stone steps (the stone steps Haru sweeps) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_stone_steps.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the stone steps",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the stone steps stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_stone_steps.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the stone steps",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the stone steps is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.the_nest.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the nest",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the nest (change): absent -> built in the red gate in spring -> empty in autumn -> the bird returns in winter.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "absent",
+    "built in the red gate in spring",
+    "empty in autumn",
+    "the bird returns in winter"
+   ]
+  },
+  {
+   "id": "U-ANI-11.f2.the_steps.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the steps",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the steps (change): covered with cherry blossoms -> bare green summer -> covered with maple leaves -> under snow with a swept path.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "covered with cherry blossoms",
+    "bare green summer",
+    "covered with maple leaves",
+    "under snow with a swept path"
+   ]
+  },
+  {
+   "id": "U-ANI-11.f2.the_shrine.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the shrine",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: spring blossoms -> summer green with cicadas -> autumn red and gold leaves -> winter snow.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "spring blossoms",
+    "summer green with cicadas",
+    "autumn red and gold leaves",
+    "winter snow"
+   ]
+  },
+  {
+   "id": "U-ANI-11.f2.the_shrine.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the shrine",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the shrine the shrine, the red gate and the stone lantern appear in every season from the same position in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the nest, the steps continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-11.f2.the_mountain_shrine.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the mountain shrine",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the mountain shrine the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

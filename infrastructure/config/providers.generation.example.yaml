@@ -1,0 +1,68 @@
+# Generation-side provider configuration (EXAMPLE). Copy to config/providers.generation.yaml and fill in the <...> values.
+# Keys are NEVER written here: only the name of the environment variable (key_env). Numbers marked <...> are chosen by the user, not by code.
+# The evaluation-side file (providers.evaluation.yaml) belongs to the evaluation windows and must not be placed next to this one.
+profile: mixed            # local | api | mixed   (mixed needs the `tiers:` block below)
+tiers: {planner_llm: api, video: local, image: api}   # choose the tier per role: api | local
+
+roles:
+  planner_llm:
+    local:
+      kind: openai_compatible
+      base_url: "http://127.0.0.1:8000/v1"       # vLLM / SGLang serving MiniMax-M3 (OpenAI-compatible)
+      model: MiniMax-M3
+      key_env: ""                                # a local server needs no key
+      vision: true                               # the agent must be able to look at frames
+      max_concurrency: 8
+      timeout_s: 600
+      tool_format: openai                        # check against the MiniMax-M3 model card before relying on tool calls (open item)
+    api:                                         # official hosted LLM API (no self-hosted model)
+      kind: openai_compatible                    # Chat Completions only. Not stated by the official pages: tool_choice, response_format / JSON schema, Responses API
+      base_url: "https://api.minimax.io/v1"
+      model: MiniMax-M3
+      key_env: PLANNER_LLM_API_KEY               # key only in the environment; each call's model name, date and request/response hashes are recorded
+      vision: true
+      max_concurrency: 8
+      timeout_s: 600
+  video:
+    local:
+      kind: sglang_h3
+      model: MiniMaxAI/MiniMax-H3
+      # One service per checkpoint partition. The fl2va service (--model-variant fl2va) also serves t2va; ref2va needs its own service.
+      endpoints: {fl2va: "http://127.0.0.1:30010", ref2va: "http://127.0.0.1:30011"}
+      seconds_range: [4, 15]                     # official: 4-15 s inclusive
+      max_concurrency: <number>                  # tasks in flight at once, from the GPU count (user)
+      timeout_s: 1800
+      poll_interval_s: 5
+      cost_unit: gpu_second
+      gpus_per_service: {fl2va: <cards>, ref2va: <cards>}     # cards each service occupies (GPU seconds = wall clock x cards)
+      gpu_s_per_video_s: <estimate>              # estimate used only for the reservation; the measured time replaces it
+      max_reference_images: 9                    # official Ref2VA: up to 9 images (+3 videos, 3 audio clips; 12 conditions in total)
+      # path_map: {"/srv/uvah/runs": "/data/uvah/runs"}   # only when the server sees the files under another path
+      defaults: {short_edge: 768, aspect_ratio: "16:9", fps: 24, num_inference_steps: 50, flow_shift: 12.0, audio_flow_shift: 3.0}
+      server:
+        pinned_commit: <sglang-commit-sha>        # SGLang commit pinned for reproducibility
+        weights_revision: <weights-revision>      # exact MiniMax-H3 weights revision / checkpoint hash
+        parallel: {mode: tp_ulysses, cfg_parallel: 1}         # no FSDP inference; CFG parallel stays 1
+        checkpoints: {fl2va: <sha256>, ref2va: <sha256>}
+    api:
+      kind: fal_h3                               # placeholder: not implemented
+      base_url: "https://fal.run"
+      endpoints: {t2va: minimax/h3/text-to-video, fl2va: minimax/h3/image-to-video, ref2va: minimax/h3/reference-to-video}
+      key_env: FAL_KEY
+      cost_unit: usd
+  image:
+    local: {kind: local_placeholder}             # open-source text-to-image model not chosen yet
+    api:
+      kind: minimax_image                        # MiniMax image-01 on the monthly plan: no per-call money
+      base_url: "https://api.minimaxi.com"
+      model: image-01
+      key_env: MINIMAX_API_KEY
+      price_per_call: 0.0
+      cost_unit: usd
+
+limits:                                          # enforced by the bus for every harness alike; all values come from the user
+  per_task_wall_clock_s: <seconds>
+  per_task_max_generation_calls: <number>
+  per_shot_max_retries: <number>
+  per_task_gpu_second_cap: <number>              # local tier
+  per_task_usd_cap: <number>                     # api tier

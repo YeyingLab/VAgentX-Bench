@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1 (C-set)",
+ "task": "C-CIN-01",
+ "batch": "CT1",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "C-CIN-01.f7.dust_wind",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "dust_wind",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Wind blows dust sideways along the street between the two gunslingers.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-DRA-09",
+ "units": [
+  {
+   "id": "U-DRA-09.s1.joon.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Joon",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Joon (a pharmacist in his twenties, short black hair, a white coat and a lanyard) is visible in each planned shot: shot 1, shot 2, shot 3, shot 5, shot 8.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    5,
+    8
+   ]
+  },
+  {
+   "id": "U-DRA-09.s1.the_stranger.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "The stranger",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "The stranger (a man in his thirties, a dark grey hoodie with the hood up and a black backpack) is visible in each planned shot: shot 2, shot 3, shot 5, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-DRA-09.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 1; shot 2: 2; shot 3: 2; shot 4: 0; shot 5: 2; shot 6: 1; shot 7: 0; shot 8: 1. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 1,
+    "2": 2,
+    "3": 2,
+    "4": 0,
+    "5": 2,
+    "6": 1,
+    "7": 0,
+    "8": 1
+   }
+  },
+  {
+   "id": "U-DRA-09.s1.pharmacy.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Pharmacy",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 3, shot 5, shot 6, shot 8 the film shows this place: Pharmacy: a small pharmacy with a counter, shelves of medicine and a bell above the door.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "U-DRA-09.s1.street_outside.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Street outside",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 4, shot 7 the film shows this place: Street outside: a quiet dark street outside with a parked car.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4,
+    7
+   ]
+  },
+  {
+   "id": "U-DRA-09.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the bell above the door; the pharmacy sign; a dark parked car; a small bottle of eye drops.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the bell above the door",
+    "the pharmacy sign",
+    "a dark parked car",
+    "a small bottle of eye drops"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-09.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Pharmacy: a small pharmacy with a counter, shelves of medicine and a bell above the door",
+   "onstage": [
+    "Joon"
+   ],
+   "action": "Joon reads a book behind the counter of the quiet pharmacy at night.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Pharmacy: a small pharmacy with a counter, shelves of medicine and a bell above the door",
+   "onstage": [
+    "Joon",
+    "The stranger"
+   ],
+   "action": "The bell rings and a hooded stranger walks in, glancing back over his shoulder.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Pharmacy: a small pharmacy with a counter, shelves of medicine and a bell above the door",
+   "onstage": [
+    "Joon",
+    "The stranger"
+   ],
+   "action": "The stranger asks for a small bottle of eye drops and pays with coins.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Street outside: a quiet dark street outside with a parked car",
+   "onstage": [],
+   "action": "Through the window a dark car is parked across the street with its lights off.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Pharmacy: a small pharmacy with a counter, shelves of medicine and a bell above the door",
+   "onstage": [
+    "Joon",
+    "The stranger"
+   ],
+   "action": "The stranger asks to wait inside; Joon turns off the shop sign and offers a chair.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Pharmacy: a small pharmacy with a counter, shelves of medicine and a bell above the door",
+   "onstage": [
+    "The stranger"
+   ],
+   "action": "He sits tensely with his backpack on his lap, watching the window.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 7,
+   "setting": "Street outside: a quiet dark street outside with a parked car",
+   "onstage": [],
+   "action": "A second car pulls up and flashes its headlights once.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 8,
+   "setting": "Pharmacy: a small pharmacy with a counter, shelves of medicine and a bell above the door",
+   "onstage": [
+    "Joon"
+   ],
+   "action": "The stranger leaves with a nod; Joon turns the sign back on and returns to his book.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

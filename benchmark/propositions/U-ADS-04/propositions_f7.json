@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ADS-04",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ADS-04.f7.wave_destroys",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "wave_destroys",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "A wave rolls up the beach and washes over the sandcastle, which crumbles and is flattened.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-04.f7.rebuild_sand",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "rebuild_sand",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Omar scoops sand with his hands and piles it up into a taller castle that stays standing.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-04.f7.tide_stops",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "tide_stops",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The tide comes up gently around their feet but does not reach the castle.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-CIN-04",
+ "units": [
+  {
+   "id": "U-CIN-04.s1.jules.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Jules",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Jules (a man in his thirties, short dark hair, a charcoal coat and a black umbrella) is visible in each planned shot: shot 1, shot 4, shot 5, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-CIN-04.s1.mara.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Mara",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Mara (a woman in her thirties, a wet dark bob, a red raincoat) is visible in each planned shot: shot 2, shot 3, shot 4, shot 5, shot 6.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "U-CIN-04.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 1; shot 2: 1; shot 3: 1; shot 4: 2; shot 5: 2; shot 6: 2. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "5": 2,
+    "6": 2
+   }
+  },
+  {
+   "id": "U-CIN-04.s1.city_crossing.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "City crossing",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 6 the film shows this place: City crossing: a rainy city crossing with traffic lights and wet reflective asphalt.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "id": "U-CIN-04.s1.flower_shop_awning.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Flower shop awning",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 3, shot 4, shot 5 the film shows this place: Flower shop awning: the awning of a closed flower shop beside the street.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "U-CIN-04.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the black umbrella; the white flowers; the red raincoat; the awning.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the black umbrella",
+    "the white flowers",
+    "the red raincoat",
+    "the awning"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-CIN-04.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "City crossing: a rainy city crossing with traffic lights and wet reflective asphalt",
+   "onstage": [
+    "Jules"
+   ],
+   "action": "Jules stands at the crossing with a closed umbrella and a bouquet of white flowers, looking at the flowers.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "City crossing: a rainy city crossing with traffic lights and wet reflective asphalt",
+   "onstage": [
+    "Mara"
+   ],
+   "action": "Mara in a red raincoat hurries across the street without an umbrella.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Flower shop awning: the awning of a closed flower shop beside the street",
+   "onstage": [
+    "Mara"
+   ],
+   "action": "She stops under a flower-shop awning to catch her breath.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Flower shop awning: the awning of a closed flower shop beside the street",
+   "onstage": [
+    "Jules",
+    "Mara"
+   ],
+   "action": "Jules opens his umbrella, walks over and holds it over her.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Flower shop awning: the awning of a closed flower shop beside the street",
+   "onstage": [
+    "Jules",
+    "Mara"
+   ],
+   "action": "He offers her the flowers; Mara laughs through the rain and takes them.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "City crossing: a rainy city crossing with traffic lights and wet reflective asphalt",
+   "onstage": [
+    "Jules",
+    "Mara"
+   ],
+   "action": "They walk together under the umbrella down the shining street as the city lights blur.",
+   "perspective": "Wide shot, eye level"
+  }
+ ]
+}

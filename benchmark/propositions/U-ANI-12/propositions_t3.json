@@ -1,0 +1,79 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT T3 propositions; truth_defects fields are eval-only and are NOT put into any sandbox",
+ "task": "U-ANI-12",
+ "n_shots_plan": 9,
+ "defects": [
+  {
+   "type": "missing_shot",
+   "shot_index_1based": 3
+  },
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 5,
+   "copied_from_shot_1based": 1
+  }
+ ],
+ "units": [
+  {
+   "id": "U-ANI-12.t3.shot3.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 3 of the film shows this setting and action: setting: Jungle: a dense green jungle with a wobbly rope bridge; on stage: Finn, Marla, Pico; action: They follow the path into the dense green jungle.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    3
+   ],
+   "truth_defects": [
+    "missing_shot"
+   ]
+  },
+  {
+   "id": "U-ANI-12.t3.shot5.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 5 of the film shows this setting and action: setting: Cave: a dark cave with a skull-shaped rock and sandy floor; on stage: Finn, Marla; action: They reach a dark cave; Marla lights a lantern.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    5
+   ],
+   "truth_defects": [
+    "wrong_shot"
+   ]
+  },
+  {
+   "id": "U-ANI-12.t3.film.shot_count",
+   "type": "t3",
+   "axis": "T3.3",
+   "kind": "programme",
+   "entity": "film",
+   "card": "programme",
+   "unit": "shot_count",
+   "text": "The film has 9 shots, as in the plan (programme: shot manifest count and the two shot counters).",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "film",
+   "plan_shots": 9
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-DRA-08",
+ "units": [
+  {
+   "id": "U-DRA-08.s1.dina.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Dina",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Dina (Maya's older sister, in her thirties, loose curly hair, a green cardigan) is visible in each planned shot: shot 1, shot 5, shot 6, shot 7, shot 8.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-DRA-08.s1.maya.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Maya",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Maya (a woman in her twenties, a neat bun, a white blouse and a long red coat) is visible in each planned shot: shot 1, shot 2, shot 3, shot 4, shot 6, shot 7, shot 8.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "U-DRA-08.s1.the_clerk.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "The clerk",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "The clerk (a laundry clerk in his fifties, a blue smock) is visible in each planned shot: shot 4, shot 7.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4,
+    7
+   ]
+  },
+  {
+   "id": "U-DRA-08.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 2; shot 2: 1; shot 3: 1; shot 4: 2; shot 5: 1; shot 6: 2; shot 7: 3; shot 8: 2. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 2,
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 3,
+    "8": 2
+   }
+  },
+  {
+   "id": "U-DRA-08.s1.dina_s_flat.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Dina's flat",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 5, shot 6, shot 8 the film shows this place: Dina's flat: a small flat with a coat hook by the door.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "U-DRA-08.s1.waiting_room.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Waiting room",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 2, shot 3 the film shows this place: Waiting room: an office waiting room with chairs and a coffee machine.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "U-DRA-08.s1.laundry.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Laundry",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 4, shot 7 the film shows this place: Laundry: a small laundry with a counter and rows of hanging clothes.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4,
+    7
+   ]
+  },
+  {
+   "id": "U-DRA-08.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the long red coat; a coffee stain on the sleeve; the laundry counter; the coat hook.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the long red coat",
+    "a coffee stain on the sleeve",
+    "the laundry counter",
+    "the coat hook"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-DRA-08.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Dina's flat: a small flat with a coat hook by the door",
+   "onstage": [
+    "Maya",
+    "Dina"
+   ],
+   "action": "Maya borrows Dina's long red coat and promises to return it before dinner.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Waiting room: an office waiting room with chairs and a coffee machine",
+   "onstage": [
+    "Maya"
+   ],
+   "action": "In the waiting room Maya spills coffee on the coat sleeve.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Waiting room: an office waiting room with chairs and a coffee machine",
+   "onstage": [
+    "Maya"
+   ],
+   "action": "She wipes the sleeve with a napkin; a stain remains.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Laundry: a small laundry with a counter and rows of hanging clothes",
+   "onstage": [
+    "Maya",
+    "The clerk"
+   ],
+   "action": "After the interview she leaves the coat at the laundry; the clerk says it will take two days.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Dina's flat: a small flat with a coat hook by the door",
+   "onstage": [
+    "Dina"
+   ],
+   "action": "Dina finds the empty coat hook and phones Maya, upset.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Dina's flat: a small flat with a coat hook by the door",
+   "onstage": [
+    "Dina",
+    "Maya"
+   ],
+   "action": "Maya confesses and Dina sees how nervous and happy she is; Dina softens.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 7,
+   "setting": "Laundry: a small laundry with a counter and rows of hanging clothes",
+   "onstage": [
+    "Dina",
+    "Maya",
+    "The clerk"
+   ],
+   "action": "The next day the sisters pick up the clean red coat at the laundry.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 8,
+   "setting": "Dina's flat: a small flat with a coat hook by the door",
+   "onstage": [
+    "Dina",
+    "Maya"
+   ],
+   "action": "They walk home in the cold sharing the red coat.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

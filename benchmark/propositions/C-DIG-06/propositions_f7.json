@@ -1,0 +1,25 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1 (C-set)",
+ "task": "C-DIG-06",
+ "batch": "CT1",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "C-DIG-06.f7.box_lift",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "box_lift",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The doctor lifts the medicine box slightly and holds it; it does not float.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

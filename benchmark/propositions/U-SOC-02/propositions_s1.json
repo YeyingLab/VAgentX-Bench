@@ -1,0 +1,186 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-SOC-02",
+ "units": [
+  {
+   "id": "U-SOC-02.s1.jonas.shot_roster",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "Jonas",
+   "card": "judge-shot-roster",
+   "unit": "shot_roster",
+   "text": "Jonas (a man in his thirties, short brown hair and a beard, a navy sweater and round glasses) is visible in each planned shot: shot 1, shot 2, shot 4, shot 5.",
+   "checks": [
+    "visible_in_planned_shot"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "U-SOC-02.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 1; shot 2: 1; shot 3: 0; shot 4: 1; shot 5: 1. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 1,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 1
+   }
+  },
+  {
+   "id": "U-SOC-02.s1.cafe.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Cafe",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 4, shot 5 the film shows this place: Cafe: a small cafe with a window table, a counter and candles.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "U-SOC-02.s1.street_seen_through_the_window.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Street seen through the window",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 3 the film shows this place: Street seen through the window: the wet street outside the window with passers-by.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    3
+   ]
+  },
+  {
+   "id": "U-SOC-02.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the window table with the laptop and the mug; the rain on the glass; the candle.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3"
+   ],
+   "check_texts": [
+    "the window table with the laptop and the mug",
+    "the rain on the glass",
+    "the candle"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-SOC-02.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Cafe: a small cafe with a window table, a counter and candles",
+   "onstage": [
+    "Jonas"
+   ],
+   "action": "Jonas sits at the window table with his laptop and a full mug of tea while rain streaks the glass.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Cafe: a small cafe with a window table, a counter and candles",
+   "onstage": [
+    "Jonas"
+   ],
+   "action": "Close-up of his hands typing; the mug stands beside the laptop.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Street seen through the window: the wet street outside the window with passers-by",
+   "onstage": [],
+   "action": "Through the window, umbrellas hurry along the wet street.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Cafe: a small cafe with a window table, a counter and candles",
+   "onstage": [
+    "Jonas"
+   ],
+   "action": "Jonas lifts the mug and drinks the last of his tea; the mug is empty.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Cafe: a small cafe with a window table, a counter and candles",
+   "onstage": [
+    "Jonas"
+   ],
+   "action": "The rain has stopped and a ray of sun falls on the table; Jonas closes the laptop and smiles.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

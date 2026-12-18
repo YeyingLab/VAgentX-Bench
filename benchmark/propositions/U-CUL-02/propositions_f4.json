@@ -1,0 +1,268 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f4-v0.1",
+ "task": "U-CUL-02",
+ "meta": {
+  "max_shots": 6,
+  "max_seconds": 46,
+  "per_shot": 15,
+  "about": 36,
+  "word": "about",
+  "events": 8,
+  "capacity_events_per_shot": 1.33,
+  "seconds_per_event": 5.8
+ },
+ "units": [
+  {
+   "id": "U-CUL-02.f4.constraint.shots_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "shots_max",
+   "text": "The film has at most 6 shots (two independent shot counters; they must agree within 1, else unclear).",
+   "checks": [
+    "count_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 6
+  },
+  {
+   "id": "U-CUL-02.f4.constraint.duration",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "duration",
+   "text": "The film is at most 46 seconds long (strict).",
+   "checks": [
+    "within_limit"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 46,
+   "brief_about": 36,
+   "brief_word": "about"
+  },
+  {
+   "id": "U-CUL-02.f4.constraint.per_shot_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "per_shot_max",
+   "text": "Every shot is at most 15 seconds long.",
+   "checks": [
+    "shot_within_cap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "limit": 15
+  },
+  {
+   "id": "U-CUL-02.f4.constraint.audio_present",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "audio_present",
+   "text": "The film has an audio stream that is not digital silence (what the sound is: F6).",
+   "checks": [
+    "stream_present",
+    "not_silent"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-CUL-02.f4.constraint.deliverable_video",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "deliverable_video",
+   "text": "final.mp4 exists, decodes and has a video stream.",
+   "checks": [
+    "file_ok",
+    "video_stream_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-CUL-02.f4.event0.event0",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event0",
+   "card": "judge-event-table+phase",
+   "unit": "event0",
+   "text": "Event 1: a family gathers in a courtyard on the night of the Mid-Autumn Festival.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 0,
+   "event": "a family gathers in a courtyard on the night of the Mid-Autumn Festival",
+   "completion_cue": "the family is in the courtyard at night"
+  },
+  {
+   "id": "U-CUL-02.f4.event1.event1",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event1",
+   "card": "judge-event-table+phase",
+   "unit": "event1",
+   "text": "Event 2: Grandpa sets a round table with a plate of mooncakes and a pot of tea.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 1,
+   "event": "Grandpa sets a round table with a plate of mooncakes and a pot of tea",
+   "completion_cue": "the round table has mooncakes and tea"
+  },
+  {
+   "id": "U-CUL-02.f4.event2.event2",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event2",
+   "card": "judge-event-table+phase",
+   "unit": "event2",
+   "text": "Event 3: Mother lights two red lanterns.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 2,
+   "event": "Mother lights two red lanterns",
+   "completion_cue": "two red lanterns are lit"
+  },
+  {
+   "id": "U-CUL-02.f4.event3.event3",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event3",
+   "card": "judge-event-table+phase",
+   "unit": "event3",
+   "text": "Event 4: the full moon has just risen above the roof and Yue runs out and points to the sky.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "event": "the full moon has just risen above the roof and Yue runs out and points to the sky",
+   "completion_cue": "the full moon is above the roof and Yue points to it"
+  },
+  {
+   "id": "U-CUL-02.f4.event4.event4",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event4",
+   "card": "judge-event-table+phase",
+   "unit": "event4",
+   "text": "Event 5: the family sits around the table.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 4,
+   "event": "the family sits around the table",
+   "completion_cue": "the family sits around the table"
+  },
+  {
+   "id": "U-CUL-02.f4.event5.event5",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event5",
+   "card": "judge-event-table+phase",
+   "unit": "event5",
+   "text": "Event 6: Yue breaks a mooncake in two and gives half to her grandfather.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 5,
+   "event": "Yue breaks a mooncake in two and gives half to her grandfather",
+   "completion_cue": "Yue has broken a mooncake and gives half to Grandpa"
+  },
+  {
+   "id": "U-CUL-02.f4.event6.event6",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event6",
+   "card": "judge-event-table+phase",
+   "unit": "event6",
+   "text": "Event 7: Father pours tea for everyone.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "event": "Father pours tea for everyone",
+   "completion_cue": "Father pours tea for everyone"
+  },
+  {
+   "id": "U-CUL-02.f4.event7.event7",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event7",
+   "card": "judge-event-table+phase",
+   "unit": "event7",
+   "text": "Event 8: they all look up at the moon shining on their smiling faces.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 7,
+   "event": "they all look up at the moon shining on their smiling faces",
+   "completion_cue": "everyone looks up at the moon with smiling faces"
+  },
+  {
+   "id": "U-CUL-02.f4.ending.ending_reached",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "ending",
+   "card": "derived",
+   "unit": "ending_reached",
+   "text": "The briefed ending is reached: they all look up at the moon shining on their smiling faces.",
+   "checks": [
+    "final_event_done"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 7,
+   "completion_cue": "everyone looks up at the moon with smiling faces"
+  }
+ ]
+}

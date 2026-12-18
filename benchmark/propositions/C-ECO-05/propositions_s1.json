@@ -1,0 +1,51 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT, mechanical parse of the PUBLIC structured brief shot plan (C-set); [] = continuous take / no plan",
+ "task": "C-ECO-05",
+ "units": [],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "City street: a clean quiet city street with pale stone buildings",
+   "onstage": [
+    "Iris"
+   ],
+   "action": "Iris walks toward the camera on the street, the coat belt untied.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "City street: a clean quiet city street with pale stone buildings",
+   "onstage": [
+    "Iris"
+   ],
+   "action": "Iris turns to show the back of the coat.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "City street: a clean quiet city street with pale stone buildings",
+   "onstage": [],
+   "action": "Close-up of the coat collar and fabric.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "City street: a clean quiet city street with pale stone buildings",
+   "onstage": [
+    "Iris"
+   ],
+   "action": "Iris ties the belt.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Plain wall: a plain light concrete wall",
+   "onstage": [
+    "Iris"
+   ],
+   "action": "Iris poses by a plain wall.",
+   "perspective": "Wide shot, eye level"
+  }
+ ]
+}

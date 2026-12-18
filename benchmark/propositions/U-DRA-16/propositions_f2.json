@@ -1,0 +1,255 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-DRA-16",
+ "units": [
+  {
+   "id": "U-DRA-16.f2.the_old_tea_house.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the old tea house",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the old tea house (a quiet old tea house with a low table).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-16.f2.the_old_tea_house.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the old tea house",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the old tea house shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-16.f2.the_two_cups.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the two cups",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the two cups (the two tea cups) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-16.f2.the_two_cups.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the two cups",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the two cups stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-16.f2.the_two_cups.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the two cups",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the two cups is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-16.f2.the_low_table.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the low table",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the low table (the low table the brothers sit at) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-16.f2.the_low_table.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the low table",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the low table stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-16.f2.the_low_table.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the low table",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the low table is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-16.f2.the_small_black_teapot.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the small black teapot",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the small black teapot (change): the teapot brought by the tea master -> the teapot used to pour tea.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the teapot brought by the tea master",
+    "the teapot used to pour tea"
+   ]
+  },
+  {
+   "id": "U-DRA-16.f2.the_wooden_bird.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the wooden bird",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the wooden bird (change): not on the table -> the worn wooden bird on the table.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "not on the table",
+    "the worn wooden bird on the table"
+   ]
+  },
+  {
+   "id": "U-DRA-16.f2.ken_s_tea.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "Ken's tea",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of Ken's tea (change): a full untouched cup -> a sip taken at last -> the tea cooling.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a full untouched cup",
+    "a sip taken at last",
+    "the tea cooling"
+   ]
+  },
+  {
+   "id": "U-DRA-16.f2.the_tea_house.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the tea house",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: afternoon light moving across the table over the scene.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "afternoon light moving across the table over the scene"
+   ]
+  },
+  {
+   "id": "U-DRA-16.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of Ken's tea, the small black teapot, the wooden bird continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-16.f2.the_old_tea_house.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the old tea house",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the old tea house the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

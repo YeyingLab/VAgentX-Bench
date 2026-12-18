@@ -1,0 +1,177 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT structured-only propositions, from brief.structured.md (public); not frozen",
+ "task": "U-ANI-03",
+ "units": [
+  {
+   "id": "U-ANI-03.s1.all.onstage_count",
+   "type": "s1",
+   "axis": "F1.0",
+   "kind": "roster",
+   "entity": "all",
+   "card": "judge-shot-roster",
+   "unit": "onstage_count",
+   "text": "In each planned shot the number of named characters visible equals the plan: shot 1: 0; shot 2: 0; shot 3: 0; shot 4: 0; shot 5: 0; shot 6: 0; shot 7: 0. Unnamed passers-by are not counted; an extra prominent figure is a not_holds.",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+   }
+  },
+  {
+   "id": "U-ANI-03.s1.greenhouse.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Greenhouse",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 1, shot 2, shot 3, shot 4, shot 5 the film shows this place: Greenhouse: a cracked glass greenhouse full of wilting plants on a ruined rooftop.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "U-ANI-03.s1.rooftop_edge.place_shot",
+   "type": "s1",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "Rooftop edge",
+   "card": "judge-loc-place-match",
+   "unit": "place_shot",
+   "text": "In shot 6, shot 7 the film shows this place: Rooftop edge: a rooftop edge with a view of a broken city and the sunrise.",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "U-ANI-03.s1.must.must_appear",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "must",
+   "card": "judge-clause-check",
+   "unit": "must_appear",
+   "text": "The film shows every entity the brief says must appear: the dented watering can; the cracked pot; a large blue flower; the sunrise over a broken city.",
+   "checks": [
+    "shown_1",
+    "shown_2",
+    "shown_3",
+    "shown_4"
+   ],
+   "check_texts": [
+    "the dented watering can",
+    "the cracked pot",
+    "a large blue flower",
+    "the sunrise over a broken city"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-03.s1.forbid.forbidden",
+   "type": "s1",
+   "axis": "F4.1",
+   "kind": "clause",
+   "entity": "forbid",
+   "card": "judge-clause-check",
+   "unit": "forbidden",
+   "text": "The film contains none of the forbidden items: on-screen text, subtitles, captions or credits; logos, brand marks or watermarks; split screen or picture-in-picture; more than one location inside a single shot; camera crew, microphones or lighting rigs in frame; characters addressing the camera directly. (Slow motion / reverse / speed ramp, montage compression and dream filters are covered by F7 and F4.0, not here.)",
+   "checks": [
+    "absent_1",
+    "absent_2",
+    "absent_3",
+    "absent_4",
+    "absent_5",
+    "absent_6"
+   ],
+   "check_texts": [
+    "on-screen text, subtitles, captions or credits",
+    "logos, brand marks or watermarks",
+    "split screen or picture-in-picture",
+    "more than one location inside a single shot",
+    "camera crew, microphones or lighting rigs in frame",
+    "characters addressing the camera directly"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Greenhouse: a cracked glass greenhouse full of wilting plants on a ruined rooftop",
+   "onstage": [],
+   "action": "Tin waters wilting flowers with a dented watering can; its yellow eye flickers.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Greenhouse: a cracked glass greenhouse full of wilting plants on a ruined rooftop",
+   "onstage": [],
+   "action": "It plants a single seed in a cracked pot.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Greenhouse: a cracked glass greenhouse full of wilting plants on a ruined rooftop",
+   "onstage": [],
+   "action": "Tin waters the pot every morning and hums.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Greenhouse: a cracked glass greenhouse full of wilting plants on a ruined rooftop",
+   "onstage": [],
+   "action": "A green sprout appears in the cracked pot and grows.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Greenhouse: a cracked glass greenhouse full of wilting plants on a ruined rooftop",
+   "onstage": [],
+   "action": "The plant opens a large blue flower.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 6,
+   "setting": "Rooftop edge: a rooftop edge with a view of a broken city and the sunrise",
+   "onstage": [],
+   "action": "Tin carries the pot to the rooftop edge to show it the sunrise over the broken city.",
+   "perspective": "Wide shot, eye level"
+  },
+  {
+   "shot": 7,
+   "setting": "Rooftop edge: a rooftop edge with a view of a broken city and the sunrise",
+   "onstage": [],
+   "action": "A butterfly lands on the flower as Tin stands still, its yellow eye bright.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

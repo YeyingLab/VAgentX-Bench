@@ -1,0 +1,11 @@
+{
+ "task": "U-ADS-10",
+ "n_shots_plan": 5,
+ "n_shots_defective_film": 5,
+ "defects": [
+  {
+   "type": "colour_shift",
+   "shot_index_1based": 4
+  }
+ ]
+}

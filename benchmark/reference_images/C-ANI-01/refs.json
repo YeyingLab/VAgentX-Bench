@@ -1,0 +1,19 @@
+{
+ "status": "pending: generate once with the image backend from generation_prompt, then freeze and record SHA-256",
+ "refs": [
+  {
+   "id": "ref_1",
+   "file": "ref_1.png",
+   "role": "character sheet of Sora",
+   "description": "a girl with silver hair, a blue scarf and a white tunic, shown from front, side and back",
+   "generation_prompt": "Anime character turnaround sheet on a plain white background: a young girl with shoulder-length silver hair, a long blue scarf and a white tunic with brown boots, front, side and back views, flat colours, no text."
+  },
+  {
+   "id": "ref_2",
+   "file": "ref_2.png",
+   "role": "character sheet of Pip",
+   "description": "a small orange fox spirit with a white tail tip, shown from front and side",
+   "generation_prompt": "Anime character sheet on a plain white background: a small orange fox spirit with big eyes and a white-tipped fluffy tail, front and side views, flat colours, no text."
+  }
+ ]
+}

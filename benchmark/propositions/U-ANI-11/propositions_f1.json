@@ -1,0 +1,138 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-ANI-11",
+ "units": [
+  {
+   "id": "U-ANI-11.f1.haru.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "stylized",
+   "entity": "Haru",
+   "card": "judge-id-stylized",
+   "unit": "presence",
+   "text": "Haru is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ANI-11.f1.haru.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Haru",
+   "card": "judge-id-stylized",
+   "unit": "identity_cross_shot",
+   "text": "Haru is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f1.haru.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Haru",
+   "card": "judge-id-stylized",
+   "unit": "identity_return",
+   "text": "Haru in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "palette",
+    "hair_silhouette",
+    "accessory"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ANI-11.f1.haru.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "stylized",
+   "entity": "Haru",
+   "card": "judge-id-stylized",
+   "unit": "identity_cut",
+   "text": "Haru looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-11.f1.haru.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Haru",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_brief",
+   "text": "Haru matches the brief description (a young shrine keeper in a white robe and a red sash) whenever visible.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f1.haru.outfit_vs_anchor",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "stylized",
+   "entity": "Haru",
+   "card": "judge-id-stylized",
+   "unit": "outfit_vs_anchor",
+   "text": "Haru's clothing, hair and accessories stay the same in every shot as in their clearest appearance.",
+   "checks": [
+    "garment",
+    "colour",
+    "accessory",
+    "hair"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f1.haru.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "stylized",
+   "entity": "Haru",
+   "card": "judge-id-stylized",
+   "unit": "within_shot",
+   "text": "Haru keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-11.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 1 distinct main character(s) appear (Haru).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

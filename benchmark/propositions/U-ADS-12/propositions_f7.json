@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ADS-12",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ADS-12.f7.sun_crosses",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "sun_crosses",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The sunlight crosses the rug slowly as the time of day changes.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-12.f7.lamp_glows",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "lamp_glows",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "At night the floor lamp glows and lights the armchair.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

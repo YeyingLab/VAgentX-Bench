@@ -1,0 +1,104 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-ECO-03",
+ "units": [
+  {
+   "id": "U-ECO-03.f1.the_shoes.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "hero_object",
+   "entity": "The shoes",
+   "card": "judge-id-hero-object",
+   "unit": "presence",
+   "text": "The shoes is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-ECO-03.f1.the_shoes.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "hero_object",
+   "entity": "The shoes",
+   "card": "judge-id-hero-object",
+   "unit": "identity_cross_shot",
+   "text": "The shoes is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "shape",
+    "colour",
+    "part_count",
+    "material"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-03.f1.the_shoes.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "hero_object",
+   "entity": "The shoes",
+   "card": "judge-id-hero-object",
+   "unit": "identity_return",
+   "text": "The shoes in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "shape",
+    "colour",
+    "part_count",
+    "material"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-ECO-03.f1.the_shoes.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "hero_object",
+   "entity": "The shoes",
+   "card": "judge-id-hero-object",
+   "unit": "identity_cut",
+   "text": "The shoes looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ECO-03.f1.the_shoes.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "hero_object",
+   "entity": "The shoes",
+   "card": "judge-id-hero-object",
+   "unit": "within_shot",
+   "text": "The shoes keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ECO-03.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 1 distinct main character(s) appear (The shoes).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}

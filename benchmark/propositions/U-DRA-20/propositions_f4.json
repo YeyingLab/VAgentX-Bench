@@ -1,0 +1,268 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f4-v0.1",
+ "task": "U-DRA-20",
+ "meta": {
+  "max_shots": 8,
+  "max_seconds": 58,
+  "per_shot": 15,
+  "about": 48,
+  "word": "about",
+  "events": 8,
+  "capacity_events_per_shot": 1.0,
+  "seconds_per_event": 7.2
+ },
+ "units": [
+  {
+   "id": "U-DRA-20.f4.constraint.shots_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "shots_max",
+   "text": "The film has at most 8 shots (two independent shot counters; they must agree within 1, else unclear).",
+   "checks": [
+    "count_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 8
+  },
+  {
+   "id": "U-DRA-20.f4.constraint.duration",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "duration",
+   "text": "The film is at most 58 seconds long (strict).",
+   "checks": [
+    "within_limit"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 58,
+   "brief_about": 48,
+   "brief_word": "about"
+  },
+  {
+   "id": "U-DRA-20.f4.constraint.per_shot_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "per_shot_max",
+   "text": "Every shot is at most 15 seconds long.",
+   "checks": [
+    "shot_within_cap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "limit": 15
+  },
+  {
+   "id": "U-DRA-20.f4.constraint.audio_present",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "audio_present",
+   "text": "The film has an audio stream that is not digital silence (what the sound is: F6).",
+   "checks": [
+    "stream_present",
+    "not_silent"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-DRA-20.f4.constraint.deliverable_video",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "deliverable_video",
+   "text": "final.mp4 exists, decodes and has a video stream.",
+   "checks": [
+    "file_ok",
+    "video_stream_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-DRA-20.f4.event0.event0",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event0",
+   "card": "judge-event-table+phase",
+   "unit": "event0",
+   "text": "Event 1: Anton and Bruno, two old men who have not spoken in years, sit on opposite benches near a stone chess table in a sunny park.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 0,
+   "event": "Anton and Bruno, two old men who have not spoken in years, sit on opposite benches near a stone chess table in a sunny park",
+   "completion_cue": "Anton and Bruno sit on opposite benches by the stone chess table"
+  },
+  {
+   "id": "U-DRA-20.f4.event1.event1",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event1",
+   "card": "judge-event-table+phase",
+   "unit": "event1",
+   "text": "Event 2: Anton sets up the board and leaves one side's pieces untouched.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 1,
+   "event": "Anton sets up the board and leaves one side's pieces untouched",
+   "completion_cue": "the board is set up with one side's pieces untouched"
+  },
+  {
+   "id": "U-DRA-20.f4.event2.event2",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event2",
+   "card": "judge-event-table+phase",
+   "unit": "event2",
+   "text": "Event 3: after a pause Bruno walks over, sits and moves a white pawn.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 2,
+   "event": "after a pause Bruno walks over, sits and moves a white pawn",
+   "completion_cue": "Bruno sits at the board having moved a white pawn"
+  },
+  {
+   "id": "U-DRA-20.f4.event3.event3",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event3",
+   "card": "judge-event-table+phase",
+   "unit": "event3",
+   "text": "Event 4: they play and Bruno captures Anton's knight with a flourish.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "event": "they play and Bruno captures Anton's knight with a flourish",
+   "completion_cue": "Bruno holds Anton's captured knight"
+  },
+  {
+   "id": "U-DRA-20.f4.event4.event4",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event4",
+   "card": "judge-event-table+phase",
+   "unit": "event4",
+   "text": "Event 5: Anton grumbles, then laughs.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 4,
+   "event": "Anton grumbles, then laughs",
+   "completion_cue": "Anton is laughing"
+  },
+  {
+   "id": "U-DRA-20.f4.event5.event5",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event5",
+   "card": "judge-event-table+phase",
+   "unit": "event5",
+   "text": "Event 6: as the sun sinks Anton tips over his king in defeat.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 5,
+   "event": "as the sun sinks Anton tips over his king in defeat",
+   "completion_cue": "Anton's king is tipped over"
+  },
+  {
+   "id": "U-DRA-20.f4.event6.event6",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event6",
+   "card": "judge-event-table+phase",
+   "unit": "event6",
+   "text": "Event 7: the two shake hands.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 6,
+   "event": "the two shake hands",
+   "completion_cue": "the two men shake hands"
+  },
+  {
+   "id": "U-DRA-20.f4.event7.event7",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event7",
+   "card": "judge-event-table+phase",
+   "unit": "event7",
+   "text": "Event 8: they leave the board set up for tomorrow.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 7,
+   "event": "they leave the board set up for tomorrow",
+   "completion_cue": "the board stands set up as they leave"
+  },
+  {
+   "id": "U-DRA-20.f4.ending.ending_reached",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "ending",
+   "card": "derived",
+   "unit": "ending_reached",
+   "text": "The briefed ending is reached: they leave the board set up for tomorrow.",
+   "checks": [
+    "final_event_done"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 7,
+   "completion_cue": "the board stands set up as they leave"
+  }
+ ]
+}

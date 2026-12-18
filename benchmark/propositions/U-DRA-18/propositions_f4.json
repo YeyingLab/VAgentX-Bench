@@ -1,0 +1,230 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f4-v0.1",
+ "task": "U-DRA-18",
+ "meta": {
+  "max_shots": 8,
+  "max_seconds": 58,
+  "per_shot": 15,
+  "about": 48,
+  "word": "about",
+  "events": 6,
+  "capacity_events_per_shot": 0.75,
+  "seconds_per_event": 9.7
+ },
+ "units": [
+  {
+   "id": "U-DRA-18.f4.constraint.shots_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "shots_max",
+   "text": "The film has at most 8 shots (two independent shot counters; they must agree within 1, else unclear).",
+   "checks": [
+    "count_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 8
+  },
+  {
+   "id": "U-DRA-18.f4.constraint.duration",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "duration",
+   "text": "The film is at most 58 seconds long (strict).",
+   "checks": [
+    "within_limit"
+   ],
+   "min_parts": 1,
+   "part_basis": "single",
+   "limit": 58,
+   "brief_about": 48,
+   "brief_word": "about"
+  },
+  {
+   "id": "U-DRA-18.f4.constraint.per_shot_max",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check+F8",
+   "unit": "per_shot_max",
+   "text": "Every shot is at most 15 seconds long.",
+   "checks": [
+    "shot_within_cap"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots",
+   "limit": 15
+  },
+  {
+   "id": "U-DRA-18.f4.constraint.audio_present",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "audio_present",
+   "text": "The film has an audio stream that is not digital silence (what the sound is: F6).",
+   "checks": [
+    "stream_present",
+    "not_silent"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-DRA-18.f4.constraint.deliverable_video",
+   "type": "f4",
+   "axis": "F4.0",
+   "kind": "program",
+   "entity": "constraint",
+   "card": "tool-constraint-check",
+   "unit": "deliverable_video",
+   "text": "final.mp4 exists, decodes and has a video stream.",
+   "checks": [
+    "file_ok",
+    "video_stream_ok"
+   ],
+   "min_parts": 1,
+   "part_basis": "single"
+  },
+  {
+   "id": "U-DRA-18.f4.event0.event0",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event0",
+   "card": "judge-event-table+phase",
+   "unit": "event0",
+   "text": "Event 1: on a rainy afternoon Tia leaves school and notices a small stray brown dog with a white patch over one eye following her at a distance.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 0,
+   "event": "on a rainy afternoon Tia leaves school and notices a small stray brown dog with a white patch over one eye following her at a distance",
+   "completion_cue": "Tia and the stray dog with the white patch over one eye are in the rain outside the school"
+  },
+  {
+   "id": "U-DRA-18.f4.event1.event1",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event1",
+   "card": "judge-event-table+phase",
+   "unit": "event1",
+   "text": "Event 2: she walks faster and the dog keeps up.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 1,
+   "event": "she walks faster and the dog keeps up",
+   "completion_cue": "Tia walks fast with the dog right behind her"
+  },
+  {
+   "id": "U-DRA-18.f4.event2.event2",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event2",
+   "card": "judge-event-table+phase",
+   "unit": "event2",
+   "text": "Event 3: she stops at a bakery to buy a bun and breaks off a piece for the dog, who wags its tail.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 2,
+   "event": "she stops at a bakery to buy a bun and breaks off a piece for the dog, who wags its tail",
+   "completion_cue": "the dog wags its tail while Tia holds a piece of the bun"
+  },
+  {
+   "id": "U-DRA-18.f4.event3.event3",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event3",
+   "card": "judge-event-table+phase",
+   "unit": "event3",
+   "text": "Event 4: the dog follows her across a park and along a river path.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 3,
+   "event": "the dog follows her across a park and along a river path",
+   "completion_cue": "Tia and the dog cross the park and the river path"
+  },
+  {
+   "id": "U-DRA-18.f4.event4.event4",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event4",
+   "card": "judge-event-table+phase",
+   "unit": "event4",
+   "text": "Event 5: at her apartment gate she turns to say goodbye but the dog sits down in the rain.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 4,
+   "event": "at her apartment gate she turns to say goodbye but the dog sits down in the rain",
+   "completion_cue": "the dog sits in the rain at the apartment gate"
+  },
+  {
+   "id": "U-DRA-18.f4.event5.event5",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "event5",
+   "card": "judge-event-table+phase",
+   "unit": "event5",
+   "text": "Event 6: Tia wraps her scarf around the dog, picks it up and carries it through the gate.",
+   "checks": [
+    "shown",
+    "completed"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 5,
+   "event": "Tia wraps her scarf around the dog, picks it up and carries it through the gate",
+   "completion_cue": "Tia carries the dog wrapped in her scarf through the gate"
+  },
+  {
+   "id": "U-DRA-18.f4.ending.ending_reached",
+   "type": "f4",
+   "axis": "F4.2",
+   "kind": "derived",
+   "entity": "ending",
+   "card": "derived",
+   "unit": "ending_reached",
+   "text": "The briefed ending is reached: Tia wraps her scarf around the dog, picks it up and carries it through the gate.",
+   "checks": [
+    "final_event_done"
+   ],
+   "min_parts": 1,
+   "part_basis": "single_pair",
+   "index": 5,
+   "completion_cue": "Tia carries the dog wrapped in her scarf through the gate"
+  }
+ ]
+}

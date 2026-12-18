@@ -1,0 +1,16 @@
+{
+ "task": "U-DRA-10",
+ "n_shots_plan": 8,
+ "n_shots_defective_film": 8,
+ "defects": [
+  {
+   "type": "order_swap",
+   "shot_index_1based": 6
+  },
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 3,
+   "copied_from_shot_1based": 5
+  }
+ ]
+}

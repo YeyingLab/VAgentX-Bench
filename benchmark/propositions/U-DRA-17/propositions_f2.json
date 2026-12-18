@@ -1,0 +1,348 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-DRA-17",
+ "units": [
+  {
+   "id": "U-DRA-17.f2.the_old_study.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the old study",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the old study (an old study with the late uncle's desk and a locked bottom drawer).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.the_old_study.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the old study",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the old study shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.the_window_seat.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the window seat",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the window seat (the window seat where Elsa sits knitting).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.the_window_seat.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the window seat",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the window seat shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.the_old_study_the_window_sea.distinct",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the old study+the window seat",
+   "card": "judge-loc-distinct",
+   "unit": "distinct",
+   "text": "the old study and the window seat look clearly different from each other.",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.order.place_order",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "order",
+   "card": "judge-loc-place-match",
+   "unit": "place_order",
+   "text": "The places are shown in this order: the old study -> the window seat.",
+   "checks": [
+    "in_order"
+   ],
+   "min_parts": 1,
+   "part_basis": "visits"
+  },
+  {
+   "id": "U-DRA-17.f2.the_uncle_s_desk.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the uncle's desk",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the uncle's desk (the late uncle's desk) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.the_uncle_s_desk.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the uncle's desk",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the uncle's desk stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.the_uncle_s_desk.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the uncle's desk",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the uncle's desk is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.the_bundle_of_letters.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bundle of letters",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the bundle of letters (the bundle of letters tied with blue ribbon) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.the_bundle_of_letters.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bundle of letters",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the bundle of letters stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.the_bundle_of_letters.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the bundle of letters",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the bundle of letters is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.elsa_s_knitting.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Elsa's knitting",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "Elsa's knitting (Elsa's knitting) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.elsa_s_knitting.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Elsa's knitting",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "Elsa's knitting stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.elsa_s_knitting.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Elsa's knitting",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of Elsa's knitting is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-DRA-17.f2.the_bottom_drawer.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the bottom drawer",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the bottom drawer (change): locked -> unlocked with a click and opened -> open and empty behind them.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "locked",
+    "unlocked with a click and opened",
+    "open and empty behind them"
+   ]
+  },
+  {
+   "id": "U-DRA-17.f2.the_pocket_watch.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the pocket watch",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the pocket watch (change): in the drawer -> handed to Elsa -> opened with a faded photograph inside.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "in the drawer",
+    "handed to Elsa",
+    "opened with a faded photograph inside"
+   ]
+  },
+  {
+   "id": "U-DRA-17.f2.the_brass_key.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the brass key",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the brass key (change): taped under the desk -> in the lock of the drawer.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "taped under the desk",
+    "in the lock of the drawer"
+   ]
+  },
+  {
+   "id": "U-DRA-17.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the bottom drawer, the brass key, the pocket watch continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-DRA-17.f2.the_old_study.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the old study",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the old study the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

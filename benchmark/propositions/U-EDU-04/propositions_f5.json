@@ -1,0 +1,198 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f5-v0.1",
+ "task": "U-EDU-04",
+ "evaluated_batch12": true,
+ "meta": {
+  "n_shots": 5,
+  "scale_shares": {
+   "wide": 4,
+   "close-up": 1
+  },
+  "Z_scale": 0.8,
+  "n_audit_pool": 2,
+  "frames_per_shot": 3,
+  "scale_map": {
+   "close-up": [
+    "ECU",
+    "CU",
+    "MCU"
+   ],
+   "medium": [
+    "MS",
+    "MLS"
+   ],
+   "wide": [
+    "LS",
+    "ELS"
+   ]
+  },
+  "score_order": "N = (A - Z)/(1 - Z) first, Score_A beside it"
+ },
+ "units": [
+  {
+   "id": "U-EDU-04.f5.shot1.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 1",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 1 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 1,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "A thin crescent moon hangs low in a starry sky above the hilltop tree."
+  },
+  {
+   "id": "U-EDU-04.f5.shot2.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 2 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "A week later the moon is a bright half circle high above the tree."
+  },
+  {
+   "id": "U-EDU-04.f5.shot2.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 2 is filmed from a low angle (camera below the subject's eye line, looking up).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 2,
+   "expected": "low",
+   "judge_sees_expected": false,
+   "plan_action": "A week later the moon is a bright half circle high above the tree."
+  },
+  {
+   "id": "U-EDU-04.f5.shot3.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 3 is framed as a close-up (head and shoulders or tighter, or a detail of an object).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "close-up",
+   "judge_sees_expected": false,
+   "plan_action": "Later the moon is a full round moon with every crater clearly visible."
+  },
+  {
+   "id": "U-EDU-04.f5.shot3.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 3",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 3 is filmed from a low angle (camera below the subject's eye line, looking up).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 3,
+   "expected": "low",
+   "judge_sees_expected": false,
+   "plan_action": "Later the moon is a full round moon with every crater clearly visible."
+  },
+  {
+   "id": "U-EDU-04.f5.shot4.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 4 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "The moon wanes to a half circle on the opposite side."
+  },
+  {
+   "id": "U-EDU-04.f5.shot4.angle",
+   "type": "f5",
+   "axis": "F5.2",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "shot-angle-frame",
+   "unit": "angle",
+   "text": "Shot 4 is filmed from a low angle (camera below the subject's eye line, looking up).",
+   "checks": [
+    "angle_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 4,
+   "expected": "low",
+   "judge_sees_expected": false,
+   "plan_action": "The moon wanes to a half circle on the opposite side."
+  },
+  {
+   "id": "U-EDU-04.f5.shot5.scale",
+   "type": "f5",
+   "axis": "F5.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "shot-scale-frame",
+   "unit": "scale",
+   "text": "Shot 5 is framed as a wide shot (subject small in its setting, long or extreme long shot).",
+   "checks": [
+    "scale_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "frames",
+   "plan_shot": 5,
+   "expected": "wide",
+   "judge_sees_expected": false,
+   "plan_action": "Finally it is a thin crescent again, fading toward the dawn."
+  }
+ ],
+ "audit_pool": [
+  {
+   "plan_shot": 1,
+   "expected": "eye",
+   "plan_action": "A thin crescent moon hangs low in a starry sky above the hilltop tree."
+  },
+  {
+   "plan_shot": 5,
+   "expected": "eye",
+   "plan_action": "Finally it is a thin crescent again, fading toward the dawn."
+  }
+ ]
+}

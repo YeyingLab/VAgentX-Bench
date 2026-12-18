@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-09",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-09.f7.coins_pay",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "coins_pay",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Coins are placed on the counter and slide or lie there; they do not float.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-DRA-09.f7.sign_off",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "sign_off",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The shop sign goes dark when switched off and lights again when switched on.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

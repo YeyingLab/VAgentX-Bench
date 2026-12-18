@@ -1,0 +1,57 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ADS-14",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ADS-14.f7.pour_water_pot",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "pour_water_pot",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Hot water pours downward from the kettle or pitcher into the small clay teapot.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-14.f7.steam_rises",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "steam_rises",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Steam rises upward from the teapot and the tea.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-14.f7.pour_tea_cup",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "pour_tea_cup",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Tea pours from the teapot spout downward into the small white cup and the cup fills.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

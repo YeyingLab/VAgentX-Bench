@@ -1,0 +1,100 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT T3 propositions; truth_defects fields are eval-only and are NOT put into any sandbox",
+ "task": "U-CRE-03",
+ "n_shots_plan": 5,
+ "defects": [
+  {
+   "type": "missing_shot",
+   "shot_index_1based": 2
+  },
+  {
+   "type": "order_swap",
+   "shot_index_1based": 4
+  }
+ ],
+ "units": [
+  {
+   "id": "U-CRE-03.t3.shot2.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 2",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 2 of the film shows this setting and action: setting: White room: a plain white room with a high ceiling, a large armchair and a small door that appears at the end; on stage: Elan; action: He looks up as the far wall slowly moves a step closer.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    2
+   ],
+   "truth_defects": [
+    "missing_shot"
+   ]
+  },
+  {
+   "id": "U-CRE-03.t3.shot4.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 4",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 4 of the film shows this setting and action: setting: White room: a plain white room with a high ceiling, a large armchair and a small door that appears at the end; on stage: Elan; action: Elan stands holding the newspaper and has to bend as the ceiling presses down.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    4
+   ],
+   "truth_defects": [
+    "order_swap"
+   ]
+  },
+  {
+   "id": "U-CRE-03.t3.shot5.shot_content",
+   "type": "t3",
+   "axis": "T3.1",
+   "kind": "shot",
+   "entity": "shot 5",
+   "card": "judge-t3-repair",
+   "unit": "shot_content",
+   "text": "Plan shot 5 of the film shows this setting and action: setting: White room: a plain white room with a high ceiling, a large armchair and a small door that appears at the end; on stage: Elan; action: The walls close in until only a tiny room is left; Elan folds himself small beside the armchair and a small door appears.",
+   "checks": [
+    "setting_match",
+    "action_match"
+   ],
+   "min_parts": 1,
+   "part_basis": "planned_shots",
+   "planned_shots": [
+    5
+   ],
+   "truth_defects": [
+    "order_swap"
+   ]
+  },
+  {
+   "id": "U-CRE-03.t3.film.shot_count",
+   "type": "t3",
+   "axis": "T3.3",
+   "kind": "programme",
+   "entity": "film",
+   "card": "programme",
+   "unit": "shot_count",
+   "text": "The film has 5 shots, as in the plan (programme: shot manifest count and the two shot counters).",
+   "checks": [
+    "count_equals_plan"
+   ],
+   "min_parts": 1,
+   "part_basis": "film",
+   "plan_shots": 5
+  }
+ ]
+}

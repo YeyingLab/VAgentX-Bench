@@ -1,0 +1,561 @@
+{
+ "$comment": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "uvah.eval_output/0.1",
+ "title": "Evaluation output for one video (assembled by the harness from the judge result and tool results)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "video_id",
+  "judge",
+  "families",
+  "findings",
+  "cost",
+  "trace_ref"
+ ],
+ "properties": {
+  "schema": {
+   "const": "uvah.eval_output/0.1"
+  },
+  "video_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "run": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "run_id": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "condition": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "story": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "brief_kind": {
+     "enum": [
+      "str",
+      "nat",
+      null
+     ]
+    }
+   }
+  },
+  "inputs": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "video_sha256": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "frame_manifest_sha256": {
+     "type": "string"
+    },
+    "propositions_sha256": {
+     "type": "string"
+    },
+    "n_shots": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "shot_boundary_method": {
+     "enum": [
+      "scene_cut",
+      "equal_split",
+      "given",
+      null
+     ]
+    },
+    "cards": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "id",
+       "version",
+       "rubric_sha256"
+      ],
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "version": {
+        "type": "string"
+       },
+       "rubric_sha256": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    },
+    "skill_pack_sha256": {
+     "type": "string"
+    },
+    "propositions_version": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "propositions_file_sha256": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "truth_files": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "path",
+       "sha256"
+      ],
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "sha256": {
+        "type": "string"
+       },
+       "version": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    },
+    "propositions_draft": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "properties": {
+      "path": {
+       "type": "string"
+      },
+      "sha256": {
+       "type": "string"
+      },
+      "version": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "judge": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "agent",
+    "model",
+    "mode",
+    "version"
+   ],
+   "properties": {
+    "agent": {
+     "type": "string"
+    },
+    "model": {
+     "type": "string"
+    },
+    "mode": {
+     "enum": [
+      "agentic",
+      "frames"
+     ]
+    },
+    "version": {
+     "type": "string"
+    },
+    "role": {
+     "enum": [
+      "dev",
+      "report",
+      null
+     ]
+    },
+    "endpoint": {
+     "type": "string",
+     "description": "Where the judge model was called, e.g. https://api.minimaxi.com/v1 or 'claude -p (Claude Code CLI)'"
+    },
+    "usage": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "input_tokens": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "output_tokens": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "calls": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "model_requested": {
+     "type": "string"
+    }
+   }
+  },
+  "video_checks": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "playable": {
+     "type": "boolean"
+    },
+    "duration_s": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "all_black": {
+     "type": "boolean"
+    },
+    "frozen": {
+     "type": "boolean"
+    },
+    "degenerate": {
+     "type": "boolean",
+     "description": "true => every unit is scored as not passing and flagged"
+    }
+   }
+  },
+  "families": {
+   "type": "object",
+   "propertyNames": {
+    "pattern": "^F[0-9]+[a-z]?$"
+   },
+   "additionalProperties": {
+    "$ref": "#/$defs/family"
+   }
+  },
+  "findings": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/finding"
+   }
+  },
+  "violations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "code",
+     "detail"
+    ],
+    "properties": {
+     "code": {
+      "type": "string"
+     },
+     "detail": {
+      "type": "string"
+     }
+    }
+   },
+   "description": "Harness-detected problems (unknown frame id, verdict not derivable from parts, missing proposition)"
+  },
+  "cost": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "usd",
+    "tokens",
+    "sec"
+   ],
+   "properties": {
+    "usd": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "tokens": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "sec": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "trace_ref": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "tools": {
+   "type": "object",
+   "description": "Tool usage during the evaluation (video_look): calls, refused calls, tokens, model, endpoint",
+   "additionalProperties": {
+    "type": "object"
+   }
+  },
+  "unit_notes": {
+   "type": "object",
+   "description": "optional per-unit annotations written by the adapter (support: explicit|implied; hint: tied|loose|none; overlap notes); keyed by proposition id",
+   "additionalProperties": {
+    "type": "object"
+   }
+  }
+ },
+ "$defs": {
+  "family": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "score",
+    "score_floor",
+    "ci",
+    "disagreement",
+    "unclear_rate",
+    "n_units",
+    "n_valid",
+    "counts",
+    "components"
+   ],
+   "properties": {
+    "score": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "maximum": 1,
+     "description": "holds / (holds + not_holds); null when n_valid = 0. Unclear units are excluded here and reported in unclear_rate"
+    },
+    "score_floor": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1,
+     "description": "holds / n_units; unclear and missing units count as not passing"
+    },
+    "ci": {
+     "type": [
+      "array",
+      "null"
+     ],
+     "items": {
+      "type": "number"
+     },
+     "minItems": 2,
+     "maxItems": 2,
+     "description": "null for a single video; filled when several videos are pooled"
+    },
+    "disagreement": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "maximum": 1
+    },
+    "unclear_rate": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "n_units": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "n_valid": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "counts": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "holds",
+      "not_holds",
+      "unclear",
+      "missing"
+     ],
+     "properties": {
+      "holds": {
+       "type": "integer"
+      },
+      "not_holds": {
+       "type": "integer"
+      },
+      "unclear": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      }
+     }
+    },
+    "components": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "card",
+       "score",
+       "weight",
+       "n_valid"
+      ],
+      "properties": {
+       "card": {
+        "type": "string"
+       },
+       "score": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "weight": {
+        "type": "number"
+       },
+       "n_valid": {
+        "type": "integer"
+       },
+       "extras": {
+        "type": "object",
+        "additionalProperties": {
+         "type": [
+          "number",
+          "null"
+         ]
+        }
+       }
+      }
+     }
+    },
+    "score_ceiling": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1,
+     "description": "(holds + unclear + missing) / n_units: the most the unit set could score if every unclear unit were in fact a pass. Never used as a score; shows what is unknown. [score_floor, score_ceiling] always contains the true pass rate."
+    },
+    "unclear_rate_ci": {
+     "type": [
+      "array",
+      "null"
+     ],
+     "items": {
+      "type": "number"
+     },
+     "minItems": 2,
+     "maxItems": 2,
+     "description": "Wilson 95% interval for unclear_rate over the n_units units of this video (null when n_units = 0)"
+    }
+   }
+  },
+  "finding": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "shot",
+    "card",
+    "proposition_id",
+    "verdict",
+    "evidence",
+    "note"
+   ],
+   "properties": {
+    "shot": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "description": "Deciding or first shot; null when the unit has no shot"
+    },
+    "shots": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     }
+    },
+    "card": {
+     "type": "string"
+    },
+    "proposition_id": {
+     "type": "string"
+    },
+    "verdict": {
+     "enum": [
+      "holds",
+      "not_holds",
+      "unclear"
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1
+    },
+    "confidence": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "unclear_reason": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "note": {
+     "type": "string"
+    },
+    "parts": {
+     "type": "array"
+    }
+   }
+  }
+ }
+}

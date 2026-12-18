@@ -1,0 +1,252 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ADS-04",
+ "units": [
+  {
+   "id": "U-ADS-04.f2.the_beach.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the beach",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the beach (a beach with sand, the sea and a picnic blanket).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-04.f2.the_beach.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the beach",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the beach shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-04.f2.the_picnic_blanket.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the picnic blanket",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the picnic blanket (the picnic blanket where Zara sits) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-04.f2.the_picnic_blanket.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the picnic blanket",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the picnic blanket stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-04.f2.the_picnic_blanket.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the picnic blanket",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the picnic blanket is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-04.f2.the_seashells.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the seashells",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the seashells (the shells Zara adds) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-04.f2.the_seashells.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the seashells",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the seashells stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-04.f2.the_seashells.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the seashells",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the seashells is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-04.f2.the_sandcastle.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the sandcastle",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the sandcastle (change): the first castle built -> destroyed by the wave -> a bigger rebuilt castle -> decorated with shells.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the first castle built",
+    "destroyed by the wave",
+    "a bigger rebuilt castle",
+    "decorated with shells"
+   ]
+  },
+  {
+   "id": "U-ADS-04.f2.the_tide.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the tide",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the tide (change): far from the castle -> around the family's feet at sunset without touching the castle.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "far from the castle",
+    "around the family's feet at sunset without touching the castle"
+   ]
+  },
+  {
+   "id": "U-ADS-04.f2.the_beach.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the beach",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: daylight while building -> sunset at the end.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "daylight while building",
+    "sunset at the end"
+   ]
+  },
+  {
+   "id": "U-ADS-04.f2.the_beach.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the beach",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the beach the blanket and the shoreline stay in the same area in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ADS-04.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the sandcastle, the tide continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ADS-04.f2.the_beach.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the beach",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the beach the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

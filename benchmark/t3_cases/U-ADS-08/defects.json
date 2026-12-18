@@ -1,0 +1,15 @@
+{
+ "task": "U-ADS-08",
+ "n_shots_plan": 6,
+ "n_shots_defective_film": 6,
+ "defects": [
+  {
+   "type": "order_swap",
+   "shot_index_1based": 3
+  },
+  {
+   "type": "colour_shift",
+   "shot_index_1based": 2
+  }
+ ]
+}

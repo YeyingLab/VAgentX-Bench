@@ -1,0 +1,12 @@
+{
+ "status": "pending: generate once with the image backend from generation_prompt, then freeze and record SHA-256",
+ "refs": [
+  {
+   "id": "ref_1",
+   "file": "ref_1.png",
+   "role": "brand logo",
+   "description": "a round deep-green logo with a white leaf and the word TERRA below it",
+   "generation_prompt": "A flat vector brand logo on a plain white background: a deep-green circle containing a white stylised leaf, the word TERRA in clean bold sans-serif capitals below the circle. No other text."
+  }
+ ]
+}

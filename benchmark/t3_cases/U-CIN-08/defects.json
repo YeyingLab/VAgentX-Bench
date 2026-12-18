@@ -1,0 +1,16 @@
+{
+ "task": "U-CIN-08",
+ "n_shots_plan": 7,
+ "n_shots_defective_film": 6,
+ "defects": [
+  {
+   "type": "missing_shot",
+   "shot_index_1based": 5
+  },
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 3,
+   "copied_from_shot_1based": 1
+  }
+ ]
+}

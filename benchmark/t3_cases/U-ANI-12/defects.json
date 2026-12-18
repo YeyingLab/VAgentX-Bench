@@ -1,0 +1,16 @@
+{
+ "task": "U-ANI-12",
+ "n_shots_plan": 9,
+ "n_shots_defective_film": 8,
+ "defects": [
+  {
+   "type": "missing_shot",
+   "shot_index_1based": 3
+  },
+  {
+   "type": "wrong_shot",
+   "shot_index_1based": 5,
+   "copied_from_shot_1based": 1
+  }
+ ]
+}

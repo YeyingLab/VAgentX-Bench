@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-17",
+ "batch": "batch1_2",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-17.f7.key_turn",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "key_turn",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The brass key turns in the lock and the drawer opens when pulled.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-17.f7.watch_opens",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "watch_opens",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The pocket watch lid opens to show the photograph inside.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

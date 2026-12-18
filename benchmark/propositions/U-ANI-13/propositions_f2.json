@@ -1,0 +1,186 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-ANI-13",
+ "units": [
+  {
+   "id": "U-ANI-13.f2.the_giant_hangar.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the giant hangar",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the giant hangar (a giant maintenance hangar with a tall blue-and-white mecha).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-13.f2.the_giant_hangar.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the giant hangar",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the giant hangar shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-13.f2.the_tools.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tools",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the tools (the tools Tess and Bolt use to replace the core and tighten bolts) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-13.f2.the_tools.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tools",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the tools stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-13.f2.the_tools.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the tools",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the tools is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-ANI-13.f2.the_mecha_s_chest_panel.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the mecha's chest panel",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the mecha's chest panel (roundtrip): the chest panel open -> the chest panel closed with a clang.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "roundtrip",
+   "stages": [
+    "the chest panel open",
+    "the chest panel closed with a clang"
+   ]
+  },
+  {
+   "id": "U-ANI-13.f2.the_mecha_s_energy_core.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the mecha's energy core",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the mecha's energy core (change): a burnt-out blue energy core -> a new glowing core fitted.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a burnt-out blue energy core",
+    "a new glowing core fitted"
+   ]
+  },
+  {
+   "id": "U-ANI-13.f2.the_mecha_s_eyes.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the mecha's eyes",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the mecha's eyes (change): the eyes dark -> the eyes lit gold.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "the eyes dark",
+    "the eyes lit gold"
+   ]
+  },
+  {
+   "id": "U-ANI-13.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the mecha's chest panel, the mecha's energy core, the mecha's eyes continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-ANI-13.f2.the_giant_hangar.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the giant hangar",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the giant hangar the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

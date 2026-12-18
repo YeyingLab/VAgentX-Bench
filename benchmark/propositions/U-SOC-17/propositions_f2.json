@@ -1,0 +1,365 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f2-v0.1",
+ "task": "U-SOC-17",
+ "units": [
+  {
+   "id": "U-SOC-17.f2.the_library_table.place_match",
+   "type": "f2",
+   "axis": "F2.1",
+   "kind": "place",
+   "entity": "the library table",
+   "card": "judge-loc-place-match",
+   "unit": "place_match",
+   "text": "The film shows the library table (a long library table under a green-shaded lamp, with shelves and a wall clock behind).",
+   "checks": [
+    "setting_kind",
+    "fixed_features"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.the_library_table.place_anchor_consistency",
+   "type": "f2",
+   "axis": "F2.3",
+   "kind": "place",
+   "entity": "the library table",
+   "card": "judge-loc-revisit",
+   "unit": "place_anchor_consistency",
+   "text": "Every shot in the library table shows the same place as its clearest view (layout, landmarks, colour mood, fixed furniture).",
+   "checks": [
+    "layout",
+    "landmarks",
+    "colour_mood",
+    "fixed_furniture"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.the_green_shaded_lamp.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the green-shaded lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the green-shaded lamp (the green-shaded lamp) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.the_green_shaded_lamp.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the green-shaded lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the green-shaded lamp stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.the_green_shaded_lamp.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the green-shaded lamp",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the green-shaded lamp is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.the_wall_clock.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wall clock",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the wall clock (the clock above the shelves) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.the_wall_clock.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wall clock",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the wall clock stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.the_wall_clock.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the wall clock",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the wall clock is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.the_empty_coffee_cups.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the empty coffee cups",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "the empty coffee cups (the coffee cups Tom stacks) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.the_empty_coffee_cups.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the empty coffee cups",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "the empty coffee cups stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.the_empty_coffee_cups.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "the empty coffee cups",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of the empty coffee cups is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.ravi_s_notepad.prop_look",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Ravi's notepad",
+   "card": "judge-prop-persist",
+   "unit": "prop_look",
+   "text": "Ravi's notepad (the notepad with a sketch) keeps the same shape, colour and details in every shot in which it appears.",
+   "checks": [
+    "shape",
+    "colour",
+    "details"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.ravi_s_notepad.prop_place",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Ravi's notepad",
+   "card": "judge-prop-persist",
+   "unit": "prop_place",
+   "text": "Ravi's notepad stays in the same position relative to the fixed things around it unless the brief moves it.",
+   "checks": [
+    "position_relative_to_fixed_things"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.ravi_s_notepad.prop_count",
+   "type": "f2",
+   "axis": "F2.2",
+   "kind": "prop",
+   "entity": "Ravi's notepad",
+   "card": "judge-prop-persist",
+   "unit": "prop_count",
+   "text": "The number of Ravi's notepad is the same in every shot in which it appears.",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.the_coffee_cups.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the coffee cups",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the coffee cups (change): scattered on the table -> stacked by Tom.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "scattered on the table",
+    "stacked by Tom"
+   ]
+  },
+  {
+   "id": "U-SOC-17.f2.the_green_shaded_lamp.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the green-shaded lamp",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the green-shaded lamp (change): lit while they study -> switched off when they leave.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "lit while they study",
+    "switched off when they leave"
+   ]
+  },
+  {
+   "id": "U-SOC-17.f2.the_wall_clock.state_stages",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "the wall clock",
+   "card": "judge-state-transition",
+   "unit": "state_stages",
+   "text": "State of the wall clock (change): a late hour -> close to midnight.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "a late hour",
+    "close to midnight"
+   ]
+  },
+  {
+   "id": "U-SOC-17.f2.the_library.condition_progression",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the library",
+   "card": "judge-env-condition",
+   "unit": "condition_progression",
+   "text": "Light / time progression: late-night light from the lamp.",
+   "checks": [
+    "start_state_shown",
+    "end_state_shown",
+    "order_forward"
+   ],
+   "min_parts": 1,
+   "part_basis": "stages",
+   "mode": "change",
+   "stages": [
+    "late-night light from the lamp"
+   ]
+  },
+  {
+   "id": "U-SOC-17.f2.the_library_table.condition_stable",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "condition",
+   "entity": "the library table",
+   "card": "judge-env-condition",
+   "unit": "condition_stable",
+   "text": "In the library table the long table and the shelves stay in the same place in every shot of the scene.",
+   "checks": [
+    "light_direction",
+    "light_colour",
+    "weather"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-17.f2.all.state_carryover",
+   "type": "f2",
+   "axis": "F2.4",
+   "kind": "state",
+   "entity": "all",
+   "card": "judge-state-carryover",
+   "unit": "state_carryover",
+   "text": "At each cut within one scene the state of the coffee cups, the green-shaded lamp, the wall clock continues from the shot before (nothing resets).",
+   "checks": [
+    "state_continues",
+    "no_reset"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-SOC-17.f2.the_library_table.layout_cut",
+   "type": "f2",
+   "axis": "F2.5",
+   "kind": "layout",
+   "entity": "the library table",
+   "card": "judge-layout-continuity",
+   "unit": "layout_cut",
+   "text": "Across each cut inside the library table the arrangement of fixed things and the relative size of figures and props stay compatible.",
+   "checks": [
+    "relative_position",
+    "relative_scale"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  }
+ ]
+}

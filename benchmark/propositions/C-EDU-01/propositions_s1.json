@@ -1,0 +1,43 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT, mechanical parse of the PUBLIC structured brief shot plan (C-set); [] = continuous take / no plan",
+ "task": "C-EDU-01",
+ "units": [],
+ "shot_plan": [
+  {
+   "shot": 1,
+   "setting": "Diagram screen: a plain light-grey background for a diagram",
+   "onstage": [],
+   "action": "A title appears on the plain background.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 2,
+   "setting": "Diagram screen: a plain light-grey background for a diagram",
+   "onstage": [],
+   "action": "A heart diagram appears with the two upper chambers labelled.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 3,
+   "setting": "Diagram screen: a plain light-grey background for a diagram",
+   "onstage": [],
+   "action": "The two lower chambers are labelled.",
+   "perspective": "Medium shot, eye level"
+  },
+  {
+   "shot": 4,
+   "setting": "Diagram screen: a plain light-grey background for a diagram",
+   "onstage": [],
+   "action": "Blue and red arrows show the direction of blood flow.",
+   "perspective": "Close-up shot, eye level"
+  },
+  {
+   "shot": 5,
+   "setting": "Diagram screen: a plain light-grey background for a diagram",
+   "onstage": [],
+   "action": "The heart beats gently with all the labels in place.",
+   "perspective": "Medium shot, eye level"
+  }
+ ]
+}

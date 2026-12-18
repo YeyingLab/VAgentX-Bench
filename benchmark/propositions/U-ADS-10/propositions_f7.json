@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-ADS-10",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-ADS-10.f7.steam_rises",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "steam_rises",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Steam rises upward from the food stall.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-ADS-10.f7.dancer_moves",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "dancer_moves",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The street dancer moves through poses with body parts keeping their connections and proportions.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

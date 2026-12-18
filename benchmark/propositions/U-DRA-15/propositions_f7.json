@@ -1,0 +1,41 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-15",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-15.f7.cap_swap",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "cap_swap",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The red cap is lifted off one head and placed on the other head.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-15.f7.coffee_serve",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "coffee_serve",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Drinks are served on the counter and stay in their cups.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  }
+ ]
+}

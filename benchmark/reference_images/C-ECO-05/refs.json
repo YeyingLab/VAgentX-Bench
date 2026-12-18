@@ -1,0 +1,12 @@
+{
+ "status": "pending: generate once with the image backend from generation_prompt, then freeze and record SHA-256",
+ "refs": [
+  {
+   "id": "ref_1",
+   "file": "ref_1.png",
+   "role": "garment reference",
+   "description": "a mustard-yellow trench coat with a belt and wide collar on a plain background",
+   "generation_prompt": "Fashion product photo of a mustard-yellow cotton trench coat with a wide collar, double-breasted buttons and a matching belt, on an invisible mannequin, plain light-grey background, front view, no logo or text."
+  }
+ ]
+}

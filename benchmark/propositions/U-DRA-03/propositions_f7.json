@@ -1,0 +1,89 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f7-v0.1",
+ "task": "U-DRA-03",
+ "batch": "batch3",
+ "na_no_physical_action": false,
+ "units": [
+  {
+   "id": "U-DRA-03.f7.apple_drop",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "apple_drop",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The apples drop from Xiaoyu's hand down into the wicker basket.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-03.f7.branch_snaps",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "branch_snaps",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "The old branch snaps, the basket falls downward and the apples roll across the ground.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-03.f7.rain_glass",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "rain_glass",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Raindrops hit the window glass and run down it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  },
+  {
+   "id": "U-DRA-03.f7.water_beads",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "water_beads",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Water beads cling to the break of the branch.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": false
+  },
+  {
+   "id": "U-DRA-03.f7.apples_tipped",
+   "type": "f7",
+   "axis": "F7.3",
+   "kind": "action",
+   "entity": "apples_tipped",
+   "card": "judge-physics-clause",
+   "unit": "physical_relation",
+   "text": "Grandpa tips the apples from the crate into the washing basin and they fall into it.",
+   "checks": [
+    "relation_holds"
+   ],
+   "min_parts": 2,
+   "part_basis": "frame_groups",
+   "directional": true
+  }
+ ]
+}

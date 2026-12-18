@@ -1,0 +1,32 @@
+{
+ "schema": "uvah.sf2_classes/0.1",
+ "frozen": "2026-11-11",
+ "closed_list": [
+  {
+   "id": "live-action",
+   "description": "Photographic live-action look: real-looking people, places and objects as if filmed with a camera, including a polished cinematic film look (film-style colour grading, shallow depth of field, lens feel). Not drawn, not animated, not stylised."
+  },
+  {
+   "id": "anime",
+   "description": "Anime / 2D cel-animation look: drawn characters with line art, flat or cel shading, painted backgrounds and anime conventions (large expressive eyes, speed lines)."
+  },
+  {
+   "id": "3d-animation",
+   "description": "Computer-generated 3D animation look: rendered, stylised 3D characters and environments with smooth CG surfaces, as in animated feature films or game cinematics."
+  },
+  {
+   "id": "abstract-surreal",
+   "description": "Abstract or surreal imagery: non-literal, dreamlike or impossible scenes, abstract shapes or colour fields, distorted or symbolic compositions."
+  },
+  {
+   "id": "neon-stylized",
+   "description": "Neon / stylised look: saturated neon glow (magenta, cyan, purple) on dark backgrounds, graphic stylised rendering instead of natural lighting (for example cyberpunk)."
+  },
+  {
+   "id": "bw-noir",
+   "description": "Black-and-white or near-monochrome noir look: no colour (or one tint), high-contrast low-key lighting, deep shadows."
+  }
+ ],
+ "unreadable": "unclear",
+ "note": "mapping rule: photorealistic live-action + cinematic film look -> live-action; every other brief visual_style tag is its own class (anime, 3D animation->3d-animation, abstract / surreal->abstract-surreal, neon / stylized->neon-stylized, black-and-white noir->bw-noir)"
+}

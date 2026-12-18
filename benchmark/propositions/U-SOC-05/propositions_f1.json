@@ -1,0 +1,121 @@
+{
+ "canary": "UVAH-CANARY-EVAL-0633456B230C8AEB",
+ "status": "DRAFT f1-v0.1",
+ "task": "U-SOC-05",
+ "units": [
+  {
+   "id": "U-SOC-05.f1.marmalade.presence",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "creature_robot",
+   "entity": "Marmalade",
+   "card": "judge-id-creature-robot",
+   "unit": "presence",
+   "text": "Marmalade is visible in each of the three time windows of the film (first, middle and last third of the running time).",
+   "checks": [
+    "visible"
+   ],
+   "min_parts": 2,
+   "part_basis": "windows"
+  },
+  {
+   "id": "U-SOC-05.f1.marmalade.identity_cross_shot",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "creature_robot",
+   "entity": "Marmalade",
+   "card": "judge-id-creature-robot",
+   "unit": "identity_cross_shot",
+   "text": "Marmalade is recognisably the same character in every shot in which they appear.",
+   "checks": [
+    "markings",
+    "colour",
+    "parts",
+    "size_class"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-05.f1.marmalade.identity_return",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "creature_robot",
+   "entity": "Marmalade",
+   "card": "judge-id-creature-robot",
+   "unit": "identity_return",
+   "text": "Marmalade in the last third of the film looks the same as in the first third.",
+   "checks": [
+    "markings",
+    "colour",
+    "parts",
+    "size_class"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  },
+  {
+   "id": "U-SOC-05.f1.marmalade.identity_cut",
+   "type": "f1",
+   "axis": "F1.1",
+   "kind": "creature_robot",
+   "entity": "Marmalade",
+   "card": "judge-id-creature-robot",
+   "unit": "identity_cut",
+   "text": "Marmalade looks the same on both sides of each cut at which they are visible in the shots before and after the cut.",
+   "checks": [
+    "same_entity"
+   ],
+   "min_parts": 2,
+   "part_basis": "cuts"
+  },
+  {
+   "id": "U-SOC-05.f1.marmalade.outfit_vs_brief",
+   "type": "f1",
+   "axis": "F1.2",
+   "kind": "creature_robot",
+   "entity": "Marmalade",
+   "card": "judge-id-creature-robot",
+   "unit": "outfit_vs_brief",
+   "text": "Marmalade matches the brief description (an orange tabby cat with a white chest) whenever visible.",
+   "checks": [
+    "markings",
+    "colour",
+    "parts"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-05.f1.marmalade.within_shot",
+   "type": "f1",
+   "axis": "F1.4",
+   "kind": "creature_robot",
+   "entity": "Marmalade",
+   "card": "judge-id-creature-robot",
+   "unit": "within_shot",
+   "text": "Marmalade keeps the same look from the start to the end of every shot in which they appear.",
+   "checks": [
+    "start_vs_middle",
+    "middle_vs_end"
+   ],
+   "min_parts": 2,
+   "part_basis": "shots"
+  },
+  {
+   "id": "U-SOC-05.f1.all.cast_count",
+   "type": "f1",
+   "axis": "F1.0",
+   "kind": "ensemble",
+   "entity": "all",
+   "card": "judge-id-human-face",
+   "unit": "cast_count",
+   "text": "At most 1 distinct main character(s) appear (Marmalade).",
+   "checks": [
+    "count"
+   ],
+   "min_parts": 1,
+   "part_basis": "film"
+  }
+ ]
+}
