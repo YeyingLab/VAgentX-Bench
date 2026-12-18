@@ -47,5 +47,5 @@ Write EVERY check named in `[checks=...]` for EVERY part: `{"dimension": ..., "v
 ```
 You give verdicts only; the harness turns `parts[].checks[]` into scores (check = holds / (holds + not_holds) over judged parts, unit = mean of checks, sub-axis and F2 by proposition-count weighting; order checks for state units are computed by the harness from your `state_label` observations). Write no numbers. Judge every check of a unit separately.
 
-## v0.1.1 note (after the pilot)
+## v0.1.1 note
 For `[part_basis=stages]` units write each observation as a part with `state` (usable | weak | absent), `state_label` as an INTEGER stage index (or null when the state is unreadable), `verdict` (`holds` for a readable observation, `not_holds` when the object is clearly visible but fits no stage, `unclear` when unreadable) and the frame ids. Do not write `checks` for these units.

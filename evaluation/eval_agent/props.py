@@ -47,7 +47,7 @@ def load(story: str, kind: str, file: str = DEFAULT_FILE) -> tuple[list[dict], d
     return out, meta
 
 
-# ---- v2 (`units`) reader, added for the proposition-validity pilot; the v1 `load` above is unchanged ----
+# ---- v2 (`units`) reader for proposition-validity checks; the v1 `load` above is unchanged ----
 V2_TYPES = ("id", "loc", "state", "event")      # judged types; `aud` units are routed to N/A (no_audio_path) when the film has no soundtrack
 
 
@@ -77,7 +77,7 @@ def load_v2(path, has_audio: bool, shuffle_seed: int | None = None) -> tuple[lis
     return out, na, meta
 
 
-# ---- v3 reader for the N2/S2 exploratory batch: judge covers V2_TYPES only; everything else is routed to N/A with a reason ----
+# ---- v3 reader: judge covers V2_TYPES only; everything else is routed to N/A with a reason ----
 def load_v3(path, brief_kind: str = "nat", shuffle_seed: int | None = None) -> tuple[list[dict], list[dict], dict]:
     """Like load_v2, but for films that may have sound. Types the frozen judge has no skill for (aud, gate, cam) become N/A `type_not_covered_by_judge`;
     units whose `scope` is structured_only are N/A `scope_structured_only` when brief_kind is `nat`. Nothing is silently dropped."""

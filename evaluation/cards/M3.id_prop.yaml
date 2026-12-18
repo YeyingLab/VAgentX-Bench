@@ -7,12 +7,11 @@ subdim: F1.1 character identity
 version: 0.1.0
 kind: skill
 source:
-  benchmark: 'UVAH pilot propositions (id type); lineage: E1/E2 and V2 id judge, five-dimension identity
-    idea'
-  paper: none (internal pilot protocol)
+  benchmark: Identity-type propositions in this benchmark; five-dimension identity rubric
+  paper: none
   code: skills/judge-identity
   license: Apache-2.0
-  lineage: Three-valued scale and 'unclear when not visible' rule kept from the E1/E2 judge prompt; rubric
+  lineage: Three-valued scale and 'unclear when not visible' rule retained from an earlier judge prompt; rubric
     (two-dimension minimum, anchor comparison) is new.
 inputs:
 - frames

@@ -7,8 +7,8 @@ subdim: F2.1 location adherence and revisit consistency
 version: 0.1.0
 kind: skill
 source:
-  benchmark: LAR (location adherence rate) from the group's NCT benchmark, judge version
-  paper: group ICLR submission (under review)
+  benchmark: LAR (location adherence rate), judge version for location propositions in this benchmark
+  paper: none
   code: none
   license: Apache-2.0
   lineage: Rule 'a PASS needs explicit visual evidence' kept; the original prompt text was not available

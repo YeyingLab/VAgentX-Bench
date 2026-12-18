@@ -7,12 +7,11 @@ subdim: F3.1 state progression
 version: 0.2.0
 kind: skill
 source:
-  benchmark: 'UVAH pilot propositions (state type); lineage: SPS/APR of the NCT benchmark and the STP
-    judge'
-  paper: group ICLR submission (under review)
+  benchmark: State-type propositions in this benchmark; state progression judge
+  paper: none
   code: none
   license: Apache-2.0
-  lineage: Three-valued output and 'object not visible -> unclear' kept from E1/E2 and V2; stage decomposition
+  lineage: Three-valued output and 'object not visible -> unclear' retained from an earlier judge; stage decomposition
     and no-reversion part are new.
 inputs:
 - frames
@@ -63,5 +62,5 @@ known_limits:
 - A change between sampled frames is unclear, not violated
 - Gemini-style judges were more willing to call states than Claude in earlier data; this card is tuned
   to be conservative
-- Original SPS/APR prompts not reproduced
+- Original state/location prompts not reproduced
 

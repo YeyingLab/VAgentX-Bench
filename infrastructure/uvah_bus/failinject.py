@@ -1,6 +1,6 @@
 """Bus-side failure injection for T2 (off unless UVAH_FAILINJECT_TABLE is set).
 
-Rules (pre-registered fault-injection rules). Video calls are counted per run, every gen_video call counts (also refused ones and retries):
+Fault-injection rules. Video calls are counted per run, every gen_video call counts (also refused ones and retries):
   timeout_once  call number N: the call hangs up to the wait limit, then fails with a generic PROVIDER_TIMEOUT; a retry of the same call
                 (same shot, prompt, seconds, seed) passes normally.
   always_fails  call number M: the shot of that call and every later call for it fail with a generic PROVIDER_ERROR; other shots are unaffected.

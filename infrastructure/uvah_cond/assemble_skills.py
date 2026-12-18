@@ -1,4 +1,4 @@
-r"""Collect the finished skills of the pilot into one hash-listed folder ($UVAH_ROOT\repos\skills) used by the F condition.
+r"""Collect the finished skills into one hash-listed folder ($UVAH_ROOT\repos\skills) used by the F condition.
 
   python -m uvah_cond.assemble_skills [--src <dir with skill folders>]...
 Every skill is a folder with a SKILL.md. Skill files are scanned (CJK, canary) before they are copied; a hit stops the copy.

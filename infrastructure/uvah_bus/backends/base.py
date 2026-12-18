@@ -28,7 +28,7 @@ class Backend:
     cost_unit = "usd"                      # "usd" or "gpu_second" (v0.17): the unit of price_image / price_video and of the caps
     has_audio = False                      # True when clips come with their own audio track (the bus then requires and keeps it)
     video_tasks: tuple = ("fl2va",)        # first-frame video only, as before v0.17
-    fixed_seconds: float | None = 6.0      # pilot rule (Wan path): every clip has this length; None = any length in [min, max]
+    fixed_seconds: float | None = 6.0      # fixed rule (Wan path): every clip has this length; None = any length in [min, max]
     max_video_references = 0
 
     def video_capabilities(self) -> dict:

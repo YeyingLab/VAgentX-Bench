@@ -7,13 +7,13 @@ subdim: F4.1 event completion
 version: 0.1.0
 kind: skill
 source:
-  benchmark: ECS (event completion) of the NCT benchmark; PEC (plan event coverage) is a plan-text metric
-    and is not part of this card
-  paper: group ICLR submission (under review)
+  benchmark: ECS (event completion) for event propositions in this benchmark; PEC (plan event coverage)
+    is a plan-text metric and is not part of this card
+  paper: none
   code: skills/judge-event
   license: Apache-2.0
   lineage: 'Rule ''a clear event needs two different frames and a short statement of what changed'' and
-    ''a finished tableau is only partial'' kept from the group''s N2 judge; three-valued mapping: clear->holds,
+    ''a finished tableau is only partial'' retained from an earlier event judge; three-valued mapping: clear->holds,
     partial/none->unclear unless contradicted.'
 inputs:
 - frames

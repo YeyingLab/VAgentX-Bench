@@ -106,7 +106,7 @@ class Bus:
             mc = getattr(self.backend, "max_concurrency", None)          # H3 services: as many tasks in flight as the config allows
             video_pool = SlotPool(SHARED_RUNTIME / "video_slots_h3", int(mc), stale_s=7200.0) if mc else default_video_pool()
         self.video_pool = video_pool
-        if fixed_clip_seconds == "auto":                    # pilot rule for first-frame backends: 6 s; variable-length backends declare None
+        if fixed_clip_seconds == "auto":                    # fixed rule for first-frame backends: 6 s; variable-length backends declare None
             fixed_clip_seconds = self.backend.video_capabilities().get("fixed_seconds")
         self.fixed_clip_seconds = fixed_clip_seconds        # None = any length the backend allows
         self._actor = os.environ.get("UVAH_ACTOR") or "bus:caller"        # session runners set e.g. s1:agent

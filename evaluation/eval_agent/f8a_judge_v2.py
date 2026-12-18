@@ -4,7 +4,7 @@
     python -m eval_agent.f8a_judge run <run_id> <video.mp4> [--go]
 
 Sandbox = frames (one shot = the whole clip, 6 frames) + strip + manifest + skills_f8a_v2/ only. The judge writes output/f8a_result.json; the harness validates it
-(frame ids exist, class in the list, at most 8 items, none_seen consistent) and returns the validated list. Design-stage pilot: counts against eval_ws/fdesign/DESIGN_BUDGET.json.
+(frame ids exist, class in the list, at most 8 items, none_seen consistent) and returns the validated list. Design-stage budget: counts against eval_ws/fdesign/DESIGN_BUDGET.json.
 """
 from __future__ import annotations
 from . import paths
