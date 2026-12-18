@@ -5,11 +5,11 @@ Code, judge cards and prompts, schemas and skills (everything outside benchmark/
 Benchmark data (everything under benchmark/) is licensed under Creative Commons Attribution-NonCommercial 4.0 International (benchmark/LICENSE).
 
 Authors and affiliations:
-- Chen Yuxi — University of Electronic Science and Technology of China (UESTC), CN
+- Chen Yuxi — Dept. of ECE, National University of Singapore (NUS), SG
 - Yingrui Wang — National University of Singapore (NUS), SG
 - Yan Zhang — ByteDance Inc., US
 - Yuecong Xu — National University of Singapore (NUS), SG
-- Yeying Jin — National University of Singapore (NUS), SG
+- Yeying Jin — College of Design and Engineering, National University of Singapore (NUS), SG; Tencent
 
 Reference images and videos under benchmark/ were produced with third-party generation models. The licence above covers only the rights the
 authors hold in them; the terms of the respective model providers also apply.
